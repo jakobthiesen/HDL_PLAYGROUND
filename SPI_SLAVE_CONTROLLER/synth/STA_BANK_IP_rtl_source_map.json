@@ -1,0 +1,5456 @@
+{
+  "cells": {
+    "$abc$1432$blif$1432$10": {
+      "I0": [],
+      "I1": [],
+      "I2": [],
+      "I3": [],
+      "O": []
+    },
+    "$abc$1432$blif$1432$100": {
+      "I0": [],
+      "I1": [],
+      "I2": [],
+      "I3": [],
+      "O": []
+    },
+    "$abc$1432$blif$1432$101": {
+      "I0": [],
+      "I1": [],
+      "I2": [],
+      "I3": [],
+      "I4": [],
+      "O": []
+    },
+    "$abc$1432$blif$1432$102": {
+      "I0": [],
+      "I1": [],
+      "I2": [],
+      "I3": [],
+      "I4": [],
+      "O": []
+    },
+    "$abc$1432$blif$1432$103": {
+      "I0": [],
+      "I1": [],
+      "I2": [],
+      "I3": [],
+      "O": []
+    },
+    "$abc$1432$blif$1432$104": {
+      "I0": [],
+      "I1": [],
+      "I2": [],
+      "I3": [],
+      "O": []
+    },
+    "$abc$1432$blif$1432$105": {
+      "I0": [],
+      "I1": [],
+      "I2": [],
+      "I3": [],
+      "O": []
+    },
+    "$abc$1432$blif$1432$106": {
+      "I0": [],
+      "I1": [],
+      "I2": [],
+      "I3": [],
+      "O": []
+    },
+    "$abc$1432$blif$1432$107": {
+      "I0": [],
+      "I1": [],
+      "I2": [],
+      "I3": [],
+      "I4": [],
+      "O": []
+    },
+    "$abc$1432$blif$1432$108": {
+      "I0": [],
+      "I1": [],
+      "I2": [],
+      "I3": [],
+      "I4": [],
+      "O": []
+    },
+    "$abc$1432$blif$1432$109": {
+      "I0": [],
+      "I1": [],
+      "I2": [],
+      "I3": [],
+      "O": []
+    },
+    "$abc$1432$blif$1432$11": {
+      "I0": [],
+      "I1": [],
+      "I2": [],
+      "I3": [],
+      "O": []
+    },
+    "$abc$1432$blif$1432$110": {
+      "I0": [],
+      "I1": [],
+      "I2": [],
+      "I3": [],
+      "O": []
+    },
+    "$abc$1432$blif$1432$111": {
+      "I0": [],
+      "I1": [],
+      "I2": [],
+      "I3": [],
+      "O": []
+    },
+    "$abc$1432$blif$1432$112": {
+      "I0": [],
+      "I1": [],
+      "I2": [],
+      "I3": [],
+      "O": []
+    },
+    "$abc$1432$blif$1432$113": {
+      "I0": [],
+      "I1": [],
+      "I2": [],
+      "I3": [],
+      "I4": [],
+      "O": []
+    },
+    "$abc$1432$blif$1432$114": {
+      "I0": [],
+      "I1": [],
+      "I2": [],
+      "I3": [],
+      "I4": [],
+      "O": []
+    },
+    "$abc$1432$blif$1432$115": {
+      "I0": [],
+      "I1": [],
+      "I2": [],
+      "I3": [],
+      "O": []
+    },
+    "$abc$1432$blif$1432$116": {
+      "I0": [],
+      "I1": [],
+      "I2": [],
+      "I3": [],
+      "O": []
+    },
+    "$abc$1432$blif$1432$117": {
+      "I0": [],
+      "I1": [],
+      "I2": [],
+      "I3": [],
+      "O": []
+    },
+    "$abc$1432$blif$1432$118": {
+      "I0": [],
+      "I1": [],
+      "I2": [],
+      "I3": [],
+      "O": []
+    },
+    "$abc$1432$blif$1432$119": {
+      "I0": [],
+      "I1": [],
+      "I2": [],
+      "I3": [],
+      "O": []
+    },
+    "$abc$1432$blif$1432$12": {
+      "I0": [],
+      "I1": [],
+      "I2": [],
+      "I3": [],
+      "O": []
+    },
+    "$abc$1432$blif$1432$120": {
+      "I0": [],
+      "I1": [],
+      "I2": [],
+      "I3": [],
+      "O": []
+    },
+    "$abc$1432$blif$1432$121": {
+      "I0": [],
+      "I1": [],
+      "I2": [],
+      "I3": [],
+      "I4": [],
+      "O": []
+    },
+    "$abc$1432$blif$1432$122": {
+      "I0": [],
+      "I1": [],
+      "I2": [],
+      "I3": [],
+      "I4": [],
+      "O": []
+    },
+    "$abc$1432$blif$1432$123": {
+      "I0": [],
+      "I1": [],
+      "I2": [],
+      "I3": [],
+      "O": []
+    },
+    "$abc$1432$blif$1432$124": {
+      "I0": [],
+      "I1": [],
+      "I2": [],
+      "I3": [],
+      "O": []
+    },
+    "$abc$1432$blif$1432$125": {
+      "I0": [],
+      "I1": [],
+      "I2": [],
+      "I3": [],
+      "I4": [],
+      "O": []
+    },
+    "$abc$1432$blif$1432$126": {
+      "I0": [],
+      "I1": [],
+      "I2": [],
+      "I3": [],
+      "I4": [],
+      "O": []
+    },
+    "$abc$1432$blif$1432$127": {
+      "I0": [],
+      "I1": [],
+      "I2": [],
+      "I3": [],
+      "O": []
+    },
+    "$abc$1432$blif$1432$128": {
+      "I0": [],
+      "I1": [],
+      "I2": [],
+      "I3": [],
+      "O": []
+    },
+    "$abc$1432$blif$1432$129": {
+      "I0": [],
+      "I1": [],
+      "I2": [],
+      "I3": [],
+      "O": []
+    },
+    "$abc$1432$blif$1432$13": {
+      "I0": [],
+      "I1": [],
+      "I2": [],
+      "I3": [],
+      "I4": [],
+      "O": []
+    },
+    "$abc$1432$blif$1432$130": {
+      "I0": [],
+      "I1": [],
+      "I2": [],
+      "I3": [],
+      "O": []
+    },
+    "$abc$1432$blif$1432$131": {
+      "I0": [],
+      "I1": [],
+      "I2": [],
+      "I3": [],
+      "O": []
+    },
+    "$abc$1432$blif$1432$132": {
+      "I0": [],
+      "I1": [],
+      "I2": [],
+      "I3": [],
+      "I4": [],
+      "O": []
+    },
+    "$abc$1432$blif$1432$133": {
+      "I0": [],
+      "I1": [],
+      "I2": [],
+      "I3": [],
+      "O": []
+    },
+    "$abc$1432$blif$1432$134": {
+      "I0": [],
+      "I1": [],
+      "I2": [],
+      "I3": [],
+      "I4": [],
+      "O": []
+    },
+    "$abc$1432$blif$1432$135": {
+      "I0": [],
+      "I1": [],
+      "I2": [],
+      "I3": [],
+      "O": []
+    },
+    "$abc$1432$blif$1432$136": {
+      "I0": [],
+      "I1": [],
+      "I2": [],
+      "I3": [],
+      "O": []
+    },
+    "$abc$1432$blif$1432$137": {
+      "I0": [],
+      "I1": [],
+      "I2": [],
+      "I3": [],
+      "I4": [],
+      "O": []
+    },
+    "$abc$1432$blif$1432$138": {
+      "I0": [],
+      "I1": [],
+      "I2": [],
+      "I3": [],
+      "I4": [],
+      "O": []
+    },
+    "$abc$1432$blif$1432$139": {
+      "I0": [],
+      "I1": [],
+      "I2": [],
+      "I3": [],
+      "O": []
+    },
+    "$abc$1432$blif$1432$14": {
+      "I0": [],
+      "I1": [],
+      "I2": [],
+      "I3": [],
+      "I4": [],
+      "O": []
+    },
+    "$abc$1432$blif$1432$140": {
+      "I0": [],
+      "I1": [],
+      "I2": [],
+      "I3": [],
+      "O": []
+    },
+    "$abc$1432$blif$1432$141": {
+      "I0": [],
+      "I1": [],
+      "I2": [],
+      "I3": [],
+      "O": []
+    },
+    "$abc$1432$blif$1432$142": {
+      "I0": [],
+      "I1": [],
+      "I2": [],
+      "I3": [],
+      "O": []
+    },
+    "$abc$1432$blif$1432$143": {
+      "I0": [],
+      "I1": [],
+      "I2": [],
+      "I3": [],
+      "I4": [],
+      "O": []
+    },
+    "$abc$1432$blif$1432$144": {
+      "I0": [],
+      "I1": [],
+      "I2": [],
+      "I3": [],
+      "I4": [],
+      "O": []
+    },
+    "$abc$1432$blif$1432$145": {
+      "I0": [],
+      "I1": [],
+      "I2": [],
+      "I3": [],
+      "O": []
+    },
+    "$abc$1432$blif$1432$146": {
+      "I0": [],
+      "I1": [],
+      "I2": [],
+      "I3": [],
+      "O": []
+    },
+    "$abc$1432$blif$1432$147": {
+      "I0": [],
+      "I1": [],
+      "I2": [],
+      "I3": [],
+      "O": []
+    },
+    "$abc$1432$blif$1432$148": {
+      "I0": [],
+      "I1": [],
+      "I2": [],
+      "I3": [],
+      "O": []
+    },
+    "$abc$1432$blif$1432$149": {
+      "I0": [],
+      "I1": [],
+      "I2": [],
+      "I3": [],
+      "I4": [],
+      "O": []
+    },
+    "$abc$1432$blif$1432$15": {
+      "I0": [],
+      "I1": [],
+      "I2": [],
+      "I3": [],
+      "O": []
+    },
+    "$abc$1432$blif$1432$150": {
+      "I0": [],
+      "I1": [],
+      "I2": [],
+      "I3": [],
+      "I4": [],
+      "O": []
+    },
+    "$abc$1432$blif$1432$151": {
+      "I0": [],
+      "I1": [],
+      "I2": [],
+      "I3": [],
+      "O": []
+    },
+    "$abc$1432$blif$1432$152": {
+      "I0": [],
+      "I1": [],
+      "I2": [],
+      "I3": [],
+      "O": []
+    },
+    "$abc$1432$blif$1432$153": {
+      "I0": [],
+      "I1": [],
+      "I2": [],
+      "I3": [],
+      "O": []
+    },
+    "$abc$1432$blif$1432$154": {
+      "I0": [],
+      "I1": [],
+      "I2": [],
+      "I3": [],
+      "O": []
+    },
+    "$abc$1432$blif$1432$155": {
+      "I0": [],
+      "I1": [],
+      "I2": [],
+      "I3": [],
+      "I4": [],
+      "O": []
+    },
+    "$abc$1432$blif$1432$156": {
+      "I0": [],
+      "I1": [],
+      "I2": [],
+      "I3": [],
+      "I4": [],
+      "O": []
+    },
+    "$abc$1432$blif$1432$157": {
+      "I0": [],
+      "I1": [],
+      "I2": [],
+      "I3": [],
+      "O": []
+    },
+    "$abc$1432$blif$1432$158": {
+      "I0": [],
+      "I1": [],
+      "I2": [],
+      "I3": [],
+      "O": []
+    },
+    "$abc$1432$blif$1432$159": {
+      "I0": [],
+      "I1": [],
+      "I2": [],
+      "I3": [],
+      "O": []
+    },
+    "$abc$1432$blif$1432$16": {
+      "I0": [],
+      "I1": [],
+      "I2": [],
+      "I3": [],
+      "O": []
+    },
+    "$abc$1432$blif$1432$160": {
+      "I0": [],
+      "I1": [],
+      "I2": [],
+      "I3": [],
+      "O": []
+    },
+    "$abc$1432$blif$1432$161": {
+      "I0": [],
+      "I1": [],
+      "I2": [],
+      "I3": [],
+      "I4": [],
+      "O": []
+    },
+    "$abc$1432$blif$1432$162": {
+      "I0": [],
+      "I1": [],
+      "I2": [],
+      "I3": [],
+      "I4": [],
+      "O": []
+    },
+    "$abc$1432$blif$1432$163": {
+      "I0": [],
+      "I1": [],
+      "I2": [],
+      "I3": [],
+      "O": []
+    },
+    "$abc$1432$blif$1432$164": {
+      "I0": [],
+      "I1": [],
+      "I2": [],
+      "I3": [],
+      "O": []
+    },
+    "$abc$1432$blif$1432$165": {
+      "I0": [],
+      "I1": [],
+      "I2": [],
+      "I3": [],
+      "O": []
+    },
+    "$abc$1432$blif$1432$166": {
+      "I0": [],
+      "I1": [],
+      "I2": [],
+      "I3": [],
+      "O": []
+    },
+    "$abc$1432$blif$1432$167": {
+      "I0": [],
+      "I1": [],
+      "I2": [],
+      "I3": [],
+      "I4": [],
+      "O": []
+    },
+    "$abc$1432$blif$1432$168": {
+      "I0": [],
+      "I1": [],
+      "I2": [],
+      "I3": [],
+      "I4": [],
+      "O": []
+    },
+    "$abc$1432$blif$1432$169": {
+      "I0": [],
+      "I1": [],
+      "I2": [],
+      "I3": [],
+      "O": []
+    },
+    "$abc$1432$blif$1432$17": {
+      "I0": [],
+      "I1": [],
+      "I2": [],
+      "I3": [],
+      "I4": [],
+      "O": []
+    },
+    "$abc$1432$blif$1432$170": {
+      "I0": [],
+      "I1": [],
+      "I2": [],
+      "I3": [],
+      "O": []
+    },
+    "$abc$1432$blif$1432$171": {
+      "I0": [],
+      "I1": [],
+      "I2": [],
+      "I3": [],
+      "O": []
+    },
+    "$abc$1432$blif$1432$172": {
+      "I0": [],
+      "I1": [],
+      "I2": [],
+      "I3": [],
+      "O": []
+    },
+    "$abc$1432$blif$1432$173": {
+      "I0": [],
+      "I1": [],
+      "I2": [],
+      "I3": [],
+      "I4": [],
+      "O": []
+    },
+    "$abc$1432$blif$1432$174": {
+      "I0": [],
+      "I1": [],
+      "I2": [],
+      "I3": [],
+      "I4": [],
+      "O": []
+    },
+    "$abc$1432$blif$1432$175": {
+      "I0": [],
+      "I1": [],
+      "I2": [],
+      "I3": [],
+      "O": []
+    },
+    "$abc$1432$blif$1432$176": {
+      "I0": [],
+      "I1": [],
+      "I2": [],
+      "I3": [],
+      "O": []
+    },
+    "$abc$1432$blif$1432$177": {
+      "I0": [],
+      "I1": [],
+      "I2": [],
+      "I3": [],
+      "O": []
+    },
+    "$abc$1432$blif$1432$178": {
+      "I0": [],
+      "I1": [],
+      "I2": [],
+      "I3": [],
+      "O": []
+    },
+    "$abc$1432$blif$1432$179": {
+      "I0": [],
+      "I1": [],
+      "I2": [],
+      "I3": [],
+      "I4": [],
+      "O": []
+    },
+    "$abc$1432$blif$1432$18": {
+      "I0": [],
+      "I1": [],
+      "I2": [],
+      "I3": [],
+      "I4": [],
+      "O": []
+    },
+    "$abc$1432$blif$1432$180": {
+      "I0": [],
+      "I1": [],
+      "I2": [],
+      "I3": [],
+      "I4": [],
+      "O": []
+    },
+    "$abc$1432$blif$1432$181": {
+      "I0": [],
+      "I1": [],
+      "I2": [],
+      "I3": [],
+      "O": []
+    },
+    "$abc$1432$blif$1432$182": {
+      "I0": [],
+      "I1": [],
+      "I2": [],
+      "I3": [],
+      "O": []
+    },
+    "$abc$1432$blif$1432$183": {
+      "I0": [],
+      "I1": [],
+      "I2": [],
+      "I3": [],
+      "O": []
+    },
+    "$abc$1432$blif$1432$184": {
+      "I0": [],
+      "I1": [],
+      "I2": [],
+      "I3": [],
+      "O": []
+    },
+    "$abc$1432$blif$1432$185": {
+      "I0": [],
+      "I1": [],
+      "I2": [],
+      "I3": [],
+      "I4": [],
+      "O": []
+    },
+    "$abc$1432$blif$1432$186": {
+      "I0": [],
+      "I1": [],
+      "I2": [],
+      "I3": [],
+      "I4": [],
+      "O": []
+    },
+    "$abc$1432$blif$1432$187": {
+      "I0": [],
+      "I1": [],
+      "I2": [],
+      "I3": [],
+      "O": []
+    },
+    "$abc$1432$blif$1432$188": {
+      "I0": [],
+      "I1": [],
+      "I2": [],
+      "I3": [],
+      "O": []
+    },
+    "$abc$1432$blif$1432$189": {
+      "I0": [],
+      "I1": [],
+      "I2": [],
+      "I3": [],
+      "O": []
+    },
+    "$abc$1432$blif$1432$19": {
+      "I0": [],
+      "I1": [],
+      "I2": [],
+      "I3": [],
+      "O": []
+    },
+    "$abc$1432$blif$1432$190": {
+      "I0": [],
+      "I1": [],
+      "I2": [],
+      "I3": [],
+      "O": []
+    },
+    "$abc$1432$blif$1432$191": {
+      "I0": [],
+      "I1": [],
+      "I2": [],
+      "I3": [],
+      "I4": [],
+      "O": []
+    },
+    "$abc$1432$blif$1432$192": {
+      "I0": [],
+      "I1": [],
+      "I2": [],
+      "I3": [],
+      "I4": [],
+      "O": []
+    },
+    "$abc$1432$blif$1432$193": {
+      "I0": [],
+      "I1": [],
+      "I2": [],
+      "I3": [],
+      "O": []
+    },
+    "$abc$1432$blif$1432$194": {
+      "I0": [],
+      "I1": [],
+      "I2": [],
+      "I3": [],
+      "O": []
+    },
+    "$abc$1432$blif$1432$195": {
+      "I0": [],
+      "I1": [],
+      "I2": [],
+      "I3": [],
+      "O": []
+    },
+    "$abc$1432$blif$1432$196": {
+      "I0": [],
+      "I1": [],
+      "I2": [],
+      "I3": [],
+      "O": []
+    },
+    "$abc$1432$blif$1432$197": {
+      "I0": [],
+      "I1": [],
+      "I2": [],
+      "I3": [],
+      "I4": [],
+      "O": []
+    },
+    "$abc$1432$blif$1432$198": {
+      "I0": [],
+      "I1": [],
+      "I2": [],
+      "I3": [],
+      "I4": [],
+      "O": []
+    },
+    "$abc$1432$blif$1432$199": {
+      "I0": [],
+      "I1": [],
+      "I2": [],
+      "I3": [],
+      "O": []
+    },
+    "$abc$1432$blif$1432$20": {
+      "I0": [],
+      "I1": [],
+      "I2": [],
+      "I3": [],
+      "O": []
+    },
+    "$abc$1432$blif$1432$200": {
+      "I0": [],
+      "I1": [],
+      "I2": [],
+      "I3": [],
+      "O": []
+    },
+    "$abc$1432$blif$1432$201": {
+      "I0": [],
+      "I1": [],
+      "I2": [],
+      "I3": [],
+      "O": []
+    },
+    "$abc$1432$blif$1432$21": {
+      "I0": [],
+      "I1": [],
+      "I2": [],
+      "I3": [],
+      "O": []
+    },
+    "$abc$1432$blif$1432$22": {
+      "I0": [],
+      "I1": [],
+      "I2": [],
+      "I3": [],
+      "O": []
+    },
+    "$abc$1432$blif$1432$23": {
+      "I0": [],
+      "I1": [],
+      "I2": [],
+      "I3": [],
+      "I4": [],
+      "O": []
+    },
+    "$abc$1432$blif$1432$24": {
+      "I0": [],
+      "I1": [],
+      "I2": [],
+      "I3": [],
+      "I4": [],
+      "O": []
+    },
+    "$abc$1432$blif$1432$25": {
+      "I0": [],
+      "I1": [],
+      "I2": [],
+      "I3": [],
+      "O": []
+    },
+    "$abc$1432$blif$1432$26": {
+      "I0": [],
+      "I1": [],
+      "I2": [],
+      "I3": [],
+      "O": []
+    },
+    "$abc$1432$blif$1432$27": {
+      "I0": [],
+      "I1": [],
+      "I2": [],
+      "I3": [],
+      "O": []
+    },
+    "$abc$1432$blif$1432$28": {
+      "I0": [],
+      "I1": [],
+      "I2": [],
+      "I3": [],
+      "O": []
+    },
+    "$abc$1432$blif$1432$29": {
+      "I0": [],
+      "I1": [],
+      "I2": [],
+      "I3": [],
+      "I4": [],
+      "O": []
+    },
+    "$abc$1432$blif$1432$3": {
+      "I0": [],
+      "I1": [],
+      "I2": [],
+      "I3": [],
+      "O": []
+    },
+    "$abc$1432$blif$1432$30": {
+      "I0": [],
+      "I1": [],
+      "I2": [],
+      "I3": [],
+      "I4": [],
+      "O": []
+    },
+    "$abc$1432$blif$1432$31": {
+      "I0": [],
+      "I1": [],
+      "I2": [],
+      "I3": [],
+      "O": []
+    },
+    "$abc$1432$blif$1432$32": {
+      "I0": [],
+      "I1": [],
+      "I2": [],
+      "I3": [],
+      "O": []
+    },
+    "$abc$1432$blif$1432$33": {
+      "I0": [],
+      "I1": [],
+      "I2": [],
+      "I3": [],
+      "O": []
+    },
+    "$abc$1432$blif$1432$34": {
+      "I0": [],
+      "I1": [],
+      "I2": [],
+      "I3": [],
+      "O": []
+    },
+    "$abc$1432$blif$1432$35": {
+      "I0": [],
+      "I1": [],
+      "I2": [],
+      "I3": [],
+      "I4": [],
+      "O": []
+    },
+    "$abc$1432$blif$1432$36": {
+      "I0": [],
+      "I1": [],
+      "I2": [],
+      "I3": [],
+      "I4": [],
+      "O": []
+    },
+    "$abc$1432$blif$1432$37": {
+      "I0": [],
+      "I1": [],
+      "I2": [],
+      "I3": [],
+      "O": []
+    },
+    "$abc$1432$blif$1432$38": {
+      "I0": [],
+      "I1": [],
+      "I2": [],
+      "I3": [],
+      "O": []
+    },
+    "$abc$1432$blif$1432$39": {
+      "I0": [],
+      "I1": [],
+      "I2": [],
+      "I3": [],
+      "O": []
+    },
+    "$abc$1432$blif$1432$4": {
+      "I0": [],
+      "I1": [],
+      "I2": [],
+      "I3": [],
+      "O": []
+    },
+    "$abc$1432$blif$1432$40": {
+      "I0": [],
+      "I1": [],
+      "I2": [],
+      "I3": [],
+      "O": []
+    },
+    "$abc$1432$blif$1432$41": {
+      "I0": [],
+      "I1": [],
+      "I2": [],
+      "I3": [],
+      "I4": [],
+      "O": []
+    },
+    "$abc$1432$blif$1432$42": {
+      "I0": [],
+      "I1": [],
+      "I2": [],
+      "I3": [],
+      "I4": [],
+      "O": []
+    },
+    "$abc$1432$blif$1432$43": {
+      "I0": [],
+      "I1": [],
+      "I2": [],
+      "I3": [],
+      "O": []
+    },
+    "$abc$1432$blif$1432$44": {
+      "I0": [],
+      "I1": [],
+      "I2": [],
+      "I3": [],
+      "O": []
+    },
+    "$abc$1432$blif$1432$45": {
+      "I0": [],
+      "I1": [],
+      "I2": [],
+      "I3": [],
+      "O": []
+    },
+    "$abc$1432$blif$1432$46": {
+      "I0": [],
+      "I1": [],
+      "I2": [],
+      "I3": [],
+      "O": []
+    },
+    "$abc$1432$blif$1432$47": {
+      "I0": [],
+      "I1": [],
+      "I2": [],
+      "I3": [],
+      "I4": [],
+      "O": []
+    },
+    "$abc$1432$blif$1432$48": {
+      "I0": [],
+      "I1": [],
+      "I2": [],
+      "I3": [],
+      "I4": [],
+      "O": []
+    },
+    "$abc$1432$blif$1432$49": {
+      "I0": [],
+      "I1": [],
+      "I2": [],
+      "I3": [],
+      "O": []
+    },
+    "$abc$1432$blif$1432$5": {
+      "I0": [],
+      "I1": [],
+      "I2": [],
+      "I3": [],
+      "O": []
+    },
+    "$abc$1432$blif$1432$50": {
+      "I0": [],
+      "I1": [],
+      "I2": [],
+      "I3": [],
+      "O": []
+    },
+    "$abc$1432$blif$1432$51": {
+      "I0": [],
+      "I1": [],
+      "I2": [],
+      "I3": [],
+      "O": []
+    },
+    "$abc$1432$blif$1432$52": {
+      "I0": [],
+      "I1": [],
+      "I2": [],
+      "I3": [],
+      "O": []
+    },
+    "$abc$1432$blif$1432$53": {
+      "I0": [],
+      "I1": [],
+      "I2": [],
+      "I3": [],
+      "I4": [],
+      "O": []
+    },
+    "$abc$1432$blif$1432$54": {
+      "I0": [],
+      "I1": [],
+      "I2": [],
+      "I3": [],
+      "I4": [],
+      "O": []
+    },
+    "$abc$1432$blif$1432$55": {
+      "I0": [],
+      "I1": [],
+      "I2": [],
+      "I3": [],
+      "O": []
+    },
+    "$abc$1432$blif$1432$56": {
+      "I0": [],
+      "I1": [],
+      "I2": [],
+      "I3": [],
+      "O": []
+    },
+    "$abc$1432$blif$1432$57": {
+      "I0": [],
+      "I1": [],
+      "I2": [],
+      "I3": [],
+      "O": []
+    },
+    "$abc$1432$blif$1432$58": {
+      "I0": [],
+      "I1": [],
+      "I2": [],
+      "I3": [],
+      "O": []
+    },
+    "$abc$1432$blif$1432$59": {
+      "I0": [],
+      "I1": [],
+      "I2": [],
+      "I3": [],
+      "O": []
+    },
+    "$abc$1432$blif$1432$6": {
+      "I0": [],
+      "I1": [],
+      "I2": [],
+      "I3": [],
+      "O": []
+    },
+    "$abc$1432$blif$1432$60": {
+      "I0": [],
+      "I1": [],
+      "I2": [],
+      "I3": [],
+      "O": []
+    },
+    "$abc$1432$blif$1432$61": {
+      "I0": [],
+      "I1": [],
+      "I2": [],
+      "I3": [],
+      "I4": [],
+      "O": []
+    },
+    "$abc$1432$blif$1432$62": {
+      "I0": [],
+      "I1": [],
+      "I2": [],
+      "I3": [],
+      "I4": [],
+      "O": []
+    },
+    "$abc$1432$blif$1432$63": {
+      "I0": [],
+      "I1": [],
+      "I2": [],
+      "I3": [],
+      "O": []
+    },
+    "$abc$1432$blif$1432$64": {
+      "I0": [],
+      "I1": [],
+      "I2": [],
+      "I3": [],
+      "O": []
+    },
+    "$abc$1432$blif$1432$65": {
+      "I0": [],
+      "I1": [],
+      "I2": [],
+      "I3": [],
+      "I4": [],
+      "O": []
+    },
+    "$abc$1432$blif$1432$66": {
+      "I0": [],
+      "I1": [],
+      "I2": [],
+      "I3": [],
+      "I4": [],
+      "O": []
+    },
+    "$abc$1432$blif$1432$67": {
+      "I0": [],
+      "I1": [],
+      "I2": [],
+      "I3": [],
+      "O": []
+    },
+    "$abc$1432$blif$1432$68": {
+      "I0": [],
+      "I1": [],
+      "I2": [],
+      "I3": [],
+      "O": []
+    },
+    "$abc$1432$blif$1432$69": {
+      "I0": [],
+      "I1": [],
+      "I2": [],
+      "I3": [],
+      "O": []
+    },
+    "$abc$1432$blif$1432$7": {
+      "I0": [],
+      "I1": [],
+      "I2": [],
+      "I3": [],
+      "O": []
+    },
+    "$abc$1432$blif$1432$70": {
+      "I0": [],
+      "I1": [],
+      "I2": [],
+      "I3": [],
+      "O": []
+    },
+    "$abc$1432$blif$1432$71": {
+      "I0": [],
+      "I1": [],
+      "I2": [],
+      "I3": [],
+      "O": []
+    },
+    "$abc$1432$blif$1432$72": {
+      "I0": [],
+      "I1": [],
+      "I2": [],
+      "I3": [],
+      "O": []
+    },
+    "$abc$1432$blif$1432$73": {
+      "I0": [],
+      "I1": [],
+      "I2": [],
+      "I3": [],
+      "I4": [],
+      "O": []
+    },
+    "$abc$1432$blif$1432$74": {
+      "I0": [],
+      "I1": [],
+      "I2": [],
+      "I3": [],
+      "I4": [],
+      "O": []
+    },
+    "$abc$1432$blif$1432$75": {
+      "I0": [],
+      "I1": [],
+      "I2": [],
+      "I3": [],
+      "O": []
+    },
+    "$abc$1432$blif$1432$76": {
+      "I0": [],
+      "I1": [],
+      "I2": [],
+      "I3": [],
+      "O": []
+    },
+    "$abc$1432$blif$1432$77": {
+      "I0": [],
+      "I1": [],
+      "I2": [],
+      "I3": [],
+      "I4": [],
+      "O": []
+    },
+    "$abc$1432$blif$1432$78": {
+      "I0": [],
+      "I1": [],
+      "I2": [],
+      "I3": [],
+      "I4": [],
+      "O": []
+    },
+    "$abc$1432$blif$1432$79": {
+      "I0": [],
+      "I1": [],
+      "I2": [],
+      "I3": [],
+      "O": []
+    },
+    "$abc$1432$blif$1432$8": {
+      "I0": [],
+      "I1": [],
+      "I2": [],
+      "I3": [],
+      "O": []
+    },
+    "$abc$1432$blif$1432$80": {
+      "I0": [],
+      "I1": [],
+      "I2": [],
+      "I3": [],
+      "O": []
+    },
+    "$abc$1432$blif$1432$81": {
+      "I0": [],
+      "I1": [],
+      "I2": [],
+      "I3": [],
+      "O": []
+    },
+    "$abc$1432$blif$1432$82": {
+      "I0": [],
+      "I1": [],
+      "I2": [],
+      "I3": [],
+      "O": []
+    },
+    "$abc$1432$blif$1432$83": {
+      "I0": [],
+      "I1": [],
+      "I2": [],
+      "I3": [],
+      "I4": [],
+      "O": []
+    },
+    "$abc$1432$blif$1432$84": {
+      "I0": [],
+      "I1": [],
+      "I2": [],
+      "I3": [],
+      "I4": [],
+      "O": []
+    },
+    "$abc$1432$blif$1432$85": {
+      "I0": [],
+      "I1": [],
+      "I2": [],
+      "I3": [],
+      "O": []
+    },
+    "$abc$1432$blif$1432$86": {
+      "I0": [],
+      "I1": [],
+      "I2": [],
+      "I3": [],
+      "O": []
+    },
+    "$abc$1432$blif$1432$87": {
+      "I0": [],
+      "I1": [],
+      "I2": [],
+      "I3": [],
+      "O": []
+    },
+    "$abc$1432$blif$1432$88": {
+      "I0": [],
+      "I1": [],
+      "I2": [],
+      "I3": [],
+      "O": []
+    },
+    "$abc$1432$blif$1432$89": {
+      "I0": [],
+      "I1": [],
+      "I2": [],
+      "I3": [],
+      "I4": [],
+      "O": []
+    },
+    "$abc$1432$blif$1432$9": {
+      "I0": [],
+      "I1": [],
+      "I2": [],
+      "I3": [],
+      "O": []
+    },
+    "$abc$1432$blif$1432$90": {
+      "I0": [],
+      "I1": [],
+      "I2": [],
+      "I3": [],
+      "I4": [],
+      "O": []
+    },
+    "$abc$1432$blif$1432$91": {
+      "I0": [],
+      "I1": [],
+      "I2": [],
+      "I3": [],
+      "O": []
+    },
+    "$abc$1432$blif$1432$92": {
+      "I0": [],
+      "I1": [],
+      "I2": [],
+      "I3": [],
+      "O": []
+    },
+    "$abc$1432$blif$1432$93": {
+      "I0": [],
+      "I1": [],
+      "I2": [],
+      "I3": [],
+      "O": []
+    },
+    "$abc$1432$blif$1432$94": {
+      "I0": [],
+      "I1": [],
+      "I2": [],
+      "I3": [],
+      "O": []
+    },
+    "$abc$1432$blif$1432$95": {
+      "I0": [],
+      "I1": [],
+      "I2": [],
+      "I3": [],
+      "I4": [],
+      "O": []
+    },
+    "$abc$1432$blif$1432$96": {
+      "I0": [],
+      "I1": [],
+      "I2": [],
+      "I3": [],
+      "I4": [],
+      "O": []
+    },
+    "$abc$1432$blif$1432$97": {
+      "I0": [],
+      "I1": [],
+      "I2": [],
+      "I3": [],
+      "O": []
+    },
+    "$abc$1432$blif$1432$98": {
+      "I0": [],
+      "I1": [],
+      "I2": [],
+      "I3": [],
+      "O": []
+    },
+    "$abc$1432$blif$1432$99": {
+      "I0": [],
+      "I1": [],
+      "I2": [],
+      "I3": [],
+      "O": []
+    },
+    "$auto$clkbufmap.cc:268:execute$1635": {
+      "I": [],
+      "O": []
+    },
+    "$auto$ff.cc:337:slice$1272": {
+      "CLK": [],
+      "D": [],
+      "EN": [],
+      "Q": [
+        {
+          "name": "data_reg",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 28,
+          "kind": "exact"
+        }
+      ],
+      "SR": []
+    },
+    "$auto$ff.cc:337:slice$1273": {
+      "CLK": [],
+      "D": [],
+      "EN": [],
+      "Q": [
+        {
+          "name": "data_reg",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 28,
+          "kind": "exact"
+        }
+      ],
+      "SR": []
+    },
+    "$auto$ff.cc:337:slice$1274": {
+      "CLK": [],
+      "D": [],
+      "EN": [],
+      "Q": [
+        {
+          "name": "data_reg",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 28,
+          "kind": "exact"
+        }
+      ],
+      "SR": []
+    },
+    "$auto$ff.cc:337:slice$1275": {
+      "CLK": [],
+      "D": [],
+      "EN": [],
+      "Q": [
+        {
+          "name": "data_reg",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 28,
+          "kind": "exact"
+        }
+      ],
+      "SR": []
+    },
+    "$auto$ff.cc:337:slice$1276": {
+      "CLK": [],
+      "D": [],
+      "EN": [],
+      "Q": [
+        {
+          "name": "data_reg",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 28,
+          "kind": "exact"
+        }
+      ],
+      "SR": []
+    },
+    "$auto$ff.cc:337:slice$1277": {
+      "CLK": [],
+      "D": [],
+      "EN": [],
+      "Q": [
+        {
+          "name": "data_reg",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 28,
+          "kind": "exact"
+        }
+      ],
+      "SR": []
+    },
+    "$auto$ff.cc:337:slice$1278": {
+      "CLK": [],
+      "D": [],
+      "EN": [],
+      "Q": [
+        {
+          "name": "data_reg",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 28,
+          "kind": "exact"
+        }
+      ],
+      "SR": []
+    },
+    "$auto$ff.cc:337:slice$1279": {
+      "CLK": [],
+      "D": [],
+      "EN": [],
+      "Q": [
+        {
+          "name": "data_reg",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 28,
+          "kind": "exact"
+        }
+      ],
+      "SR": []
+    },
+    "$auto$ff.cc:337:slice$1280": {
+      "CLK": [],
+      "D": [],
+      "EN": [],
+      "Q": [
+        {
+          "name": "data_reg",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 28,
+          "kind": "exact"
+        }
+      ],
+      "SR": []
+    },
+    "$auto$ff.cc:337:slice$1281": {
+      "CLK": [],
+      "D": [],
+      "EN": [],
+      "Q": [
+        {
+          "name": "data_reg",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 28,
+          "kind": "exact"
+        }
+      ],
+      "SR": []
+    },
+    "$auto$ff.cc:337:slice$1282": {
+      "CLK": [],
+      "D": [],
+      "EN": [],
+      "Q": [
+        {
+          "name": "data_reg",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 28,
+          "kind": "exact"
+        }
+      ],
+      "SR": []
+    },
+    "$auto$ff.cc:337:slice$1283": {
+      "CLK": [],
+      "D": [],
+      "EN": [],
+      "Q": [
+        {
+          "name": "data_reg",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 28,
+          "kind": "exact"
+        }
+      ],
+      "SR": []
+    },
+    "$auto$ff.cc:337:slice$1284": {
+      "CLK": [],
+      "D": [],
+      "EN": [],
+      "Q": [
+        {
+          "name": "data_reg",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 28,
+          "kind": "exact"
+        }
+      ],
+      "SR": []
+    },
+    "$auto$ff.cc:337:slice$1285": {
+      "CLK": [],
+      "D": [],
+      "EN": [],
+      "Q": [
+        {
+          "name": "data_reg",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 28,
+          "kind": "exact"
+        }
+      ],
+      "SR": []
+    },
+    "$auto$ff.cc:337:slice$1286": {
+      "CLK": [],
+      "D": [],
+      "EN": [],
+      "Q": [
+        {
+          "name": "data_reg",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 28,
+          "kind": "exact"
+        }
+      ],
+      "SR": []
+    },
+    "$auto$ff.cc:337:slice$1287": {
+      "CLK": [],
+      "D": [],
+      "EN": [],
+      "Q": [
+        {
+          "name": "data_reg",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 28,
+          "kind": "exact"
+        }
+      ],
+      "SR": []
+    },
+    "$auto$ff.cc:337:slice$1288": {
+      "CLK": [],
+      "D": [],
+      "EN": [],
+      "Q": [
+        {
+          "name": "data_reg",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 28,
+          "kind": "exact"
+        }
+      ],
+      "SR": []
+    },
+    "$auto$ff.cc:337:slice$1289": {
+      "CLK": [],
+      "D": [],
+      "EN": [],
+      "Q": [
+        {
+          "name": "data_reg",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 28,
+          "kind": "exact"
+        }
+      ],
+      "SR": []
+    },
+    "$auto$ff.cc:337:slice$1290": {
+      "CLK": [],
+      "D": [],
+      "EN": [],
+      "Q": [
+        {
+          "name": "data_reg",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 28,
+          "kind": "exact"
+        }
+      ],
+      "SR": []
+    },
+    "$auto$ff.cc:337:slice$1291": {
+      "CLK": [],
+      "D": [],
+      "EN": [],
+      "Q": [
+        {
+          "name": "data_reg",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 28,
+          "kind": "exact"
+        }
+      ],
+      "SR": []
+    },
+    "$auto$ff.cc:337:slice$1292": {
+      "CLK": [],
+      "D": [],
+      "EN": [],
+      "Q": [
+        {
+          "name": "data_reg",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 28,
+          "kind": "exact"
+        }
+      ],
+      "SR": []
+    },
+    "$auto$ff.cc:337:slice$1293": {
+      "CLK": [],
+      "D": [],
+      "EN": [],
+      "Q": [
+        {
+          "name": "data_reg",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 28,
+          "kind": "exact"
+        }
+      ],
+      "SR": []
+    },
+    "$auto$ff.cc:337:slice$1294": {
+      "CLK": [],
+      "D": [],
+      "EN": [],
+      "Q": [
+        {
+          "name": "data_reg",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 28,
+          "kind": "exact"
+        }
+      ],
+      "SR": []
+    },
+    "$auto$ff.cc:337:slice$1295": {
+      "CLK": [],
+      "D": [],
+      "EN": [],
+      "Q": [
+        {
+          "name": "data_reg",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 28,
+          "kind": "exact"
+        }
+      ],
+      "SR": []
+    },
+    "$auto$ff.cc:337:slice$1296": {
+      "CLK": [],
+      "D": [],
+      "EN": [],
+      "Q": [
+        {
+          "name": "data_reg",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 28,
+          "kind": "exact"
+        }
+      ],
+      "SR": []
+    },
+    "$auto$ff.cc:337:slice$1297": {
+      "CLK": [],
+      "D": [],
+      "EN": [],
+      "Q": [
+        {
+          "name": "data_reg",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 28,
+          "kind": "exact"
+        }
+      ],
+      "SR": []
+    },
+    "$auto$ff.cc:337:slice$1298": {
+      "CLK": [],
+      "D": [],
+      "EN": [],
+      "Q": [
+        {
+          "name": "data_reg",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 28,
+          "kind": "exact"
+        }
+      ],
+      "SR": []
+    },
+    "$auto$ff.cc:337:slice$1299": {
+      "CLK": [],
+      "D": [],
+      "EN": [],
+      "Q": [
+        {
+          "name": "data_reg",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 28,
+          "kind": "exact"
+        }
+      ],
+      "SR": []
+    },
+    "$auto$ff.cc:337:slice$1300": {
+      "CLK": [],
+      "D": [],
+      "EN": [],
+      "Q": [
+        {
+          "name": "data_reg",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 28,
+          "kind": "exact"
+        }
+      ],
+      "SR": []
+    },
+    "$auto$ff.cc:337:slice$1301": {
+      "CLK": [],
+      "D": [],
+      "EN": [],
+      "Q": [
+        {
+          "name": "data_reg",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 28,
+          "kind": "exact"
+        }
+      ],
+      "SR": []
+    },
+    "$auto$ff.cc:337:slice$1302": {
+      "CLK": [],
+      "D": [],
+      "EN": [],
+      "Q": [
+        {
+          "name": "data_reg",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 28,
+          "kind": "exact"
+        }
+      ],
+      "SR": []
+    },
+    "$auto$ff.cc:337:slice$1303": {
+      "CLK": [],
+      "D": [],
+      "EN": [],
+      "Q": [
+        {
+          "name": "data_reg",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 28,
+          "kind": "exact"
+        }
+      ],
+      "SR": []
+    },
+    "$iopadmap$STA_BANK_IP.i_addr": {
+      "I": [
+        {
+          "name": "i_addr",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 12,
+          "kind": "exact"
+        }
+      ],
+      "Y": []
+    },
+    "$iopadmap$STA_BANK_IP.i_addr_1": {
+      "I": [
+        {
+          "name": "i_addr",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 12,
+          "kind": "exact"
+        }
+      ],
+      "Y": []
+    },
+    "$iopadmap$STA_BANK_IP.i_addr_2": {
+      "I": [
+        {
+          "name": "i_addr",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 12,
+          "kind": "exact"
+        }
+      ],
+      "Y": []
+    },
+    "$iopadmap$STA_BANK_IP.i_clk": {
+      "I": [
+        {
+          "name": "i_clk",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 8,
+          "kind": "exact"
+        }
+      ],
+      "Y": []
+    },
+    "$iopadmap$STA_BANK_IP.i_reg_0": {
+      "I": [
+        {
+          "name": "i_reg_0",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 15,
+          "kind": "exact"
+        }
+      ],
+      "Y": []
+    },
+    "$iopadmap$STA_BANK_IP.i_reg_0_1": {
+      "I": [
+        {
+          "name": "i_reg_0",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 15,
+          "kind": "exact"
+        }
+      ],
+      "Y": []
+    },
+    "$iopadmap$STA_BANK_IP.i_reg_0_10": {
+      "I": [
+        {
+          "name": "i_reg_0",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 15,
+          "kind": "exact"
+        }
+      ],
+      "Y": []
+    },
+    "$iopadmap$STA_BANK_IP.i_reg_0_11": {
+      "I": [
+        {
+          "name": "i_reg_0",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 15,
+          "kind": "exact"
+        }
+      ],
+      "Y": []
+    },
+    "$iopadmap$STA_BANK_IP.i_reg_0_12": {
+      "I": [
+        {
+          "name": "i_reg_0",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 15,
+          "kind": "exact"
+        }
+      ],
+      "Y": []
+    },
+    "$iopadmap$STA_BANK_IP.i_reg_0_13": {
+      "I": [
+        {
+          "name": "i_reg_0",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 15,
+          "kind": "exact"
+        }
+      ],
+      "Y": []
+    },
+    "$iopadmap$STA_BANK_IP.i_reg_0_14": {
+      "I": [
+        {
+          "name": "i_reg_0",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 15,
+          "kind": "exact"
+        }
+      ],
+      "Y": []
+    },
+    "$iopadmap$STA_BANK_IP.i_reg_0_15": {
+      "I": [
+        {
+          "name": "i_reg_0",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 15,
+          "kind": "exact"
+        }
+      ],
+      "Y": []
+    },
+    "$iopadmap$STA_BANK_IP.i_reg_0_16": {
+      "I": [
+        {
+          "name": "i_reg_0",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 15,
+          "kind": "exact"
+        }
+      ],
+      "Y": []
+    },
+    "$iopadmap$STA_BANK_IP.i_reg_0_17": {
+      "I": [
+        {
+          "name": "i_reg_0",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 15,
+          "kind": "exact"
+        }
+      ],
+      "Y": []
+    },
+    "$iopadmap$STA_BANK_IP.i_reg_0_18": {
+      "I": [
+        {
+          "name": "i_reg_0",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 15,
+          "kind": "exact"
+        }
+      ],
+      "Y": []
+    },
+    "$iopadmap$STA_BANK_IP.i_reg_0_19": {
+      "I": [
+        {
+          "name": "i_reg_0",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 15,
+          "kind": "exact"
+        }
+      ],
+      "Y": []
+    },
+    "$iopadmap$STA_BANK_IP.i_reg_0_2": {
+      "I": [
+        {
+          "name": "i_reg_0",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 15,
+          "kind": "exact"
+        }
+      ],
+      "Y": []
+    },
+    "$iopadmap$STA_BANK_IP.i_reg_0_20": {
+      "I": [
+        {
+          "name": "i_reg_0",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 15,
+          "kind": "exact"
+        }
+      ],
+      "Y": []
+    },
+    "$iopadmap$STA_BANK_IP.i_reg_0_21": {
+      "I": [
+        {
+          "name": "i_reg_0",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 15,
+          "kind": "exact"
+        }
+      ],
+      "Y": []
+    },
+    "$iopadmap$STA_BANK_IP.i_reg_0_22": {
+      "I": [
+        {
+          "name": "i_reg_0",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 15,
+          "kind": "exact"
+        }
+      ],
+      "Y": []
+    },
+    "$iopadmap$STA_BANK_IP.i_reg_0_23": {
+      "I": [
+        {
+          "name": "i_reg_0",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 15,
+          "kind": "exact"
+        }
+      ],
+      "Y": []
+    },
+    "$iopadmap$STA_BANK_IP.i_reg_0_24": {
+      "I": [
+        {
+          "name": "i_reg_0",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 15,
+          "kind": "exact"
+        }
+      ],
+      "Y": []
+    },
+    "$iopadmap$STA_BANK_IP.i_reg_0_25": {
+      "I": [
+        {
+          "name": "i_reg_0",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 15,
+          "kind": "exact"
+        }
+      ],
+      "Y": []
+    },
+    "$iopadmap$STA_BANK_IP.i_reg_0_26": {
+      "I": [
+        {
+          "name": "i_reg_0",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 15,
+          "kind": "exact"
+        }
+      ],
+      "Y": []
+    },
+    "$iopadmap$STA_BANK_IP.i_reg_0_27": {
+      "I": [
+        {
+          "name": "i_reg_0",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 15,
+          "kind": "exact"
+        }
+      ],
+      "Y": []
+    },
+    "$iopadmap$STA_BANK_IP.i_reg_0_28": {
+      "I": [
+        {
+          "name": "i_reg_0",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 15,
+          "kind": "exact"
+        }
+      ],
+      "Y": []
+    },
+    "$iopadmap$STA_BANK_IP.i_reg_0_29": {
+      "I": [
+        {
+          "name": "i_reg_0",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 15,
+          "kind": "exact"
+        }
+      ],
+      "Y": []
+    },
+    "$iopadmap$STA_BANK_IP.i_reg_0_3": {
+      "I": [
+        {
+          "name": "i_reg_0",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 15,
+          "kind": "exact"
+        }
+      ],
+      "Y": []
+    },
+    "$iopadmap$STA_BANK_IP.i_reg_0_30": {
+      "I": [
+        {
+          "name": "i_reg_0",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 15,
+          "kind": "exact"
+        }
+      ],
+      "Y": []
+    },
+    "$iopadmap$STA_BANK_IP.i_reg_0_31": {
+      "I": [
+        {
+          "name": "i_reg_0",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 15,
+          "kind": "exact"
+        }
+      ],
+      "Y": []
+    },
+    "$iopadmap$STA_BANK_IP.i_reg_0_4": {
+      "I": [
+        {
+          "name": "i_reg_0",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 15,
+          "kind": "exact"
+        }
+      ],
+      "Y": []
+    },
+    "$iopadmap$STA_BANK_IP.i_reg_0_5": {
+      "I": [
+        {
+          "name": "i_reg_0",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 15,
+          "kind": "exact"
+        }
+      ],
+      "Y": []
+    },
+    "$iopadmap$STA_BANK_IP.i_reg_0_6": {
+      "I": [
+        {
+          "name": "i_reg_0",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 15,
+          "kind": "exact"
+        }
+      ],
+      "Y": []
+    },
+    "$iopadmap$STA_BANK_IP.i_reg_0_7": {
+      "I": [
+        {
+          "name": "i_reg_0",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 15,
+          "kind": "exact"
+        }
+      ],
+      "Y": []
+    },
+    "$iopadmap$STA_BANK_IP.i_reg_0_8": {
+      "I": [
+        {
+          "name": "i_reg_0",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 15,
+          "kind": "exact"
+        }
+      ],
+      "Y": []
+    },
+    "$iopadmap$STA_BANK_IP.i_reg_0_9": {
+      "I": [
+        {
+          "name": "i_reg_0",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 15,
+          "kind": "exact"
+        }
+      ],
+      "Y": []
+    },
+    "$iopadmap$STA_BANK_IP.i_reg_1": {
+      "I": [
+        {
+          "name": "i_reg_1",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 16,
+          "kind": "exact"
+        }
+      ],
+      "Y": []
+    },
+    "$iopadmap$STA_BANK_IP.i_reg_1_1": {
+      "I": [
+        {
+          "name": "i_reg_1",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 16,
+          "kind": "exact"
+        }
+      ],
+      "Y": []
+    },
+    "$iopadmap$STA_BANK_IP.i_reg_1_10": {
+      "I": [
+        {
+          "name": "i_reg_1",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 16,
+          "kind": "exact"
+        }
+      ],
+      "Y": []
+    },
+    "$iopadmap$STA_BANK_IP.i_reg_1_11": {
+      "I": [
+        {
+          "name": "i_reg_1",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 16,
+          "kind": "exact"
+        }
+      ],
+      "Y": []
+    },
+    "$iopadmap$STA_BANK_IP.i_reg_1_12": {
+      "I": [
+        {
+          "name": "i_reg_1",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 16,
+          "kind": "exact"
+        }
+      ],
+      "Y": []
+    },
+    "$iopadmap$STA_BANK_IP.i_reg_1_13": {
+      "I": [
+        {
+          "name": "i_reg_1",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 16,
+          "kind": "exact"
+        }
+      ],
+      "Y": []
+    },
+    "$iopadmap$STA_BANK_IP.i_reg_1_14": {
+      "I": [
+        {
+          "name": "i_reg_1",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 16,
+          "kind": "exact"
+        }
+      ],
+      "Y": []
+    },
+    "$iopadmap$STA_BANK_IP.i_reg_1_15": {
+      "I": [
+        {
+          "name": "i_reg_1",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 16,
+          "kind": "exact"
+        }
+      ],
+      "Y": []
+    },
+    "$iopadmap$STA_BANK_IP.i_reg_1_16": {
+      "I": [
+        {
+          "name": "i_reg_1",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 16,
+          "kind": "exact"
+        }
+      ],
+      "Y": []
+    },
+    "$iopadmap$STA_BANK_IP.i_reg_1_17": {
+      "I": [
+        {
+          "name": "i_reg_1",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 16,
+          "kind": "exact"
+        }
+      ],
+      "Y": []
+    },
+    "$iopadmap$STA_BANK_IP.i_reg_1_18": {
+      "I": [
+        {
+          "name": "i_reg_1",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 16,
+          "kind": "exact"
+        }
+      ],
+      "Y": []
+    },
+    "$iopadmap$STA_BANK_IP.i_reg_1_19": {
+      "I": [
+        {
+          "name": "i_reg_1",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 16,
+          "kind": "exact"
+        }
+      ],
+      "Y": []
+    },
+    "$iopadmap$STA_BANK_IP.i_reg_1_2": {
+      "I": [
+        {
+          "name": "i_reg_1",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 16,
+          "kind": "exact"
+        }
+      ],
+      "Y": []
+    },
+    "$iopadmap$STA_BANK_IP.i_reg_1_20": {
+      "I": [
+        {
+          "name": "i_reg_1",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 16,
+          "kind": "exact"
+        }
+      ],
+      "Y": []
+    },
+    "$iopadmap$STA_BANK_IP.i_reg_1_21": {
+      "I": [
+        {
+          "name": "i_reg_1",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 16,
+          "kind": "exact"
+        }
+      ],
+      "Y": []
+    },
+    "$iopadmap$STA_BANK_IP.i_reg_1_22": {
+      "I": [
+        {
+          "name": "i_reg_1",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 16,
+          "kind": "exact"
+        }
+      ],
+      "Y": []
+    },
+    "$iopadmap$STA_BANK_IP.i_reg_1_23": {
+      "I": [
+        {
+          "name": "i_reg_1",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 16,
+          "kind": "exact"
+        }
+      ],
+      "Y": []
+    },
+    "$iopadmap$STA_BANK_IP.i_reg_1_24": {
+      "I": [
+        {
+          "name": "i_reg_1",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 16,
+          "kind": "exact"
+        }
+      ],
+      "Y": []
+    },
+    "$iopadmap$STA_BANK_IP.i_reg_1_25": {
+      "I": [
+        {
+          "name": "i_reg_1",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 16,
+          "kind": "exact"
+        }
+      ],
+      "Y": []
+    },
+    "$iopadmap$STA_BANK_IP.i_reg_1_26": {
+      "I": [
+        {
+          "name": "i_reg_1",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 16,
+          "kind": "exact"
+        }
+      ],
+      "Y": []
+    },
+    "$iopadmap$STA_BANK_IP.i_reg_1_27": {
+      "I": [
+        {
+          "name": "i_reg_1",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 16,
+          "kind": "exact"
+        }
+      ],
+      "Y": []
+    },
+    "$iopadmap$STA_BANK_IP.i_reg_1_28": {
+      "I": [
+        {
+          "name": "i_reg_1",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 16,
+          "kind": "exact"
+        }
+      ],
+      "Y": []
+    },
+    "$iopadmap$STA_BANK_IP.i_reg_1_29": {
+      "I": [
+        {
+          "name": "i_reg_1",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 16,
+          "kind": "exact"
+        }
+      ],
+      "Y": []
+    },
+    "$iopadmap$STA_BANK_IP.i_reg_1_3": {
+      "I": [
+        {
+          "name": "i_reg_1",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 16,
+          "kind": "exact"
+        }
+      ],
+      "Y": []
+    },
+    "$iopadmap$STA_BANK_IP.i_reg_1_30": {
+      "I": [
+        {
+          "name": "i_reg_1",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 16,
+          "kind": "exact"
+        }
+      ],
+      "Y": []
+    },
+    "$iopadmap$STA_BANK_IP.i_reg_1_31": {
+      "I": [
+        {
+          "name": "i_reg_1",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 16,
+          "kind": "exact"
+        }
+      ],
+      "Y": []
+    },
+    "$iopadmap$STA_BANK_IP.i_reg_1_4": {
+      "I": [
+        {
+          "name": "i_reg_1",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 16,
+          "kind": "exact"
+        }
+      ],
+      "Y": []
+    },
+    "$iopadmap$STA_BANK_IP.i_reg_1_5": {
+      "I": [
+        {
+          "name": "i_reg_1",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 16,
+          "kind": "exact"
+        }
+      ],
+      "Y": []
+    },
+    "$iopadmap$STA_BANK_IP.i_reg_1_6": {
+      "I": [
+        {
+          "name": "i_reg_1",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 16,
+          "kind": "exact"
+        }
+      ],
+      "Y": []
+    },
+    "$iopadmap$STA_BANK_IP.i_reg_1_7": {
+      "I": [
+        {
+          "name": "i_reg_1",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 16,
+          "kind": "exact"
+        }
+      ],
+      "Y": []
+    },
+    "$iopadmap$STA_BANK_IP.i_reg_1_8": {
+      "I": [
+        {
+          "name": "i_reg_1",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 16,
+          "kind": "exact"
+        }
+      ],
+      "Y": []
+    },
+    "$iopadmap$STA_BANK_IP.i_reg_1_9": {
+      "I": [
+        {
+          "name": "i_reg_1",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 16,
+          "kind": "exact"
+        }
+      ],
+      "Y": []
+    },
+    "$iopadmap$STA_BANK_IP.i_reg_2": {
+      "I": [
+        {
+          "name": "i_reg_2",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 17,
+          "kind": "exact"
+        }
+      ],
+      "Y": []
+    },
+    "$iopadmap$STA_BANK_IP.i_reg_2_1": {
+      "I": [
+        {
+          "name": "i_reg_2",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 17,
+          "kind": "exact"
+        }
+      ],
+      "Y": []
+    },
+    "$iopadmap$STA_BANK_IP.i_reg_2_10": {
+      "I": [
+        {
+          "name": "i_reg_2",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 17,
+          "kind": "exact"
+        }
+      ],
+      "Y": []
+    },
+    "$iopadmap$STA_BANK_IP.i_reg_2_11": {
+      "I": [
+        {
+          "name": "i_reg_2",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 17,
+          "kind": "exact"
+        }
+      ],
+      "Y": []
+    },
+    "$iopadmap$STA_BANK_IP.i_reg_2_12": {
+      "I": [
+        {
+          "name": "i_reg_2",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 17,
+          "kind": "exact"
+        }
+      ],
+      "Y": []
+    },
+    "$iopadmap$STA_BANK_IP.i_reg_2_13": {
+      "I": [
+        {
+          "name": "i_reg_2",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 17,
+          "kind": "exact"
+        }
+      ],
+      "Y": []
+    },
+    "$iopadmap$STA_BANK_IP.i_reg_2_14": {
+      "I": [
+        {
+          "name": "i_reg_2",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 17,
+          "kind": "exact"
+        }
+      ],
+      "Y": []
+    },
+    "$iopadmap$STA_BANK_IP.i_reg_2_15": {
+      "I": [
+        {
+          "name": "i_reg_2",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 17,
+          "kind": "exact"
+        }
+      ],
+      "Y": []
+    },
+    "$iopadmap$STA_BANK_IP.i_reg_2_16": {
+      "I": [
+        {
+          "name": "i_reg_2",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 17,
+          "kind": "exact"
+        }
+      ],
+      "Y": []
+    },
+    "$iopadmap$STA_BANK_IP.i_reg_2_17": {
+      "I": [
+        {
+          "name": "i_reg_2",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 17,
+          "kind": "exact"
+        }
+      ],
+      "Y": []
+    },
+    "$iopadmap$STA_BANK_IP.i_reg_2_18": {
+      "I": [
+        {
+          "name": "i_reg_2",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 17,
+          "kind": "exact"
+        }
+      ],
+      "Y": []
+    },
+    "$iopadmap$STA_BANK_IP.i_reg_2_19": {
+      "I": [
+        {
+          "name": "i_reg_2",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 17,
+          "kind": "exact"
+        }
+      ],
+      "Y": []
+    },
+    "$iopadmap$STA_BANK_IP.i_reg_2_2": {
+      "I": [
+        {
+          "name": "i_reg_2",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 17,
+          "kind": "exact"
+        }
+      ],
+      "Y": []
+    },
+    "$iopadmap$STA_BANK_IP.i_reg_2_20": {
+      "I": [
+        {
+          "name": "i_reg_2",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 17,
+          "kind": "exact"
+        }
+      ],
+      "Y": []
+    },
+    "$iopadmap$STA_BANK_IP.i_reg_2_21": {
+      "I": [
+        {
+          "name": "i_reg_2",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 17,
+          "kind": "exact"
+        }
+      ],
+      "Y": []
+    },
+    "$iopadmap$STA_BANK_IP.i_reg_2_22": {
+      "I": [
+        {
+          "name": "i_reg_2",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 17,
+          "kind": "exact"
+        }
+      ],
+      "Y": []
+    },
+    "$iopadmap$STA_BANK_IP.i_reg_2_23": {
+      "I": [
+        {
+          "name": "i_reg_2",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 17,
+          "kind": "exact"
+        }
+      ],
+      "Y": []
+    },
+    "$iopadmap$STA_BANK_IP.i_reg_2_24": {
+      "I": [
+        {
+          "name": "i_reg_2",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 17,
+          "kind": "exact"
+        }
+      ],
+      "Y": []
+    },
+    "$iopadmap$STA_BANK_IP.i_reg_2_25": {
+      "I": [
+        {
+          "name": "i_reg_2",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 17,
+          "kind": "exact"
+        }
+      ],
+      "Y": []
+    },
+    "$iopadmap$STA_BANK_IP.i_reg_2_26": {
+      "I": [
+        {
+          "name": "i_reg_2",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 17,
+          "kind": "exact"
+        }
+      ],
+      "Y": []
+    },
+    "$iopadmap$STA_BANK_IP.i_reg_2_27": {
+      "I": [
+        {
+          "name": "i_reg_2",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 17,
+          "kind": "exact"
+        }
+      ],
+      "Y": []
+    },
+    "$iopadmap$STA_BANK_IP.i_reg_2_28": {
+      "I": [
+        {
+          "name": "i_reg_2",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 17,
+          "kind": "exact"
+        }
+      ],
+      "Y": []
+    },
+    "$iopadmap$STA_BANK_IP.i_reg_2_29": {
+      "I": [
+        {
+          "name": "i_reg_2",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 17,
+          "kind": "exact"
+        }
+      ],
+      "Y": []
+    },
+    "$iopadmap$STA_BANK_IP.i_reg_2_3": {
+      "I": [
+        {
+          "name": "i_reg_2",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 17,
+          "kind": "exact"
+        }
+      ],
+      "Y": []
+    },
+    "$iopadmap$STA_BANK_IP.i_reg_2_30": {
+      "I": [
+        {
+          "name": "i_reg_2",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 17,
+          "kind": "exact"
+        }
+      ],
+      "Y": []
+    },
+    "$iopadmap$STA_BANK_IP.i_reg_2_31": {
+      "I": [
+        {
+          "name": "i_reg_2",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 17,
+          "kind": "exact"
+        }
+      ],
+      "Y": []
+    },
+    "$iopadmap$STA_BANK_IP.i_reg_2_4": {
+      "I": [
+        {
+          "name": "i_reg_2",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 17,
+          "kind": "exact"
+        }
+      ],
+      "Y": []
+    },
+    "$iopadmap$STA_BANK_IP.i_reg_2_5": {
+      "I": [
+        {
+          "name": "i_reg_2",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 17,
+          "kind": "exact"
+        }
+      ],
+      "Y": []
+    },
+    "$iopadmap$STA_BANK_IP.i_reg_2_6": {
+      "I": [
+        {
+          "name": "i_reg_2",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 17,
+          "kind": "exact"
+        }
+      ],
+      "Y": []
+    },
+    "$iopadmap$STA_BANK_IP.i_reg_2_7": {
+      "I": [
+        {
+          "name": "i_reg_2",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 17,
+          "kind": "exact"
+        }
+      ],
+      "Y": []
+    },
+    "$iopadmap$STA_BANK_IP.i_reg_2_8": {
+      "I": [
+        {
+          "name": "i_reg_2",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 17,
+          "kind": "exact"
+        }
+      ],
+      "Y": []
+    },
+    "$iopadmap$STA_BANK_IP.i_reg_2_9": {
+      "I": [
+        {
+          "name": "i_reg_2",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 17,
+          "kind": "exact"
+        }
+      ],
+      "Y": []
+    },
+    "$iopadmap$STA_BANK_IP.i_reg_3": {
+      "I": [
+        {
+          "name": "i_reg_3",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 18,
+          "kind": "exact"
+        }
+      ],
+      "Y": []
+    },
+    "$iopadmap$STA_BANK_IP.i_reg_3_1": {
+      "I": [
+        {
+          "name": "i_reg_3",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 18,
+          "kind": "exact"
+        }
+      ],
+      "Y": []
+    },
+    "$iopadmap$STA_BANK_IP.i_reg_3_10": {
+      "I": [
+        {
+          "name": "i_reg_3",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 18,
+          "kind": "exact"
+        }
+      ],
+      "Y": []
+    },
+    "$iopadmap$STA_BANK_IP.i_reg_3_11": {
+      "I": [
+        {
+          "name": "i_reg_3",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 18,
+          "kind": "exact"
+        }
+      ],
+      "Y": []
+    },
+    "$iopadmap$STA_BANK_IP.i_reg_3_12": {
+      "I": [
+        {
+          "name": "i_reg_3",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 18,
+          "kind": "exact"
+        }
+      ],
+      "Y": []
+    },
+    "$iopadmap$STA_BANK_IP.i_reg_3_13": {
+      "I": [
+        {
+          "name": "i_reg_3",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 18,
+          "kind": "exact"
+        }
+      ],
+      "Y": []
+    },
+    "$iopadmap$STA_BANK_IP.i_reg_3_14": {
+      "I": [
+        {
+          "name": "i_reg_3",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 18,
+          "kind": "exact"
+        }
+      ],
+      "Y": []
+    },
+    "$iopadmap$STA_BANK_IP.i_reg_3_15": {
+      "I": [
+        {
+          "name": "i_reg_3",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 18,
+          "kind": "exact"
+        }
+      ],
+      "Y": []
+    },
+    "$iopadmap$STA_BANK_IP.i_reg_3_16": {
+      "I": [
+        {
+          "name": "i_reg_3",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 18,
+          "kind": "exact"
+        }
+      ],
+      "Y": []
+    },
+    "$iopadmap$STA_BANK_IP.i_reg_3_17": {
+      "I": [
+        {
+          "name": "i_reg_3",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 18,
+          "kind": "exact"
+        }
+      ],
+      "Y": []
+    },
+    "$iopadmap$STA_BANK_IP.i_reg_3_18": {
+      "I": [
+        {
+          "name": "i_reg_3",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 18,
+          "kind": "exact"
+        }
+      ],
+      "Y": []
+    },
+    "$iopadmap$STA_BANK_IP.i_reg_3_19": {
+      "I": [
+        {
+          "name": "i_reg_3",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 18,
+          "kind": "exact"
+        }
+      ],
+      "Y": []
+    },
+    "$iopadmap$STA_BANK_IP.i_reg_3_2": {
+      "I": [
+        {
+          "name": "i_reg_3",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 18,
+          "kind": "exact"
+        }
+      ],
+      "Y": []
+    },
+    "$iopadmap$STA_BANK_IP.i_reg_3_20": {
+      "I": [
+        {
+          "name": "i_reg_3",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 18,
+          "kind": "exact"
+        }
+      ],
+      "Y": []
+    },
+    "$iopadmap$STA_BANK_IP.i_reg_3_21": {
+      "I": [
+        {
+          "name": "i_reg_3",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 18,
+          "kind": "exact"
+        }
+      ],
+      "Y": []
+    },
+    "$iopadmap$STA_BANK_IP.i_reg_3_22": {
+      "I": [
+        {
+          "name": "i_reg_3",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 18,
+          "kind": "exact"
+        }
+      ],
+      "Y": []
+    },
+    "$iopadmap$STA_BANK_IP.i_reg_3_23": {
+      "I": [
+        {
+          "name": "i_reg_3",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 18,
+          "kind": "exact"
+        }
+      ],
+      "Y": []
+    },
+    "$iopadmap$STA_BANK_IP.i_reg_3_24": {
+      "I": [
+        {
+          "name": "i_reg_3",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 18,
+          "kind": "exact"
+        }
+      ],
+      "Y": []
+    },
+    "$iopadmap$STA_BANK_IP.i_reg_3_25": {
+      "I": [
+        {
+          "name": "i_reg_3",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 18,
+          "kind": "exact"
+        }
+      ],
+      "Y": []
+    },
+    "$iopadmap$STA_BANK_IP.i_reg_3_26": {
+      "I": [
+        {
+          "name": "i_reg_3",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 18,
+          "kind": "exact"
+        }
+      ],
+      "Y": []
+    },
+    "$iopadmap$STA_BANK_IP.i_reg_3_27": {
+      "I": [
+        {
+          "name": "i_reg_3",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 18,
+          "kind": "exact"
+        }
+      ],
+      "Y": []
+    },
+    "$iopadmap$STA_BANK_IP.i_reg_3_28": {
+      "I": [
+        {
+          "name": "i_reg_3",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 18,
+          "kind": "exact"
+        }
+      ],
+      "Y": []
+    },
+    "$iopadmap$STA_BANK_IP.i_reg_3_29": {
+      "I": [
+        {
+          "name": "i_reg_3",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 18,
+          "kind": "exact"
+        }
+      ],
+      "Y": []
+    },
+    "$iopadmap$STA_BANK_IP.i_reg_3_3": {
+      "I": [
+        {
+          "name": "i_reg_3",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 18,
+          "kind": "exact"
+        }
+      ],
+      "Y": []
+    },
+    "$iopadmap$STA_BANK_IP.i_reg_3_30": {
+      "I": [
+        {
+          "name": "i_reg_3",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 18,
+          "kind": "exact"
+        }
+      ],
+      "Y": []
+    },
+    "$iopadmap$STA_BANK_IP.i_reg_3_31": {
+      "I": [
+        {
+          "name": "i_reg_3",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 18,
+          "kind": "exact"
+        }
+      ],
+      "Y": []
+    },
+    "$iopadmap$STA_BANK_IP.i_reg_3_4": {
+      "I": [
+        {
+          "name": "i_reg_3",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 18,
+          "kind": "exact"
+        }
+      ],
+      "Y": []
+    },
+    "$iopadmap$STA_BANK_IP.i_reg_3_5": {
+      "I": [
+        {
+          "name": "i_reg_3",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 18,
+          "kind": "exact"
+        }
+      ],
+      "Y": []
+    },
+    "$iopadmap$STA_BANK_IP.i_reg_3_6": {
+      "I": [
+        {
+          "name": "i_reg_3",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 18,
+          "kind": "exact"
+        }
+      ],
+      "Y": []
+    },
+    "$iopadmap$STA_BANK_IP.i_reg_3_7": {
+      "I": [
+        {
+          "name": "i_reg_3",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 18,
+          "kind": "exact"
+        }
+      ],
+      "Y": []
+    },
+    "$iopadmap$STA_BANK_IP.i_reg_3_8": {
+      "I": [
+        {
+          "name": "i_reg_3",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 18,
+          "kind": "exact"
+        }
+      ],
+      "Y": []
+    },
+    "$iopadmap$STA_BANK_IP.i_reg_3_9": {
+      "I": [
+        {
+          "name": "i_reg_3",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 18,
+          "kind": "exact"
+        }
+      ],
+      "Y": []
+    },
+    "$iopadmap$STA_BANK_IP.i_reg_4": {
+      "I": [
+        {
+          "name": "i_reg_4",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 19,
+          "kind": "exact"
+        }
+      ],
+      "Y": []
+    },
+    "$iopadmap$STA_BANK_IP.i_reg_4_1": {
+      "I": [
+        {
+          "name": "i_reg_4",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 19,
+          "kind": "exact"
+        }
+      ],
+      "Y": []
+    },
+    "$iopadmap$STA_BANK_IP.i_reg_4_10": {
+      "I": [
+        {
+          "name": "i_reg_4",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 19,
+          "kind": "exact"
+        }
+      ],
+      "Y": []
+    },
+    "$iopadmap$STA_BANK_IP.i_reg_4_11": {
+      "I": [
+        {
+          "name": "i_reg_4",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 19,
+          "kind": "exact"
+        }
+      ],
+      "Y": []
+    },
+    "$iopadmap$STA_BANK_IP.i_reg_4_12": {
+      "I": [
+        {
+          "name": "i_reg_4",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 19,
+          "kind": "exact"
+        }
+      ],
+      "Y": []
+    },
+    "$iopadmap$STA_BANK_IP.i_reg_4_13": {
+      "I": [
+        {
+          "name": "i_reg_4",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 19,
+          "kind": "exact"
+        }
+      ],
+      "Y": []
+    },
+    "$iopadmap$STA_BANK_IP.i_reg_4_14": {
+      "I": [
+        {
+          "name": "i_reg_4",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 19,
+          "kind": "exact"
+        }
+      ],
+      "Y": []
+    },
+    "$iopadmap$STA_BANK_IP.i_reg_4_15": {
+      "I": [
+        {
+          "name": "i_reg_4",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 19,
+          "kind": "exact"
+        }
+      ],
+      "Y": []
+    },
+    "$iopadmap$STA_BANK_IP.i_reg_4_16": {
+      "I": [
+        {
+          "name": "i_reg_4",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 19,
+          "kind": "exact"
+        }
+      ],
+      "Y": []
+    },
+    "$iopadmap$STA_BANK_IP.i_reg_4_17": {
+      "I": [
+        {
+          "name": "i_reg_4",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 19,
+          "kind": "exact"
+        }
+      ],
+      "Y": []
+    },
+    "$iopadmap$STA_BANK_IP.i_reg_4_18": {
+      "I": [
+        {
+          "name": "i_reg_4",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 19,
+          "kind": "exact"
+        }
+      ],
+      "Y": []
+    },
+    "$iopadmap$STA_BANK_IP.i_reg_4_19": {
+      "I": [
+        {
+          "name": "i_reg_4",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 19,
+          "kind": "exact"
+        }
+      ],
+      "Y": []
+    },
+    "$iopadmap$STA_BANK_IP.i_reg_4_2": {
+      "I": [
+        {
+          "name": "i_reg_4",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 19,
+          "kind": "exact"
+        }
+      ],
+      "Y": []
+    },
+    "$iopadmap$STA_BANK_IP.i_reg_4_20": {
+      "I": [
+        {
+          "name": "i_reg_4",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 19,
+          "kind": "exact"
+        }
+      ],
+      "Y": []
+    },
+    "$iopadmap$STA_BANK_IP.i_reg_4_21": {
+      "I": [
+        {
+          "name": "i_reg_4",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 19,
+          "kind": "exact"
+        }
+      ],
+      "Y": []
+    },
+    "$iopadmap$STA_BANK_IP.i_reg_4_22": {
+      "I": [
+        {
+          "name": "i_reg_4",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 19,
+          "kind": "exact"
+        }
+      ],
+      "Y": []
+    },
+    "$iopadmap$STA_BANK_IP.i_reg_4_23": {
+      "I": [
+        {
+          "name": "i_reg_4",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 19,
+          "kind": "exact"
+        }
+      ],
+      "Y": []
+    },
+    "$iopadmap$STA_BANK_IP.i_reg_4_24": {
+      "I": [
+        {
+          "name": "i_reg_4",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 19,
+          "kind": "exact"
+        }
+      ],
+      "Y": []
+    },
+    "$iopadmap$STA_BANK_IP.i_reg_4_25": {
+      "I": [
+        {
+          "name": "i_reg_4",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 19,
+          "kind": "exact"
+        }
+      ],
+      "Y": []
+    },
+    "$iopadmap$STA_BANK_IP.i_reg_4_26": {
+      "I": [
+        {
+          "name": "i_reg_4",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 19,
+          "kind": "exact"
+        }
+      ],
+      "Y": []
+    },
+    "$iopadmap$STA_BANK_IP.i_reg_4_27": {
+      "I": [
+        {
+          "name": "i_reg_4",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 19,
+          "kind": "exact"
+        }
+      ],
+      "Y": []
+    },
+    "$iopadmap$STA_BANK_IP.i_reg_4_28": {
+      "I": [
+        {
+          "name": "i_reg_4",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 19,
+          "kind": "exact"
+        }
+      ],
+      "Y": []
+    },
+    "$iopadmap$STA_BANK_IP.i_reg_4_29": {
+      "I": [
+        {
+          "name": "i_reg_4",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 19,
+          "kind": "exact"
+        }
+      ],
+      "Y": []
+    },
+    "$iopadmap$STA_BANK_IP.i_reg_4_3": {
+      "I": [
+        {
+          "name": "i_reg_4",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 19,
+          "kind": "exact"
+        }
+      ],
+      "Y": []
+    },
+    "$iopadmap$STA_BANK_IP.i_reg_4_30": {
+      "I": [
+        {
+          "name": "i_reg_4",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 19,
+          "kind": "exact"
+        }
+      ],
+      "Y": []
+    },
+    "$iopadmap$STA_BANK_IP.i_reg_4_31": {
+      "I": [
+        {
+          "name": "i_reg_4",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 19,
+          "kind": "exact"
+        }
+      ],
+      "Y": []
+    },
+    "$iopadmap$STA_BANK_IP.i_reg_4_4": {
+      "I": [
+        {
+          "name": "i_reg_4",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 19,
+          "kind": "exact"
+        }
+      ],
+      "Y": []
+    },
+    "$iopadmap$STA_BANK_IP.i_reg_4_5": {
+      "I": [
+        {
+          "name": "i_reg_4",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 19,
+          "kind": "exact"
+        }
+      ],
+      "Y": []
+    },
+    "$iopadmap$STA_BANK_IP.i_reg_4_6": {
+      "I": [
+        {
+          "name": "i_reg_4",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 19,
+          "kind": "exact"
+        }
+      ],
+      "Y": []
+    },
+    "$iopadmap$STA_BANK_IP.i_reg_4_7": {
+      "I": [
+        {
+          "name": "i_reg_4",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 19,
+          "kind": "exact"
+        }
+      ],
+      "Y": []
+    },
+    "$iopadmap$STA_BANK_IP.i_reg_4_8": {
+      "I": [
+        {
+          "name": "i_reg_4",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 19,
+          "kind": "exact"
+        }
+      ],
+      "Y": []
+    },
+    "$iopadmap$STA_BANK_IP.i_reg_4_9": {
+      "I": [
+        {
+          "name": "i_reg_4",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 19,
+          "kind": "exact"
+        }
+      ],
+      "Y": []
+    },
+    "$iopadmap$STA_BANK_IP.i_reg_5": {
+      "I": [
+        {
+          "name": "i_reg_5",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 20,
+          "kind": "exact"
+        }
+      ],
+      "Y": []
+    },
+    "$iopadmap$STA_BANK_IP.i_reg_5_1": {
+      "I": [
+        {
+          "name": "i_reg_5",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 20,
+          "kind": "exact"
+        }
+      ],
+      "Y": []
+    },
+    "$iopadmap$STA_BANK_IP.i_reg_5_10": {
+      "I": [
+        {
+          "name": "i_reg_5",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 20,
+          "kind": "exact"
+        }
+      ],
+      "Y": []
+    },
+    "$iopadmap$STA_BANK_IP.i_reg_5_11": {
+      "I": [
+        {
+          "name": "i_reg_5",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 20,
+          "kind": "exact"
+        }
+      ],
+      "Y": []
+    },
+    "$iopadmap$STA_BANK_IP.i_reg_5_12": {
+      "I": [
+        {
+          "name": "i_reg_5",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 20,
+          "kind": "exact"
+        }
+      ],
+      "Y": []
+    },
+    "$iopadmap$STA_BANK_IP.i_reg_5_13": {
+      "I": [
+        {
+          "name": "i_reg_5",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 20,
+          "kind": "exact"
+        }
+      ],
+      "Y": []
+    },
+    "$iopadmap$STA_BANK_IP.i_reg_5_14": {
+      "I": [
+        {
+          "name": "i_reg_5",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 20,
+          "kind": "exact"
+        }
+      ],
+      "Y": []
+    },
+    "$iopadmap$STA_BANK_IP.i_reg_5_15": {
+      "I": [
+        {
+          "name": "i_reg_5",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 20,
+          "kind": "exact"
+        }
+      ],
+      "Y": []
+    },
+    "$iopadmap$STA_BANK_IP.i_reg_5_16": {
+      "I": [
+        {
+          "name": "i_reg_5",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 20,
+          "kind": "exact"
+        }
+      ],
+      "Y": []
+    },
+    "$iopadmap$STA_BANK_IP.i_reg_5_17": {
+      "I": [
+        {
+          "name": "i_reg_5",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 20,
+          "kind": "exact"
+        }
+      ],
+      "Y": []
+    },
+    "$iopadmap$STA_BANK_IP.i_reg_5_18": {
+      "I": [
+        {
+          "name": "i_reg_5",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 20,
+          "kind": "exact"
+        }
+      ],
+      "Y": []
+    },
+    "$iopadmap$STA_BANK_IP.i_reg_5_19": {
+      "I": [
+        {
+          "name": "i_reg_5",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 20,
+          "kind": "exact"
+        }
+      ],
+      "Y": []
+    },
+    "$iopadmap$STA_BANK_IP.i_reg_5_2": {
+      "I": [
+        {
+          "name": "i_reg_5",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 20,
+          "kind": "exact"
+        }
+      ],
+      "Y": []
+    },
+    "$iopadmap$STA_BANK_IP.i_reg_5_20": {
+      "I": [
+        {
+          "name": "i_reg_5",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 20,
+          "kind": "exact"
+        }
+      ],
+      "Y": []
+    },
+    "$iopadmap$STA_BANK_IP.i_reg_5_21": {
+      "I": [
+        {
+          "name": "i_reg_5",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 20,
+          "kind": "exact"
+        }
+      ],
+      "Y": []
+    },
+    "$iopadmap$STA_BANK_IP.i_reg_5_22": {
+      "I": [
+        {
+          "name": "i_reg_5",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 20,
+          "kind": "exact"
+        }
+      ],
+      "Y": []
+    },
+    "$iopadmap$STA_BANK_IP.i_reg_5_23": {
+      "I": [
+        {
+          "name": "i_reg_5",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 20,
+          "kind": "exact"
+        }
+      ],
+      "Y": []
+    },
+    "$iopadmap$STA_BANK_IP.i_reg_5_24": {
+      "I": [
+        {
+          "name": "i_reg_5",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 20,
+          "kind": "exact"
+        }
+      ],
+      "Y": []
+    },
+    "$iopadmap$STA_BANK_IP.i_reg_5_25": {
+      "I": [
+        {
+          "name": "i_reg_5",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 20,
+          "kind": "exact"
+        }
+      ],
+      "Y": []
+    },
+    "$iopadmap$STA_BANK_IP.i_reg_5_26": {
+      "I": [
+        {
+          "name": "i_reg_5",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 20,
+          "kind": "exact"
+        }
+      ],
+      "Y": []
+    },
+    "$iopadmap$STA_BANK_IP.i_reg_5_27": {
+      "I": [
+        {
+          "name": "i_reg_5",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 20,
+          "kind": "exact"
+        }
+      ],
+      "Y": []
+    },
+    "$iopadmap$STA_BANK_IP.i_reg_5_28": {
+      "I": [
+        {
+          "name": "i_reg_5",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 20,
+          "kind": "exact"
+        }
+      ],
+      "Y": []
+    },
+    "$iopadmap$STA_BANK_IP.i_reg_5_29": {
+      "I": [
+        {
+          "name": "i_reg_5",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 20,
+          "kind": "exact"
+        }
+      ],
+      "Y": []
+    },
+    "$iopadmap$STA_BANK_IP.i_reg_5_3": {
+      "I": [
+        {
+          "name": "i_reg_5",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 20,
+          "kind": "exact"
+        }
+      ],
+      "Y": []
+    },
+    "$iopadmap$STA_BANK_IP.i_reg_5_30": {
+      "I": [
+        {
+          "name": "i_reg_5",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 20,
+          "kind": "exact"
+        }
+      ],
+      "Y": []
+    },
+    "$iopadmap$STA_BANK_IP.i_reg_5_31": {
+      "I": [
+        {
+          "name": "i_reg_5",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 20,
+          "kind": "exact"
+        }
+      ],
+      "Y": []
+    },
+    "$iopadmap$STA_BANK_IP.i_reg_5_4": {
+      "I": [
+        {
+          "name": "i_reg_5",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 20,
+          "kind": "exact"
+        }
+      ],
+      "Y": []
+    },
+    "$iopadmap$STA_BANK_IP.i_reg_5_5": {
+      "I": [
+        {
+          "name": "i_reg_5",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 20,
+          "kind": "exact"
+        }
+      ],
+      "Y": []
+    },
+    "$iopadmap$STA_BANK_IP.i_reg_5_6": {
+      "I": [
+        {
+          "name": "i_reg_5",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 20,
+          "kind": "exact"
+        }
+      ],
+      "Y": []
+    },
+    "$iopadmap$STA_BANK_IP.i_reg_5_7": {
+      "I": [
+        {
+          "name": "i_reg_5",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 20,
+          "kind": "exact"
+        }
+      ],
+      "Y": []
+    },
+    "$iopadmap$STA_BANK_IP.i_reg_5_8": {
+      "I": [
+        {
+          "name": "i_reg_5",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 20,
+          "kind": "exact"
+        }
+      ],
+      "Y": []
+    },
+    "$iopadmap$STA_BANK_IP.i_reg_5_9": {
+      "I": [
+        {
+          "name": "i_reg_5",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 20,
+          "kind": "exact"
+        }
+      ],
+      "Y": []
+    },
+    "$iopadmap$STA_BANK_IP.i_reg_6": {
+      "I": [
+        {
+          "name": "i_reg_6",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 21,
+          "kind": "exact"
+        }
+      ],
+      "Y": []
+    },
+    "$iopadmap$STA_BANK_IP.i_reg_6_1": {
+      "I": [
+        {
+          "name": "i_reg_6",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 21,
+          "kind": "exact"
+        }
+      ],
+      "Y": []
+    },
+    "$iopadmap$STA_BANK_IP.i_reg_6_10": {
+      "I": [
+        {
+          "name": "i_reg_6",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 21,
+          "kind": "exact"
+        }
+      ],
+      "Y": []
+    },
+    "$iopadmap$STA_BANK_IP.i_reg_6_11": {
+      "I": [
+        {
+          "name": "i_reg_6",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 21,
+          "kind": "exact"
+        }
+      ],
+      "Y": []
+    },
+    "$iopadmap$STA_BANK_IP.i_reg_6_12": {
+      "I": [
+        {
+          "name": "i_reg_6",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 21,
+          "kind": "exact"
+        }
+      ],
+      "Y": []
+    },
+    "$iopadmap$STA_BANK_IP.i_reg_6_13": {
+      "I": [
+        {
+          "name": "i_reg_6",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 21,
+          "kind": "exact"
+        }
+      ],
+      "Y": []
+    },
+    "$iopadmap$STA_BANK_IP.i_reg_6_14": {
+      "I": [
+        {
+          "name": "i_reg_6",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 21,
+          "kind": "exact"
+        }
+      ],
+      "Y": []
+    },
+    "$iopadmap$STA_BANK_IP.i_reg_6_15": {
+      "I": [
+        {
+          "name": "i_reg_6",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 21,
+          "kind": "exact"
+        }
+      ],
+      "Y": []
+    },
+    "$iopadmap$STA_BANK_IP.i_reg_6_16": {
+      "I": [
+        {
+          "name": "i_reg_6",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 21,
+          "kind": "exact"
+        }
+      ],
+      "Y": []
+    },
+    "$iopadmap$STA_BANK_IP.i_reg_6_17": {
+      "I": [
+        {
+          "name": "i_reg_6",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 21,
+          "kind": "exact"
+        }
+      ],
+      "Y": []
+    },
+    "$iopadmap$STA_BANK_IP.i_reg_6_18": {
+      "I": [
+        {
+          "name": "i_reg_6",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 21,
+          "kind": "exact"
+        }
+      ],
+      "Y": []
+    },
+    "$iopadmap$STA_BANK_IP.i_reg_6_19": {
+      "I": [
+        {
+          "name": "i_reg_6",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 21,
+          "kind": "exact"
+        }
+      ],
+      "Y": []
+    },
+    "$iopadmap$STA_BANK_IP.i_reg_6_2": {
+      "I": [
+        {
+          "name": "i_reg_6",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 21,
+          "kind": "exact"
+        }
+      ],
+      "Y": []
+    },
+    "$iopadmap$STA_BANK_IP.i_reg_6_20": {
+      "I": [
+        {
+          "name": "i_reg_6",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 21,
+          "kind": "exact"
+        }
+      ],
+      "Y": []
+    },
+    "$iopadmap$STA_BANK_IP.i_reg_6_21": {
+      "I": [
+        {
+          "name": "i_reg_6",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 21,
+          "kind": "exact"
+        }
+      ],
+      "Y": []
+    },
+    "$iopadmap$STA_BANK_IP.i_reg_6_22": {
+      "I": [
+        {
+          "name": "i_reg_6",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 21,
+          "kind": "exact"
+        }
+      ],
+      "Y": []
+    },
+    "$iopadmap$STA_BANK_IP.i_reg_6_23": {
+      "I": [
+        {
+          "name": "i_reg_6",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 21,
+          "kind": "exact"
+        }
+      ],
+      "Y": []
+    },
+    "$iopadmap$STA_BANK_IP.i_reg_6_24": {
+      "I": [
+        {
+          "name": "i_reg_6",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 21,
+          "kind": "exact"
+        }
+      ],
+      "Y": []
+    },
+    "$iopadmap$STA_BANK_IP.i_reg_6_25": {
+      "I": [
+        {
+          "name": "i_reg_6",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 21,
+          "kind": "exact"
+        }
+      ],
+      "Y": []
+    },
+    "$iopadmap$STA_BANK_IP.i_reg_6_26": {
+      "I": [
+        {
+          "name": "i_reg_6",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 21,
+          "kind": "exact"
+        }
+      ],
+      "Y": []
+    },
+    "$iopadmap$STA_BANK_IP.i_reg_6_27": {
+      "I": [
+        {
+          "name": "i_reg_6",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 21,
+          "kind": "exact"
+        }
+      ],
+      "Y": []
+    },
+    "$iopadmap$STA_BANK_IP.i_reg_6_28": {
+      "I": [
+        {
+          "name": "i_reg_6",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 21,
+          "kind": "exact"
+        }
+      ],
+      "Y": []
+    },
+    "$iopadmap$STA_BANK_IP.i_reg_6_29": {
+      "I": [
+        {
+          "name": "i_reg_6",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 21,
+          "kind": "exact"
+        }
+      ],
+      "Y": []
+    },
+    "$iopadmap$STA_BANK_IP.i_reg_6_3": {
+      "I": [
+        {
+          "name": "i_reg_6",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 21,
+          "kind": "exact"
+        }
+      ],
+      "Y": []
+    },
+    "$iopadmap$STA_BANK_IP.i_reg_6_30": {
+      "I": [
+        {
+          "name": "i_reg_6",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 21,
+          "kind": "exact"
+        }
+      ],
+      "Y": []
+    },
+    "$iopadmap$STA_BANK_IP.i_reg_6_31": {
+      "I": [
+        {
+          "name": "i_reg_6",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 21,
+          "kind": "exact"
+        }
+      ],
+      "Y": []
+    },
+    "$iopadmap$STA_BANK_IP.i_reg_6_4": {
+      "I": [
+        {
+          "name": "i_reg_6",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 21,
+          "kind": "exact"
+        }
+      ],
+      "Y": []
+    },
+    "$iopadmap$STA_BANK_IP.i_reg_6_5": {
+      "I": [
+        {
+          "name": "i_reg_6",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 21,
+          "kind": "exact"
+        }
+      ],
+      "Y": []
+    },
+    "$iopadmap$STA_BANK_IP.i_reg_6_6": {
+      "I": [
+        {
+          "name": "i_reg_6",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 21,
+          "kind": "exact"
+        }
+      ],
+      "Y": []
+    },
+    "$iopadmap$STA_BANK_IP.i_reg_6_7": {
+      "I": [
+        {
+          "name": "i_reg_6",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 21,
+          "kind": "exact"
+        }
+      ],
+      "Y": []
+    },
+    "$iopadmap$STA_BANK_IP.i_reg_6_8": {
+      "I": [
+        {
+          "name": "i_reg_6",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 21,
+          "kind": "exact"
+        }
+      ],
+      "Y": []
+    },
+    "$iopadmap$STA_BANK_IP.i_reg_6_9": {
+      "I": [
+        {
+          "name": "i_reg_6",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 21,
+          "kind": "exact"
+        }
+      ],
+      "Y": []
+    },
+    "$iopadmap$STA_BANK_IP.i_reg_7": {
+      "I": [
+        {
+          "name": "i_reg_7",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 22,
+          "kind": "exact"
+        }
+      ],
+      "Y": []
+    },
+    "$iopadmap$STA_BANK_IP.i_reg_7_1": {
+      "I": [
+        {
+          "name": "i_reg_7",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 22,
+          "kind": "exact"
+        }
+      ],
+      "Y": []
+    },
+    "$iopadmap$STA_BANK_IP.i_reg_7_10": {
+      "I": [
+        {
+          "name": "i_reg_7",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 22,
+          "kind": "exact"
+        }
+      ],
+      "Y": []
+    },
+    "$iopadmap$STA_BANK_IP.i_reg_7_11": {
+      "I": [
+        {
+          "name": "i_reg_7",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 22,
+          "kind": "exact"
+        }
+      ],
+      "Y": []
+    },
+    "$iopadmap$STA_BANK_IP.i_reg_7_12": {
+      "I": [
+        {
+          "name": "i_reg_7",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 22,
+          "kind": "exact"
+        }
+      ],
+      "Y": []
+    },
+    "$iopadmap$STA_BANK_IP.i_reg_7_13": {
+      "I": [
+        {
+          "name": "i_reg_7",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 22,
+          "kind": "exact"
+        }
+      ],
+      "Y": []
+    },
+    "$iopadmap$STA_BANK_IP.i_reg_7_14": {
+      "I": [
+        {
+          "name": "i_reg_7",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 22,
+          "kind": "exact"
+        }
+      ],
+      "Y": []
+    },
+    "$iopadmap$STA_BANK_IP.i_reg_7_15": {
+      "I": [
+        {
+          "name": "i_reg_7",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 22,
+          "kind": "exact"
+        }
+      ],
+      "Y": []
+    },
+    "$iopadmap$STA_BANK_IP.i_reg_7_16": {
+      "I": [
+        {
+          "name": "i_reg_7",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 22,
+          "kind": "exact"
+        }
+      ],
+      "Y": []
+    },
+    "$iopadmap$STA_BANK_IP.i_reg_7_17": {
+      "I": [
+        {
+          "name": "i_reg_7",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 22,
+          "kind": "exact"
+        }
+      ],
+      "Y": []
+    },
+    "$iopadmap$STA_BANK_IP.i_reg_7_18": {
+      "I": [
+        {
+          "name": "i_reg_7",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 22,
+          "kind": "exact"
+        }
+      ],
+      "Y": []
+    },
+    "$iopadmap$STA_BANK_IP.i_reg_7_19": {
+      "I": [
+        {
+          "name": "i_reg_7",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 22,
+          "kind": "exact"
+        }
+      ],
+      "Y": []
+    },
+    "$iopadmap$STA_BANK_IP.i_reg_7_2": {
+      "I": [
+        {
+          "name": "i_reg_7",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 22,
+          "kind": "exact"
+        }
+      ],
+      "Y": []
+    },
+    "$iopadmap$STA_BANK_IP.i_reg_7_20": {
+      "I": [
+        {
+          "name": "i_reg_7",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 22,
+          "kind": "exact"
+        }
+      ],
+      "Y": []
+    },
+    "$iopadmap$STA_BANK_IP.i_reg_7_21": {
+      "I": [
+        {
+          "name": "i_reg_7",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 22,
+          "kind": "exact"
+        }
+      ],
+      "Y": []
+    },
+    "$iopadmap$STA_BANK_IP.i_reg_7_22": {
+      "I": [
+        {
+          "name": "i_reg_7",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 22,
+          "kind": "exact"
+        }
+      ],
+      "Y": []
+    },
+    "$iopadmap$STA_BANK_IP.i_reg_7_23": {
+      "I": [
+        {
+          "name": "i_reg_7",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 22,
+          "kind": "exact"
+        }
+      ],
+      "Y": []
+    },
+    "$iopadmap$STA_BANK_IP.i_reg_7_24": {
+      "I": [
+        {
+          "name": "i_reg_7",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 22,
+          "kind": "exact"
+        }
+      ],
+      "Y": []
+    },
+    "$iopadmap$STA_BANK_IP.i_reg_7_25": {
+      "I": [
+        {
+          "name": "i_reg_7",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 22,
+          "kind": "exact"
+        }
+      ],
+      "Y": []
+    },
+    "$iopadmap$STA_BANK_IP.i_reg_7_26": {
+      "I": [
+        {
+          "name": "i_reg_7",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 22,
+          "kind": "exact"
+        }
+      ],
+      "Y": []
+    },
+    "$iopadmap$STA_BANK_IP.i_reg_7_27": {
+      "I": [
+        {
+          "name": "i_reg_7",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 22,
+          "kind": "exact"
+        }
+      ],
+      "Y": []
+    },
+    "$iopadmap$STA_BANK_IP.i_reg_7_28": {
+      "I": [
+        {
+          "name": "i_reg_7",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 22,
+          "kind": "exact"
+        }
+      ],
+      "Y": []
+    },
+    "$iopadmap$STA_BANK_IP.i_reg_7_29": {
+      "I": [
+        {
+          "name": "i_reg_7",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 22,
+          "kind": "exact"
+        }
+      ],
+      "Y": []
+    },
+    "$iopadmap$STA_BANK_IP.i_reg_7_3": {
+      "I": [
+        {
+          "name": "i_reg_7",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 22,
+          "kind": "exact"
+        }
+      ],
+      "Y": []
+    },
+    "$iopadmap$STA_BANK_IP.i_reg_7_30": {
+      "I": [
+        {
+          "name": "i_reg_7",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 22,
+          "kind": "exact"
+        }
+      ],
+      "Y": []
+    },
+    "$iopadmap$STA_BANK_IP.i_reg_7_31": {
+      "I": [
+        {
+          "name": "i_reg_7",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 22,
+          "kind": "exact"
+        }
+      ],
+      "Y": []
+    },
+    "$iopadmap$STA_BANK_IP.i_reg_7_4": {
+      "I": [
+        {
+          "name": "i_reg_7",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 22,
+          "kind": "exact"
+        }
+      ],
+      "Y": []
+    },
+    "$iopadmap$STA_BANK_IP.i_reg_7_5": {
+      "I": [
+        {
+          "name": "i_reg_7",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 22,
+          "kind": "exact"
+        }
+      ],
+      "Y": []
+    },
+    "$iopadmap$STA_BANK_IP.i_reg_7_6": {
+      "I": [
+        {
+          "name": "i_reg_7",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 22,
+          "kind": "exact"
+        }
+      ],
+      "Y": []
+    },
+    "$iopadmap$STA_BANK_IP.i_reg_7_7": {
+      "I": [
+        {
+          "name": "i_reg_7",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 22,
+          "kind": "exact"
+        }
+      ],
+      "Y": []
+    },
+    "$iopadmap$STA_BANK_IP.i_reg_7_8": {
+      "I": [
+        {
+          "name": "i_reg_7",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 22,
+          "kind": "exact"
+        }
+      ],
+      "Y": []
+    },
+    "$iopadmap$STA_BANK_IP.i_reg_7_9": {
+      "I": [
+        {
+          "name": "i_reg_7",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 22,
+          "kind": "exact"
+        }
+      ],
+      "Y": []
+    },
+    "$iopadmap$STA_BANK_IP.o_data": {
+      "A": [
+        {
+          "name": "data_reg",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 28,
+          "kind": "exact"
+        }
+      ],
+      "O": [
+        {
+          "name": "o_data",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 11,
+          "kind": "exact"
+        }
+      ]
+    },
+    "$iopadmap$STA_BANK_IP.o_data_1": {
+      "A": [
+        {
+          "name": "data_reg",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 28,
+          "kind": "exact"
+        }
+      ],
+      "O": [
+        {
+          "name": "o_data",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 11,
+          "kind": "exact"
+        }
+      ]
+    },
+    "$iopadmap$STA_BANK_IP.o_data_10": {
+      "A": [
+        {
+          "name": "data_reg",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 28,
+          "kind": "exact"
+        }
+      ],
+      "O": [
+        {
+          "name": "o_data",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 11,
+          "kind": "exact"
+        }
+      ]
+    },
+    "$iopadmap$STA_BANK_IP.o_data_11": {
+      "A": [
+        {
+          "name": "data_reg",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 28,
+          "kind": "exact"
+        }
+      ],
+      "O": [
+        {
+          "name": "o_data",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 11,
+          "kind": "exact"
+        }
+      ]
+    },
+    "$iopadmap$STA_BANK_IP.o_data_12": {
+      "A": [
+        {
+          "name": "data_reg",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 28,
+          "kind": "exact"
+        }
+      ],
+      "O": [
+        {
+          "name": "o_data",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 11,
+          "kind": "exact"
+        }
+      ]
+    },
+    "$iopadmap$STA_BANK_IP.o_data_13": {
+      "A": [
+        {
+          "name": "data_reg",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 28,
+          "kind": "exact"
+        }
+      ],
+      "O": [
+        {
+          "name": "o_data",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 11,
+          "kind": "exact"
+        }
+      ]
+    },
+    "$iopadmap$STA_BANK_IP.o_data_14": {
+      "A": [
+        {
+          "name": "data_reg",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 28,
+          "kind": "exact"
+        }
+      ],
+      "O": [
+        {
+          "name": "o_data",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 11,
+          "kind": "exact"
+        }
+      ]
+    },
+    "$iopadmap$STA_BANK_IP.o_data_15": {
+      "A": [
+        {
+          "name": "data_reg",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 28,
+          "kind": "exact"
+        }
+      ],
+      "O": [
+        {
+          "name": "o_data",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 11,
+          "kind": "exact"
+        }
+      ]
+    },
+    "$iopadmap$STA_BANK_IP.o_data_16": {
+      "A": [
+        {
+          "name": "data_reg",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 28,
+          "kind": "exact"
+        }
+      ],
+      "O": [
+        {
+          "name": "o_data",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 11,
+          "kind": "exact"
+        }
+      ]
+    },
+    "$iopadmap$STA_BANK_IP.o_data_17": {
+      "A": [
+        {
+          "name": "data_reg",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 28,
+          "kind": "exact"
+        }
+      ],
+      "O": [
+        {
+          "name": "o_data",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 11,
+          "kind": "exact"
+        }
+      ]
+    },
+    "$iopadmap$STA_BANK_IP.o_data_18": {
+      "A": [
+        {
+          "name": "data_reg",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 28,
+          "kind": "exact"
+        }
+      ],
+      "O": [
+        {
+          "name": "o_data",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 11,
+          "kind": "exact"
+        }
+      ]
+    },
+    "$iopadmap$STA_BANK_IP.o_data_19": {
+      "A": [
+        {
+          "name": "data_reg",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 28,
+          "kind": "exact"
+        }
+      ],
+      "O": [
+        {
+          "name": "o_data",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 11,
+          "kind": "exact"
+        }
+      ]
+    },
+    "$iopadmap$STA_BANK_IP.o_data_2": {
+      "A": [
+        {
+          "name": "data_reg",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 28,
+          "kind": "exact"
+        }
+      ],
+      "O": [
+        {
+          "name": "o_data",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 11,
+          "kind": "exact"
+        }
+      ]
+    },
+    "$iopadmap$STA_BANK_IP.o_data_20": {
+      "A": [
+        {
+          "name": "data_reg",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 28,
+          "kind": "exact"
+        }
+      ],
+      "O": [
+        {
+          "name": "o_data",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 11,
+          "kind": "exact"
+        }
+      ]
+    },
+    "$iopadmap$STA_BANK_IP.o_data_21": {
+      "A": [
+        {
+          "name": "data_reg",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 28,
+          "kind": "exact"
+        }
+      ],
+      "O": [
+        {
+          "name": "o_data",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 11,
+          "kind": "exact"
+        }
+      ]
+    },
+    "$iopadmap$STA_BANK_IP.o_data_22": {
+      "A": [
+        {
+          "name": "data_reg",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 28,
+          "kind": "exact"
+        }
+      ],
+      "O": [
+        {
+          "name": "o_data",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 11,
+          "kind": "exact"
+        }
+      ]
+    },
+    "$iopadmap$STA_BANK_IP.o_data_23": {
+      "A": [
+        {
+          "name": "data_reg",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 28,
+          "kind": "exact"
+        }
+      ],
+      "O": [
+        {
+          "name": "o_data",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 11,
+          "kind": "exact"
+        }
+      ]
+    },
+    "$iopadmap$STA_BANK_IP.o_data_24": {
+      "A": [
+        {
+          "name": "data_reg",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 28,
+          "kind": "exact"
+        }
+      ],
+      "O": [
+        {
+          "name": "o_data",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 11,
+          "kind": "exact"
+        }
+      ]
+    },
+    "$iopadmap$STA_BANK_IP.o_data_25": {
+      "A": [
+        {
+          "name": "data_reg",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 28,
+          "kind": "exact"
+        }
+      ],
+      "O": [
+        {
+          "name": "o_data",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 11,
+          "kind": "exact"
+        }
+      ]
+    },
+    "$iopadmap$STA_BANK_IP.o_data_26": {
+      "A": [
+        {
+          "name": "data_reg",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 28,
+          "kind": "exact"
+        }
+      ],
+      "O": [
+        {
+          "name": "o_data",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 11,
+          "kind": "exact"
+        }
+      ]
+    },
+    "$iopadmap$STA_BANK_IP.o_data_27": {
+      "A": [
+        {
+          "name": "data_reg",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 28,
+          "kind": "exact"
+        }
+      ],
+      "O": [
+        {
+          "name": "o_data",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 11,
+          "kind": "exact"
+        }
+      ]
+    },
+    "$iopadmap$STA_BANK_IP.o_data_28": {
+      "A": [
+        {
+          "name": "data_reg",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 28,
+          "kind": "exact"
+        }
+      ],
+      "O": [
+        {
+          "name": "o_data",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 11,
+          "kind": "exact"
+        }
+      ]
+    },
+    "$iopadmap$STA_BANK_IP.o_data_29": {
+      "A": [
+        {
+          "name": "data_reg",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 28,
+          "kind": "exact"
+        }
+      ],
+      "O": [
+        {
+          "name": "o_data",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 11,
+          "kind": "exact"
+        }
+      ]
+    },
+    "$iopadmap$STA_BANK_IP.o_data_3": {
+      "A": [
+        {
+          "name": "data_reg",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 28,
+          "kind": "exact"
+        }
+      ],
+      "O": [
+        {
+          "name": "o_data",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 11,
+          "kind": "exact"
+        }
+      ]
+    },
+    "$iopadmap$STA_BANK_IP.o_data_30": {
+      "A": [
+        {
+          "name": "data_reg",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 28,
+          "kind": "exact"
+        }
+      ],
+      "O": [
+        {
+          "name": "o_data",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 11,
+          "kind": "exact"
+        }
+      ]
+    },
+    "$iopadmap$STA_BANK_IP.o_data_31": {
+      "A": [
+        {
+          "name": "data_reg",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 28,
+          "kind": "exact"
+        }
+      ],
+      "O": [
+        {
+          "name": "o_data",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 11,
+          "kind": "exact"
+        }
+      ]
+    },
+    "$iopadmap$STA_BANK_IP.o_data_4": {
+      "A": [
+        {
+          "name": "data_reg",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 28,
+          "kind": "exact"
+        }
+      ],
+      "O": [
+        {
+          "name": "o_data",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 11,
+          "kind": "exact"
+        }
+      ]
+    },
+    "$iopadmap$STA_BANK_IP.o_data_5": {
+      "A": [
+        {
+          "name": "data_reg",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 28,
+          "kind": "exact"
+        }
+      ],
+      "O": [
+        {
+          "name": "o_data",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 11,
+          "kind": "exact"
+        }
+      ]
+    },
+    "$iopadmap$STA_BANK_IP.o_data_6": {
+      "A": [
+        {
+          "name": "data_reg",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 28,
+          "kind": "exact"
+        }
+      ],
+      "O": [
+        {
+          "name": "o_data",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 11,
+          "kind": "exact"
+        }
+      ]
+    },
+    "$iopadmap$STA_BANK_IP.o_data_7": {
+      "A": [
+        {
+          "name": "data_reg",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 28,
+          "kind": "exact"
+        }
+      ],
+      "O": [
+        {
+          "name": "o_data",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 11,
+          "kind": "exact"
+        }
+      ]
+    },
+    "$iopadmap$STA_BANK_IP.o_data_8": {
+      "A": [
+        {
+          "name": "data_reg",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 28,
+          "kind": "exact"
+        }
+      ],
+      "O": [
+        {
+          "name": "o_data",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 11,
+          "kind": "exact"
+        }
+      ]
+    },
+    "$iopadmap$STA_BANK_IP.o_data_9": {
+      "A": [
+        {
+          "name": "data_reg",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 28,
+          "kind": "exact"
+        }
+      ],
+      "O": [
+        {
+          "name": "o_data",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+          "line": 11,
+          "kind": "exact"
+        }
+      ]
+    }
+  },
+  "version": 1,
+  "top": "STA_BANK_IP",
+  "nets": {
+    "data_reg": [
+      {
+        "name": "data_reg",
+        "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+        "line": 28,
+        "kind": "exact"
+      }
+    ],
+    "i_addr": [
+      {
+        "name": "i_addr",
+        "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+        "line": 12,
+        "kind": "exact"
+      }
+    ],
+    "i_clk": [
+      {
+        "name": "i_clk",
+        "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+        "line": 8,
+        "kind": "exact"
+      }
+    ],
+    "i_reg_0": [
+      {
+        "name": "i_reg_0",
+        "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+        "line": 15,
+        "kind": "exact"
+      }
+    ],
+    "i_reg_1": [
+      {
+        "name": "i_reg_1",
+        "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+        "line": 16,
+        "kind": "exact"
+      }
+    ],
+    "i_reg_2": [
+      {
+        "name": "i_reg_2",
+        "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+        "line": 17,
+        "kind": "exact"
+      }
+    ],
+    "i_reg_3": [
+      {
+        "name": "i_reg_3",
+        "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+        "line": 18,
+        "kind": "exact"
+      }
+    ],
+    "i_reg_4": [
+      {
+        "name": "i_reg_4",
+        "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+        "line": 19,
+        "kind": "exact"
+      }
+    ],
+    "i_reg_5": [
+      {
+        "name": "i_reg_5",
+        "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+        "line": 20,
+        "kind": "exact"
+      }
+    ],
+    "i_reg_6": [
+      {
+        "name": "i_reg_6",
+        "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+        "line": 21,
+        "kind": "exact"
+      }
+    ],
+    "i_reg_7": [
+      {
+        "name": "i_reg_7",
+        "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+        "line": 22,
+        "kind": "exact"
+      }
+    ],
+    "o_data": [
+      {
+        "name": "o_data",
+        "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl",
+        "line": 11,
+        "kind": "exact"
+      }
+    ]
+  },
+  "sources": [
+    "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl"
+  ],
+  "mapped_sha256": "a699c73f32f220193f7cd7a9b19f89136cecc015200b668eb31e738ee10f2c83",
+  "source_sha256": {
+    "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_SLAVE_CONTROLLER\\src\\STA_BANK_IP.vhdl": "3a24fdc12fca0047b3a659113b2b2aef7f6716e0780b9499225f241b45ee0bab"
+  }
+}

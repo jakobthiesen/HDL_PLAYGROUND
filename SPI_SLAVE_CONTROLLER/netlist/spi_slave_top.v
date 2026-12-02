@@ -13,87 +13,137 @@ module spi_slave_top(clk_10_MHz, spi_clk, spi_mosi, spi_ncs, spi_miso, dac_out);
   wire spi_miso;
   output [7:0] dac_out;
   wire [7:0] dac_out;
-  wire [18:0] _000_;
-  wire [18:0] _001_;
-  wire [20:0] _002_;
-  wire [20:0] _003_;
-  wire [20:0] _004_;
-  wire [31:0] _005_;
-  wire [31:0] _006_;
-  wire [26:0] _007_;
-  wire [26:0] _008_;
-  wire [20:0] _009_;
-  wire [20:0] _010_;
-  wire [9:0] _011_;
-  wire [9:0] _012_;
-  wire [31:0] _013_;
-  wire [31:0] _014_;
-  wire _015_;
-  wire _016_;
-  wire _017_;
-  wire _018_;
-  wire _019_;
-  wire _020_;
-  wire _021_;
-  wire _022_;
-  wire _023_;
-  wire _024_;
-  wire _025_;
-  wire _026_;
-  wire _027_;
+  wire _0000_;
+  wire _0001_;
+  wire _0002_;
+  wire _0003_;
+  wire _0004_;
+  wire _0005_;
+  wire _0006_;
+  wire _0007_;
+  wire _0008_;
+  wire _0009_;
+  wire _0010_;
+  wire _0011_;
+  wire _0012_;
+  wire _0013_;
+  wire _0014_;
+  wire _0015_;
+  wire _0016_;
+  wire _0017_;
+  wire _0018_;
+  wire _0019_;
+  wire _0020_;
+  wire _0021_;
+  wire _0022_;
+  wire _0023_;
+  wire _0024_;
+  wire _0025_;
+  wire _0026_;
+  wire _0027_;
+  wire _0028_;
+  wire _0029_;
+  wire _0030_;
+  wire _0031_;
+  wire _0032_;
+  wire _0033_;
+  wire _0034_;
+  wire _0035_;
+  wire _0036_;
+  wire _0037_;
+  wire _0038_;
+  wire _0039_;
+  wire _0040_;
+  wire _0041_;
+  wire [5:0] _0042_;
+  wire [5:0] _0043_;
+  wire [9:0] _0044_;
+  wire [9:0] _0045_;
+  wire [20:0] _0046_;
+  wire [20:0] _0047_;
+  wire [26:0] _0048_;
+  wire [26:0] _0049_;
+  wire [31:0] _0050_;
+  wire [31:0] _0051_;
+  wire [20:0] _0052_;
+  wire [20:0] _0053_;
+  wire [20:0] _0054_;
+  wire [18:0] _0055_;
+  wire [18:0] _0056_;
+  wire [31:0] _0057_;
+  wire [31:0] _0058_;
+  wire _0059_;
+  wire [31:0] bank_0_reg_0;
+  wire [31:0] bank_0_reg_1;
+  wire [31:0] bank_0_reg_2;
   wire [9:0] \bram_inst.addr_a ;
   wire [9:0] \bram_inst.addr_b ;
   wire \bram_inst.clk_a ;
   wire [19:0] \bram_inst.do_a ;
   wire [19:0] \bram_inst.do_b ;
+  wire [39:0] bram_rfs_data;
   wire [39:0] bram_spi_data;
+  wire [31:0] \cfg_bank.i_data ;
+  wire \cfg_bank.i_en_bank ;
+  wire \cfg_bank.i_rfs_reg ;
+  wire [255:0] \cfg_bank.n782 ;
+  wire \cfg_bank.n786 ;
+  wire \cfg_bank.n788 ;
+  wire \cfg_bank.n794 ;
+  wire \cfg_bank.n819 ;
+  wire \cfg_bank.n822 ;
+  wire \cfg_bank.n825 ;
   wire [9:0] \cfg_bram.addr_a ;
   wire [9:0] \cfg_bram.addr_b ;
-  wire [39:0] \cfg_bram.bram_inst.B_DO ;
   wire \cfg_bram.clk_a ;
   wire [39:0] \cfg_bram.di_a ;
+  wire [39:0] \cfg_bram.di_b ;
   wire \cfg_bram.en_a ;
   wire \cfg_bram.en_b ;
   wire \cfg_bram.we_a ;
+  wire \cfg_bram.we_b ;
   wire clk_100_mhz;
-  wire [31:0] data_reg_0;
-  wire [31:0] data_reg_1;
-  wire [31:0] data_reg_2;
   wire [31:0] \dds_inst.accumulator ;
   wire [7:0] \dds_inst.dac_reg ;
   wire [20:0] \dds_inst.diff_reg ;
   wire [7:0] \dds_inst.fraction_d1 ;
   wire [7:0] \dds_inst.fraction_reg ;
-  wire [18:0] \dds_inst.interp_hi_prod ;
-  wire [17:0] \dds_inst.interp_lo_prod ;
+  wire [19:0] \dds_inst.interp_hi_prod ;
+  wire [19:0] \dds_inst.interp_lo_prod ;
   wire [20:0] \dds_inst.interp_reg ;
-  wire [28:0] \dds_inst.interp_sum ;
+  wire [29:0] \dds_inst.interp_sum ;
   wire [31:0] \dds_inst.m_reg ;
   wire [29:0] \dds_inst.n101 ;
-  wire [29:0] \dds_inst.n102 ;
-  wire [7:0] \dds_inst.n103 ;
-  wire [26:0] \dds_inst.n106 ;
-  wire [7:0] \dds_inst.n107 ;
-  wire \dds_inst.n108 ;
-  wire \dds_inst.n109 ;
-  wire [7:0] \dds_inst.n130 ;
-  wire [20:0] \dds_inst.n134 ;
-  wire [28:0] \dds_inst.n136 ;
-  wire [20:0] \dds_inst.n137 ;
-  wire [20:0] \dds_inst.n138 ;
-  wire [29:0] \dds_inst.n143 ;
-  wire [26:0] \dds_inst.n144 ;
-  wire [31:0] \dds_inst.n147 ;
-  wire [31:0] \dds_inst.n55 ;
-  wire [34:0] \dds_inst.n68 ;
-  wire [31:0] \dds_inst.n71 ;
-  wire [20:0] \dds_inst.n75 ;
-  wire [17:0] \dds_inst.n84 ;
-  wire [18:0] \dds_inst.n90 ;
-  wire [28:0] \dds_inst.n95 ;
-  wire \rfs_sch.n513 ;
-  wire [9:0] \rfs_sch.n518 ;
-  wire [3:0] \rfs_sch.n535 ;
+  wire [36:0] \dds_inst.n103 ;
+  wire [36:0] \dds_inst.n106 ;
+  wire [36:0] \dds_inst.n107 ;
+  wire [31:0] \dds_inst.n110 ;
+  wire [7:0] \dds_inst.n111 ;
+  wire [20:0] \dds_inst.n114 ;
+  wire [19:0] \dds_inst.n123 ;
+  wire [19:0] \dds_inst.n129 ;
+  wire [29:0] \dds_inst.n134 ;
+  wire [7:0] \dds_inst.n136 ;
+  wire [29:0] \dds_inst.n141 ;
+  wire [7:0] \dds_inst.n142 ;
+  wire [28:0] \dds_inst.n145 ;
+  wire \dds_inst.n147 ;
+  wire \dds_inst.n148 ;
+  wire [7:0] \dds_inst.n169 ;
+  wire [20:0] \dds_inst.n173 ;
+  wire [29:0] \dds_inst.n175 ;
+  wire [20:0] \dds_inst.n176 ;
+  wire [31:0] \dds_inst.n186 ;
+  wire [31:0] \dds_inst.n94 ;
+  wire [39:0] \rfs_sch.bram_read_data ;
+  wire [31:0] \rfs_sch.i_sta_data_bank_0 ;
+  wire [31:0] \rfs_sch.n554 ;
+  wire \rfs_sch.n563 ;
+  wire [5:0] \rfs_sch.n604 ;
+  wire \rfs_sch.n635 ;
+  wire \rfs_sch.n641 ;
+  wire [3:0] \rfs_sch.n693 ;
+  wire [3:0] \rfs_sch.n722 ;
   wire [7:0] \spi_slave.addr_count ;
   wire [6:0] \spi_slave.addr_shift ;
   wire \spi_slave.addr_valid_meta ;
@@ -103,1350 +153,4794 @@ module spi_slave_top(clk_10_MHz, spi_clk, spi_mosi, spi_ncs, spi_miso, dac_out);
   wire \spi_slave.i_mosi ;
   wire \spi_slave.i_ncs ;
   wire \spi_slave.i_spi_clk ;
-  wire \spi_slave.n211 ;
-  wire \spi_slave.n237 ;
-  wire \spi_slave.n238 ;
-  wire \spi_slave.n243 ;
-  wire \spi_slave.n246 ;
-  wire \spi_slave.n263 ;
-  wire \spi_slave.n296 ;
-  wire [30:0] \spi_slave.n297 ;
-  wire \spi_slave.n299 ;
+  wire \spi_slave.n250 ;
+  wire \spi_slave.n276 ;
+  wire \spi_slave.n277 ;
+  wire \spi_slave.n282 ;
+  wire \spi_slave.n285 ;
   wire \spi_slave.n302 ;
-  wire [30:0] \spi_slave.n307 ;
-  wire \spi_slave.n311 ;
-  wire \spi_slave.n340 ;
+  wire \spi_slave.n335 ;
+  wire [30:0] \spi_slave.n336 ;
+  wire \spi_slave.n338 ;
   wire \spi_slave.n341 ;
-  wire \spi_slave.n346 ;
-  wire [30:0] \spi_slave.n347 ;
+  wire [30:0] \spi_slave.n346 ;
   wire \spi_slave.n350 ;
-  wire [31:0] \spi_slave.n351 ;
-  wire \spi_slave.n352 ;
-  wire [30:0] \spi_slave.n355 ;
-  wire \spi_slave.n361 ;
-  wire \spi_slave.n376 ;
-  wire \spi_slave.n378 ;
+  wire \spi_slave.n379 ;
+  wire \spi_slave.n380 ;
   wire \spi_slave.n385 ;
-  wire \spi_slave.n393 ;
-  wire \spi_slave.n397 ;
-  wire \spi_slave.n407 ;
-  wire \spi_slave.n409 ;
-  wire \spi_slave.n411 ;
-  wire \spi_slave.n413 ;
+  wire [30:0] \spi_slave.n386 ;
+  wire \spi_slave.n389 ;
+  wire [31:0] \spi_slave.n390 ;
+  wire \spi_slave.n391 ;
+  wire [30:0] \spi_slave.n394 ;
+  wire \spi_slave.n400 ;
   wire \spi_slave.n415 ;
   wire \spi_slave.n417 ;
-  wire \spi_slave.n421 ;
-  wire \spi_slave.n422 ;
-  wire \spi_slave.n423 ;
   wire \spi_slave.n424 ;
-  wire \spi_slave.n426 ;
-  CC_MULT #(
-    .A_WIDTH(32'd11),
-    .B_WIDTH(32'd9),
-    .P_WIDTH(32'd18)
-  ) _028_ (
-    .A({ 1'h0, \dds_inst.diff_reg [9:0] }),
-    .B({ 1'h0, \dds_inst.fraction_d1  }),
-    .P(\dds_inst.n84 )
-  );
-  CC_MULT #(
-    .A_WIDTH(32'd11),
-    .B_WIDTH(32'd9),
-    .P_WIDTH(32'd19)
-  ) _029_ (
-    .A(\dds_inst.diff_reg [20:10]),
-    .B({ 1'h0, \dds_inst.fraction_d1  }),
-    .P(\dds_inst.n90 )
-  );
-  CC_MULT #(
-    .A_WIDTH(32'd21),
-    .B_WIDTH(32'd9),
-    .P_WIDTH(32'd30)
-  ) _030_ (
-    .A(\dds_inst.interp_reg ),
-    .B({ 1'h0, \dds_inst.n101 [7:0] }),
-    .P(\dds_inst.n102 )
-  );
-  CC_MULT #(
-    .A_WIDTH(32'd21),
-    .B_WIDTH(32'd8),
-    .P_WIDTH(32'd27)
-  ) _031_ (
-    .A(\dds_inst.interp_reg ),
-    .B(\dds_inst.n103 ),
-    .P(\dds_inst.n106 )
+  wire \spi_slave.n432 ;
+  wire \spi_slave.n436 ;
+  wire \spi_slave.n446 ;
+  wire \spi_slave.n448 ;
+  wire \spi_slave.n450 ;
+  wire \spi_slave.n452 ;
+  wire \spi_slave.n454 ;
+  wire \spi_slave.n456 ;
+  wire \spi_slave.n460 ;
+  wire \spi_slave.n461 ;
+  wire \spi_slave.n462 ;
+  wire \spi_slave.n463 ;
+  wire \spi_slave.n465 ;
+  CC_LUT1 #(
+    .INIT(2'h1)
+  ) _0060_ (
+    .I0(\cfg_bank.n786 ),
+    .O(_0025_)
   );
   CC_LUT1 #(
     .INIT(2'h1)
-  ) _032_ (
-    .I0(\bram_inst.do_a [1]),
-    .O(_002_[1])
+  ) _0061_ (
+    .I0(\dds_inst.n147 ),
+    .O(\dds_inst.n148 )
+  );
+  CC_L2T4 #(
+    .INIT_L00(4'h2),
+    .INIT_L01(4'h5),
+    .INIT_L10(4'h6)
+  ) _0062_ (
+    .I0(\cfg_bank.n794 ),
+    .I1(\cfg_bank.n788 ),
+    .I2(\cfg_bank.n786 ),
+    .O(_0015_)
+  );
+  CC_L2T4 #(
+    .INIT_L00(4'h1),
+    .INIT_L01(4'h5),
+    .INIT_L10(4'he)
+  ) _0063_ (
+    .I0(\cfg_bank.n794 ),
+    .I1(\cfg_bank.n788 ),
+    .I2(\cfg_bank.n786 ),
+    .O(_0013_)
+  );
+  CC_MX2 _0064_ (
+    .D0(_0039_),
+    .D1(_0026_),
+    .S0(_0025_),
+    .Y(_0014_)
+  );
+  CC_L2T4 #(
+    .INIT_L00(4'h2),
+    .INIT_L01(4'h5),
+    .INIT_L10(4'h8)
+  ) _0065_ (
+    .I0(\rfs_sch.bram_read_data [16]),
+    .I1(\cfg_bram.addr_b [3]),
+    .I2(\cfg_bram.addr_b [4]),
+    .O(\cfg_bank.i_data [16])
+  );
+  CC_L2T4 #(
+    .INIT_L00(4'h2),
+    .INIT_L01(4'h5),
+    .INIT_L10(4'h8)
+  ) _0066_ (
+    .I0(\rfs_sch.bram_read_data [13]),
+    .I1(\cfg_bram.addr_b [3]),
+    .I2(\cfg_bram.addr_b [4]),
+    .O(\cfg_bank.i_data [13])
+  );
+  CC_MX2 _0067_ (
+    .D0(\spi_slave.n386 [1]),
+    .D1(bram_spi_data[1]),
+    .S0(\spi_slave.n380 ),
+    .Y(\spi_slave.n390 [2])
+  );
+  CC_L2T4 #(
+    .INIT_L00(4'h2),
+    .INIT_L01(4'h5),
+    .INIT_L10(4'h8)
+  ) _0068_ (
+    .I0(\rfs_sch.bram_read_data [20]),
+    .I1(\cfg_bram.addr_b [3]),
+    .I2(\cfg_bram.addr_b [4]),
+    .O(\cfg_bank.i_data [20])
+  );
+  CC_MX2 _0069_ (
+    .D0(\spi_slave.n386 [5]),
+    .D1(bram_spi_data[5]),
+    .S0(\spi_slave.n380 ),
+    .Y(\spi_slave.n390 [6])
+  );
+  CC_L2T4 #(
+    .INIT_L00(4'h2),
+    .INIT_L01(4'h5),
+    .INIT_L10(4'h8)
+  ) _0070_ (
+    .I0(\rfs_sch.bram_read_data [17]),
+    .I1(\cfg_bram.addr_b [3]),
+    .I2(\cfg_bram.addr_b [4]),
+    .O(\cfg_bank.i_data [17])
+  );
+  CC_MX2 _0071_ (
+    .D0(\spi_slave.n386 [19]),
+    .D1(bram_spi_data[19]),
+    .S0(\spi_slave.n380 ),
+    .Y(\spi_slave.n390 [20])
+  );
+  CC_MX2 _0072_ (
+    .D0(\spi_slave.n386 [20]),
+    .D1(bram_spi_data[20]),
+    .S0(\spi_slave.n380 ),
+    .Y(\spi_slave.n390 [21])
+  );
+  CC_MX2 _0073_ (
+    .D0(\spi_slave.n386 [21]),
+    .D1(bram_spi_data[21]),
+    .S0(\spi_slave.n380 ),
+    .Y(\spi_slave.n390 [22])
+  );
+  CC_MX2 _0074_ (
+    .D0(\spi_slave.n386 [23]),
+    .D1(bram_spi_data[23]),
+    .S0(\spi_slave.n380 ),
+    .Y(\spi_slave.n390 [24])
+  );
+  CC_MX2 _0075_ (
+    .D0(\spi_slave.n386 [24]),
+    .D1(bram_spi_data[24]),
+    .S0(\spi_slave.n380 ),
+    .Y(\spi_slave.n390 [25])
+  );
+  CC_MX2 _0076_ (
+    .D0(\spi_slave.n386 [25]),
+    .D1(bram_spi_data[25]),
+    .S0(\spi_slave.n380 ),
+    .Y(\spi_slave.n390 [26])
+  );
+  CC_MX2 _0077_ (
+    .D0(\spi_slave.n386 [26]),
+    .D1(bram_spi_data[26]),
+    .S0(\spi_slave.n380 ),
+    .Y(\spi_slave.n390 [27])
+  );
+  CC_MX2 _0078_ (
+    .D0(\spi_slave.n386 [27]),
+    .D1(bram_spi_data[27]),
+    .S0(\spi_slave.n380 ),
+    .Y(\spi_slave.n390 [28])
+  );
+  CC_MX2 _0079_ (
+    .D0(\spi_slave.n386 [22]),
+    .D1(bram_spi_data[22]),
+    .S0(\spi_slave.n380 ),
+    .Y(\spi_slave.n390 [23])
+  );
+  CC_L2T4 #(
+    .INIT_L00(4'h2),
+    .INIT_L01(4'h5),
+    .INIT_L10(4'h8)
+  ) _0080_ (
+    .I0(\rfs_sch.bram_read_data [12]),
+    .I1(\cfg_bram.addr_b [3]),
+    .I2(\cfg_bram.addr_b [4]),
+    .O(\cfg_bank.i_data [12])
+  );
+  CC_MX2 _0081_ (
+    .D0(\spi_slave.n386 [28]),
+    .D1(bram_spi_data[28]),
+    .S0(\spi_slave.n380 ),
+    .Y(\spi_slave.n390 [29])
+  );
+  CC_MX2 _0082_ (
+    .D0(\spi_slave.n386 [29]),
+    .D1(bram_spi_data[29]),
+    .S0(\spi_slave.n380 ),
+    .Y(\spi_slave.n390 [30])
+  );
+  CC_L2T4 #(
+    .INIT_L00(4'h2),
+    .INIT_L01(4'h5),
+    .INIT_L10(4'h8)
+  ) _0083_ (
+    .I0(\rfs_sch.bram_read_data [4]),
+    .I1(\cfg_bram.addr_b [3]),
+    .I2(\cfg_bram.addr_b [4]),
+    .O(\cfg_bank.i_data [4])
+  );
+  CC_L2T4 #(
+    .INIT_L00(4'h2),
+    .INIT_L01(4'h5),
+    .INIT_L10(4'h8)
+  ) _0084_ (
+    .I0(\rfs_sch.bram_read_data [5]),
+    .I1(\cfg_bram.addr_b [3]),
+    .I2(\cfg_bram.addr_b [4]),
+    .O(\cfg_bank.i_data [5])
+  );
+  CC_MX2 _0085_ (
+    .D0(\spi_slave.n386 [4]),
+    .D1(bram_spi_data[4]),
+    .S0(\spi_slave.n380 ),
+    .Y(\spi_slave.n390 [5])
+  );
+  CC_L2T4 #(
+    .INIT_L00(4'h2),
+    .INIT_L01(4'h5),
+    .INIT_L10(4'h8)
+  ) _0086_ (
+    .I0(\rfs_sch.bram_read_data [21]),
+    .I1(\cfg_bram.addr_b [3]),
+    .I2(\cfg_bram.addr_b [4]),
+    .O(\cfg_bank.i_data [21])
+  );
+  CC_L2T4 #(
+    .INIT_L00(4'h2),
+    .INIT_L01(4'h5),
+    .INIT_L10(4'h8)
+  ) _0087_ (
+    .I0(\rfs_sch.bram_read_data [18]),
+    .I1(\cfg_bram.addr_b [3]),
+    .I2(\cfg_bram.addr_b [4]),
+    .O(\cfg_bank.i_data [18])
+  );
+  CC_L2T4 #(
+    .INIT_L00(4'h2),
+    .INIT_L01(4'h5),
+    .INIT_L10(4'h8)
+  ) _0088_ (
+    .I0(\rfs_sch.bram_read_data [19]),
+    .I1(\cfg_bram.addr_b [3]),
+    .I2(\cfg_bram.addr_b [4]),
+    .O(\cfg_bank.i_data [19])
+  );
+  CC_MX2 _0089_ (
+    .D0(\spi_slave.n386 [13]),
+    .D1(bram_spi_data[13]),
+    .S0(\spi_slave.n380 ),
+    .Y(\spi_slave.n390 [14])
+  );
+  CC_MX2 _0090_ (
+    .D0(\spi_slave.n386 [14]),
+    .D1(bram_spi_data[14]),
+    .S0(\spi_slave.n380 ),
+    .Y(\spi_slave.n390 [15])
+  );
+  CC_MX2 _0091_ (
+    .D0(\spi_slave.n386 [15]),
+    .D1(bram_spi_data[15]),
+    .S0(\spi_slave.n380 ),
+    .Y(\spi_slave.n390 [16])
   );
   CC_LUT1 #(
     .INIT(2'h1)
-  ) _033_ (
-    .I0(\dds_inst.n108 ),
-    .O(\dds_inst.n109 )
+  ) _0092_ (
+    .I0(\spi_slave.addr_valid_tgl ),
+    .O(\spi_slave.n285 )
+  );
+  CC_MX2 _0093_ (
+    .D0(\spi_slave.n386 [16]),
+    .D1(bram_spi_data[16]),
+    .S0(\spi_slave.n380 ),
+    .Y(\spi_slave.n390 [17])
+  );
+  CC_MX2 _0094_ (
+    .D0(\spi_slave.n386 [17]),
+    .D1(bram_spi_data[17]),
+    .S0(\spi_slave.n380 ),
+    .Y(\spi_slave.n390 [18])
+  );
+  CC_L2T4 #(
+    .INIT_L00(4'h2),
+    .INIT_L01(4'h5),
+    .INIT_L10(4'h8)
+  ) _0095_ (
+    .I0(\rfs_sch.bram_read_data [30]),
+    .I1(\cfg_bram.addr_b [3]),
+    .I2(\cfg_bram.addr_b [4]),
+    .O(\cfg_bank.i_data [30])
+  );
+  CC_L2T4 #(
+    .INIT_L00(4'h2),
+    .INIT_L01(4'h5),
+    .INIT_L10(4'h8)
+  ) _0096_ (
+    .I0(\rfs_sch.bram_read_data [29]),
+    .I1(\cfg_bram.addr_b [3]),
+    .I2(\cfg_bram.addr_b [4]),
+    .O(\cfg_bank.i_data [29])
+  );
+  CC_L2T4 #(
+    .INIT_L00(4'h2),
+    .INIT_L01(4'h5),
+    .INIT_L10(4'h8)
+  ) _0097_ (
+    .I0(\rfs_sch.bram_read_data [28]),
+    .I1(\cfg_bram.addr_b [3]),
+    .I2(\cfg_bram.addr_b [4]),
+    .O(\cfg_bank.i_data [28])
+  );
+  CC_L2T5 #(
+    .INIT_L02(4'h8),
+    .INIT_L03(4'ha),
+    .INIT_L11(4'he),
+    .INIT_L20(4'he)
+  ) _0098_ (
+    .I0(_0035_),
+    .I1(\rfs_sch.n722 [2]),
+    .I2(_0034_),
+    .I4(_0027_),
+    .O(_0012_)
+  );
+  CC_L2T5 #(
+    .INIT_L02(4'h1),
+    .INIT_L03(4'ha),
+    .INIT_L11(4'h8),
+    .INIT_L20(4'he)
+  ) _0099_ (
+    .I0(\rfs_sch.n722 [0]),
+    .I1(\rfs_sch.n722 [2]),
+    .I2(\rfs_sch.n722 [3]),
+    .I4(_0029_),
+    .O(_0040_)
+  );
+  CC_L2T5 #(
+    .INIT_L02(4'h8),
+    .INIT_L03(4'ha),
+    .INIT_L11(4'he),
+    .INIT_L20(4'he)
+  ) _0100_ (
+    .I0(_0035_),
+    .I1(\rfs_sch.n722 [1]),
+    .I2(_0040_),
+    .I4(_0034_),
+    .O(_0011_)
+  );
+  CC_L2T4 #(
+    .INIT_L00(4'h8),
+    .INIT_L01(4'h5),
+    .INIT_L10(4'he)
+  ) _0101_ (
+    .I0(\rfs_sch.n722 [3]),
+    .I1(\rfs_sch.n722 [2]),
+    .I2(\rfs_sch.n722 [0]),
+    .O(_0041_)
+  );
+  CC_L2T5 #(
+    .INIT_L02(4'he),
+    .INIT_L03(4'h5),
+    .INIT_L11(4'he),
+    .INIT_L20(4'h8)
+  ) _0102_ (
+    .I0(\rfs_sch.n722 [1]),
+    .I1(\rfs_sch.n722 [0]),
+    .I2(\rfs_sch.n722 [3]),
+    .I4(_0041_),
+    .O(_0010_)
   );
   CC_LUT1 #(
     .INIT(2'h1)
-  ) _034_ (
-    .I0(\bram_inst.do_a [6]),
-    .O(_002_[6])
+  ) _0103_ (
+    .I0(\cfg_bank.n794 ),
+    .O(_0017_)
+  );
+  CC_L2T4 #(
+    .INIT_L00(4'h1),
+    .INIT_L01(4'ha),
+    .INIT_L10(4'h8)
+  ) _0104_ (
+    .I0(\cfg_bram.addr_b [3]),
+    .I1(\cfg_bram.addr_b [4]),
+    .I2(\rfs_sch.bram_read_data [27]),
+    .O(\cfg_bank.i_data [27])
+  );
+  CC_L2T4 #(
+    .INIT_L00(4'h1),
+    .INIT_L01(4'ha),
+    .INIT_L10(4'h8)
+  ) _0105_ (
+    .I0(\cfg_bram.addr_b [3]),
+    .I1(\cfg_bram.addr_b [4]),
+    .I2(\rfs_sch.bram_read_data [26]),
+    .O(\cfg_bank.i_data [26])
+  );
+  CC_MX2 _0106_ (
+    .D0(\spi_slave.n386 [3]),
+    .D1(bram_spi_data[3]),
+    .S0(\spi_slave.n380 ),
+    .Y(\spi_slave.n390 [4])
+  );
+  CC_L2T4 #(
+    .INIT_L00(4'h1),
+    .INIT_L01(4'ha),
+    .INIT_L10(4'h8)
+  ) _0107_ (
+    .I0(\cfg_bram.addr_b [3]),
+    .I1(\cfg_bram.addr_b [4]),
+    .I2(\rfs_sch.bram_read_data [25]),
+    .O(\cfg_bank.i_data [25])
+  );
+  CC_MX2 _0108_ (
+    .D0(\spi_slave.n386 [11]),
+    .D1(bram_spi_data[11]),
+    .S0(\spi_slave.n380 ),
+    .Y(\spi_slave.n390 [12])
+  );
+  CC_MX2 _0109_ (
+    .D0(\spi_slave.n386 [10]),
+    .D1(bram_spi_data[10]),
+    .S0(\spi_slave.n380 ),
+    .Y(\spi_slave.n390 [11])
+  );
+  CC_MX2 _0110_ (
+    .D0(\spi_slave.n386 [8]),
+    .D1(bram_spi_data[8]),
+    .S0(\spi_slave.n380 ),
+    .Y(\spi_slave.n390 [9])
+  );
+  CC_MX2 _0111_ (
+    .D0(\spi_slave.n386 [2]),
+    .D1(bram_spi_data[2]),
+    .S0(\spi_slave.n380 ),
+    .Y(\spi_slave.n390 [3])
+  );
+  CC_MX2 _0112_ (
+    .D0(\spi_slave.n386 [7]),
+    .D1(bram_spi_data[7]),
+    .S0(\spi_slave.n380 ),
+    .Y(\spi_slave.n390 [8])
+  );
+  CC_MX2 _0113_ (
+    .D0(\spi_slave.n386 [9]),
+    .D1(bram_spi_data[9]),
+    .S0(\spi_slave.n380 ),
+    .Y(\spi_slave.n390 [10])
+  );
+  CC_L2T4 #(
+    .INIT_L00(4'he),
+    .INIT_L01(4'ha),
+    .INIT_L10(4'he)
+  ) _0114_ (
+    .I0(\cfg_bram.addr_b [3]),
+    .I1(\cfg_bram.addr_b [4]),
+    .I2(\rfs_sch.i_sta_data_bank_0 [3]),
+    .O(_0009_)
+  );
+  CC_L2T4 #(
+    .INIT_L00(4'he),
+    .INIT_L01(4'ha),
+    .INIT_L10(4'he)
+  ) _0115_ (
+    .I0(\cfg_bram.addr_b [3]),
+    .I1(\cfg_bram.addr_b [4]),
+    .I2(\rfs_sch.i_sta_data_bank_0 [4]),
+    .O(_0008_)
+  );
+  CC_L2T4 #(
+    .INIT_L00(4'he),
+    .INIT_L01(4'ha),
+    .INIT_L10(4'he)
+  ) _0116_ (
+    .I0(\cfg_bram.addr_b [3]),
+    .I1(\cfg_bram.addr_b [4]),
+    .I2(\rfs_sch.i_sta_data_bank_0 [5]),
+    .O(_0007_)
+  );
+  CC_L2T4 #(
+    .INIT_L00(4'he),
+    .INIT_L01(4'ha),
+    .INIT_L10(4'he)
+  ) _0117_ (
+    .I0(\cfg_bram.addr_b [3]),
+    .I1(\cfg_bram.addr_b [4]),
+    .I2(\rfs_sch.i_sta_data_bank_0 [6]),
+    .O(_0006_)
+  );
+  CC_L2T4 #(
+    .INIT_L00(4'he),
+    .INIT_L01(4'ha),
+    .INIT_L10(4'he)
+  ) _0118_ (
+    .I0(\cfg_bram.addr_b [3]),
+    .I1(\cfg_bram.addr_b [4]),
+    .I2(\rfs_sch.i_sta_data_bank_0 [7]),
+    .O(_0005_)
+  );
+  CC_L2T4 #(
+    .INIT_L00(4'he),
+    .INIT_L01(4'ha),
+    .INIT_L10(4'he)
+  ) _0119_ (
+    .I0(\cfg_bram.addr_b [3]),
+    .I1(\cfg_bram.addr_b [4]),
+    .I2(\rfs_sch.i_sta_data_bank_0 [8]),
+    .O(_0004_)
+  );
+  CC_L2T4 #(
+    .INIT_L00(4'he),
+    .INIT_L01(4'ha),
+    .INIT_L10(4'he)
+  ) _0120_ (
+    .I0(\cfg_bram.addr_b [3]),
+    .I1(\cfg_bram.addr_b [4]),
+    .I2(\rfs_sch.i_sta_data_bank_0 [10]),
+    .O(_0003_)
+  );
+  CC_L2T4 #(
+    .INIT_L00(4'he),
+    .INIT_L01(4'ha),
+    .INIT_L10(4'he)
+  ) _0121_ (
+    .I0(\cfg_bram.addr_b [3]),
+    .I1(\cfg_bram.addr_b [4]),
+    .I2(\rfs_sch.i_sta_data_bank_0 [11]),
+    .O(_0002_)
+  );
+  CC_L2T4 #(
+    .INIT_L00(4'h1),
+    .INIT_L01(4'ha),
+    .INIT_L10(4'h8)
+  ) _0122_ (
+    .I0(\cfg_bram.addr_b [3]),
+    .I1(\cfg_bram.addr_b [4]),
+    .I2(\rfs_sch.bram_read_data [15]),
+    .O(\cfg_bank.i_data [15])
+  );
+  CC_L2T4 #(
+    .INIT_L00(4'h1),
+    .INIT_L01(4'ha),
+    .INIT_L10(4'h8)
+  ) _0123_ (
+    .I0(\cfg_bram.addr_b [3]),
+    .I1(\cfg_bram.addr_b [4]),
+    .I2(\rfs_sch.bram_read_data [14]),
+    .O(\cfg_bank.i_data [14])
   );
   CC_LUT1 #(
     .INIT(2'h1)
-  ) _035_ (
-    .I0(\bram_inst.do_a [7]),
-    .O(_002_[7])
+  ) _0124_ (
+    .I0(\cfg_bank.n788 ),
+    .O(_0026_)
+  );
+  CC_L2T4 #(
+    .INIT_L00(4'h1),
+    .INIT_L01(4'ha),
+    .INIT_L10(4'h8)
+  ) _0125_ (
+    .I0(\cfg_bram.addr_b [3]),
+    .I1(\cfg_bram.addr_b [4]),
+    .I2(\rfs_sch.bram_read_data [0]),
+    .O(\cfg_bank.i_data [0])
+  );
+  CC_L2T4 #(
+    .INIT_L00(4'h1),
+    .INIT_L01(4'ha),
+    .INIT_L10(4'h8)
+  ) _0126_ (
+    .I0(\cfg_bram.addr_b [3]),
+    .I1(\cfg_bram.addr_b [4]),
+    .I2(\rfs_sch.bram_read_data [1]),
+    .O(\cfg_bank.i_data [1])
+  );
+  CC_L2T4 #(
+    .INIT_L00(4'h1),
+    .INIT_L01(4'ha),
+    .INIT_L10(4'h8)
+  ) _0127_ (
+    .I0(\cfg_bram.addr_b [3]),
+    .I1(\cfg_bram.addr_b [4]),
+    .I2(\rfs_sch.bram_read_data [2]),
+    .O(\cfg_bank.i_data [2])
+  );
+  CC_L2T4 #(
+    .INIT_L00(4'h1),
+    .INIT_L01(4'ha),
+    .INIT_L10(4'h8)
+  ) _0128_ (
+    .I0(\cfg_bram.addr_b [3]),
+    .I1(\cfg_bram.addr_b [4]),
+    .I2(\rfs_sch.bram_read_data [3]),
+    .O(\cfg_bank.i_data [3])
+  );
+  CC_L2T4 #(
+    .INIT_L00(4'h1),
+    .INIT_L01(4'ha),
+    .INIT_L10(4'h8)
+  ) _0129_ (
+    .I0(\cfg_bram.addr_b [3]),
+    .I1(\cfg_bram.addr_b [4]),
+    .I2(\rfs_sch.bram_read_data [23]),
+    .O(\cfg_bank.i_data [23])
+  );
+  CC_L2T4 #(
+    .INIT_L00(4'h1),
+    .INIT_L01(4'ha),
+    .INIT_L10(4'h8)
+  ) _0130_ (
+    .I0(\cfg_bram.addr_b [3]),
+    .I1(\cfg_bram.addr_b [4]),
+    .I2(\rfs_sch.bram_read_data [22]),
+    .O(\cfg_bank.i_data [22])
   );
   CC_LUT1 #(
     .INIT(2'h1)
-  ) _036_ (
-    .I0(\bram_inst.do_a [8]),
-    .O(_002_[8])
-  );
-  CC_LUT1 #(
-    .INIT(2'h1)
-  ) _037_ (
-    .I0(\bram_inst.do_a [9]),
-    .O(_002_[9])
-  );
-  CC_LUT1 #(
-    .INIT(2'h1)
-  ) _038_ (
-    .I0(\bram_inst.do_a [10]),
-    .O(_002_[10])
-  );
-  CC_LUT1 #(
-    .INIT(2'h1)
-  ) _039_ (
-    .I0(\bram_inst.do_a [11]),
-    .O(_002_[11])
-  );
-  CC_LUT1 #(
-    .INIT(2'h1)
-  ) _040_ (
-    .I0(\bram_inst.do_a [12]),
-    .O(_002_[12])
-  );
-  CC_LUT1 #(
-    .INIT(2'h1)
-  ) _041_ (
-    .I0(\bram_inst.do_a [13]),
-    .O(_002_[13])
-  );
-  CC_LUT1 #(
-    .INIT(2'h1)
-  ) _042_ (
-    .I0(\bram_inst.do_a [14]),
-    .O(_002_[14])
-  );
-  CC_LUT1 #(
-    .INIT(2'h1)
-  ) _043_ (
-    .I0(\bram_inst.do_a [15]),
-    .O(_002_[15])
-  );
-  CC_LUT1 #(
-    .INIT(2'h1)
-  ) _044_ (
-    .I0(\bram_inst.do_a [3]),
-    .O(_002_[3])
-  );
-  CC_LUT1 #(
-    .INIT(2'h1)
-  ) _045_ (
-    .I0(\bram_inst.do_a [16]),
-    .O(_002_[16])
-  );
-  CC_LUT1 #(
-    .INIT(2'h1)
-  ) _046_ (
-    .I0(\bram_inst.do_a [17]),
-    .O(_002_[17])
-  );
-  CC_LUT1 #(
-    .INIT(2'h1)
-  ) _047_ (
-    .I0(\bram_inst.do_a [4]),
-    .O(_002_[4])
-  );
-  CC_LUT1 #(
-    .INIT(2'h1)
-  ) _048_ (
-    .I0(\bram_inst.do_a [2]),
-    .O(_002_[2])
-  );
-  CC_LUT1 #(
-    .INIT(2'h1)
-  ) _049_ (
-    .I0(\bram_inst.do_a [19]),
-    .O(_002_[19])
-  );
-  CC_LUT1 #(
-    .INIT(2'h1)
-  ) _050_ (
-    .I0(\bram_inst.do_a [18]),
-    .O(_002_[18])
-  );
-  CC_LUT1 #(
-    .INIT(2'h1)
-  ) _051_ (
-    .I0(\bram_inst.do_a [5]),
-    .O(_002_[5])
-  );
-  CC_LUT1 #(
-    .INIT(2'h1)
-  ) _052_ (
+  ) _0131_ (
     .I0(\bram_inst.do_a [0]),
-    .O(_002_[0])
+    .O(_0052_[0])
   );
-  CC_ADDF _053_ (
-    .A(\dds_inst.interp_lo_prod [10]),
-    .B(\dds_inst.interp_hi_prod [0]),
+  CC_LUT1 #(
+    .INIT(2'h1)
+  ) _0132_ (
+    .I0(\bram_inst.do_a [1]),
+    .O(_0052_[1])
+  );
+  CC_LUT1 #(
+    .INIT(2'h1)
+  ) _0133_ (
+    .I0(\bram_inst.do_a [3]),
+    .O(_0052_[3])
+  );
+  CC_LUT1 #(
+    .INIT(2'h1)
+  ) _0134_ (
+    .I0(\bram_inst.do_a [2]),
+    .O(_0052_[2])
+  );
+  CC_LUT1 #(
+    .INIT(2'h1)
+  ) _0135_ (
+    .I0(\bram_inst.do_a [4]),
+    .O(_0052_[4])
+  );
+  CC_LUT1 #(
+    .INIT(2'h1)
+  ) _0136_ (
+    .I0(\bram_inst.do_a [5]),
+    .O(_0052_[5])
+  );
+  CC_LUT1 #(
+    .INIT(2'h1)
+  ) _0137_ (
+    .I0(\bram_inst.do_a [6]),
+    .O(_0052_[6])
+  );
+  CC_LUT1 #(
+    .INIT(2'h1)
+  ) _0138_ (
+    .I0(\bram_inst.do_a [7]),
+    .O(_0052_[7])
+  );
+  CC_LUT1 #(
+    .INIT(2'h1)
+  ) _0139_ (
+    .I0(\bram_inst.do_a [9]),
+    .O(_0052_[9])
+  );
+  CC_LUT1 #(
+    .INIT(2'h1)
+  ) _0140_ (
+    .I0(\bram_inst.do_a [10]),
+    .O(_0052_[10])
+  );
+  CC_LUT1 #(
+    .INIT(2'h1)
+  ) _0141_ (
+    .I0(\bram_inst.do_a [11]),
+    .O(_0052_[11])
+  );
+  CC_LUT1 #(
+    .INIT(2'h1)
+  ) _0142_ (
+    .I0(\bram_inst.do_a [12]),
+    .O(_0052_[12])
+  );
+  CC_LUT1 #(
+    .INIT(2'h1)
+  ) _0143_ (
+    .I0(\bram_inst.do_a [13]),
+    .O(_0052_[13])
+  );
+  CC_LUT1 #(
+    .INIT(2'h1)
+  ) _0144_ (
+    .I0(\bram_inst.do_a [14]),
+    .O(_0052_[14])
+  );
+  CC_LUT1 #(
+    .INIT(2'h1)
+  ) _0145_ (
+    .I0(\bram_inst.do_a [15]),
+    .O(_0052_[15])
+  );
+  CC_LUT1 #(
+    .INIT(2'h1)
+  ) _0146_ (
+    .I0(\bram_inst.do_a [8]),
+    .O(_0052_[8])
+  );
+  CC_LUT1 #(
+    .INIT(2'h1)
+  ) _0147_ (
+    .I0(\bram_inst.do_a [16]),
+    .O(_0052_[16])
+  );
+  CC_LUT1 #(
+    .INIT(2'h1)
+  ) _0148_ (
+    .I0(\bram_inst.do_a [17]),
+    .O(_0052_[17])
+  );
+  CC_LUT1 #(
+    .INIT(2'h1)
+  ) _0149_ (
+    .I0(\bram_inst.do_a [18]),
+    .O(_0052_[18])
+  );
+  CC_LUT1 #(
+    .INIT(2'h1)
+  ) _0150_ (
+    .I0(\bram_inst.do_a [19]),
+    .O(_0052_[19])
+  );
+  CC_LUT1 #(
+    .INIT(2'h1)
+  ) _0151_ (
+    .I0(\spi_slave.n456 ),
+    .O(\cfg_bram.we_a )
+  );
+  CC_L2T4 #(
+    .INIT_L00(4'h4),
+    .INIT_L01(4'ha),
+    .INIT_L10(4'h8)
+  ) _0152_ (
+    .I0(\rfs_sch.n722 [2]),
+    .I1(\rfs_sch.n722 [0]),
+    .I2(\rfs_sch.n722 [1]),
+    .O(_0027_)
+  );
+  CC_L2T4 #(
+    .INIT_L00(4'hb),
+    .INIT_L01(4'h5),
+    .INIT_L10(4'he)
+  ) _0153_ (
+    .I0(\rfs_sch.n722 [2]),
+    .I1(\rfs_sch.n722 [0]),
+    .I2(\rfs_sch.n722 [1]),
+    .O(_0028_)
+  );
+  CC_L2T4 #(
+    .INIT_L00(4'h2),
+    .INIT_L01(4'h8),
+    .INIT_L10(4'h8)
+  ) _0154_ (
+    .I0(\rfs_sch.n722 [3]),
+    .I1(\rfs_sch.n722 [2]),
+    .I2(\rfs_sch.n722 [0]),
+    .I3(\rfs_sch.n722 [1]),
+    .O(\rfs_sch.n635 )
+  );
+  CC_L2T4 #(
+    .INIT_L00(4'h1),
+    .INIT_L01(4'h2),
+    .INIT_L10(4'h8)
+  ) _0155_ (
+    .I0(\rfs_sch.n722 [3]),
+    .I1(\rfs_sch.n722 [2]),
+    .I2(\rfs_sch.n722 [0]),
+    .I3(\rfs_sch.n722 [1]),
+    .O(_0029_)
+  );
+  CC_L2T4 #(
+    .INIT_L00(4'h4),
+    .INIT_L01(4'h9),
+    .INIT_L10(4'h8)
+  ) _0156_ (
+    .I0(\rfs_sch.n722 [2]),
+    .I1(\rfs_sch.n722 [0]),
+    .I2(\rfs_sch.n722 [1]),
+    .I3(\rfs_sch.n722 [3]),
+    .O(\rfs_sch.n641 )
+  );
+  CC_LUT2 #(
+    .INIT(4'h1)
+  ) _0157_ (
+    .I0(\cfg_bram.addr_b [3]),
+    .I1(\cfg_bram.addr_b [4]),
+    .O(_0030_)
+  );
+  CC_L2T4 #(
+    .INIT_L00(4'h2),
+    .INIT_L01(4'h5),
+    .INIT_L10(4'h8)
+  ) _0158_ (
+    .I0(\rfs_sch.bram_read_data [6]),
+    .I1(\cfg_bram.addr_b [3]),
+    .I2(\cfg_bram.addr_b [4]),
+    .O(\cfg_bank.i_data [6])
+  );
+  CC_MX2 _0159_ (
+    .D0(\spi_slave.n386 [18]),
+    .D1(bram_spi_data[18]),
+    .S0(\spi_slave.n380 ),
+    .Y(\spi_slave.n390 [19])
+  );
+  CC_L2T4 #(
+    .INIT_L00(4'h4),
+    .INIT_L01(4'h4),
+    .INIT_L10(4'h8)
+  ) _0160_ (
+    .I0(\cfg_bank.n786 ),
+    .I1(\cfg_bank.i_rfs_reg ),
+    .I2(\cfg_bank.n794 ),
+    .I3(\cfg_bank.n788 ),
+    .O(\cfg_bank.n819 )
+  );
+  CC_L2T4 #(
+    .INIT_L00(4'h8),
+    .INIT_L01(4'he),
+    .INIT_L10(4'h8)
+  ) _0161_ (
+    .I0(\rfs_sch.n722 [3]),
+    .I1(\rfs_sch.n722 [2]),
+    .I2(\rfs_sch.n722 [0]),
+    .I3(\rfs_sch.n722 [1]),
+    .O(_0031_)
+  );
+  CC_L2T4 #(
+    .INIT_L00(4'he),
+    .INIT_L01(4'h5),
+    .INIT_L10(4'h8)
+  ) _0162_ (
+    .I0(\rfs_sch.n722 [3]),
+    .I1(_0028_),
+    .I2(_0031_),
+    .O(_0001_)
+  );
+  CC_L2T4 #(
+    .INIT_L00(4'h4),
+    .INIT_L01(4'h2),
+    .INIT_L10(4'h8)
+  ) _0163_ (
+    .I0(\cfg_bank.n786 ),
+    .I1(\cfg_bank.i_rfs_reg ),
+    .I2(\cfg_bank.n794 ),
+    .I3(\cfg_bank.n788 ),
+    .O(\cfg_bank.n822 )
+  );
+  CC_L2T4 #(
+    .INIT_L00(4'h4),
+    .INIT_L01(4'h1),
+    .INIT_L10(4'h8)
+  ) _0164_ (
+    .I0(\cfg_bank.n786 ),
+    .I1(\cfg_bank.i_rfs_reg ),
+    .I2(\cfg_bank.n794 ),
+    .I3(\cfg_bank.n788 ),
+    .O(\cfg_bank.n825 )
+  );
+  CC_L2T4 #(
+    .INIT_L00(4'h2),
+    .INIT_L01(4'h5),
+    .INIT_L10(4'h8)
+  ) _0165_ (
+    .I0(\rfs_sch.bram_read_data [24]),
+    .I1(\cfg_bram.addr_b [3]),
+    .I2(\cfg_bram.addr_b [4]),
+    .O(\cfg_bank.i_data [24])
+  );
+  CC_LUT2 #(
+    .INIT(4'h1)
+  ) _0166_ (
+    .I0(\spi_slave.n448 ),
+    .I1(\spi_slave.n446 ),
+    .O(\spi_slave.n276 )
+  );
+  CC_L2T4 #(
+    .INIT_L00(4'h2),
+    .INIT_L01(4'h4),
+    .INIT_L10(4'h8)
+  ) _0167_ (
+    .I0(\spi_slave.n456 ),
+    .I1(\spi_slave.n448 ),
+    .I2(\spi_slave.n446 ),
+    .I3(\spi_slave.n282 ),
+    .O(\spi_slave.n302 )
+  );
+  CC_L2T4 #(
+    .INIT_L00(4'h1),
+    .INIT_L01(4'h4),
+    .INIT_L10(4'h8)
+  ) _0168_ (
+    .I0(\spi_slave.i_ncs ),
+    .I1(\spi_slave.n448 ),
+    .I2(\spi_slave.n446 ),
+    .I3(\spi_slave.n282 ),
+    .O(\spi_slave.n432 )
+  );
+  CC_LUT2 #(
+    .INIT(4'h4)
+  ) _0169_ (
+    .I0(\spi_slave.i_ncs ),
+    .I1(\spi_slave.n302 ),
+    .O(\spi_slave.n465 )
+  );
+  CC_L2T4 #(
+    .INIT_L00(4'h2),
+    .INIT_L01(4'h5),
+    .INIT_L10(4'h8)
+  ) _0170_ (
+    .I0(\rfs_sch.bram_read_data [31]),
+    .I1(\cfg_bram.addr_b [3]),
+    .I2(\cfg_bram.addr_b [4]),
+    .O(\cfg_bank.i_data [31])
+  );
+  CC_L2T4 #(
+    .INIT_L00(4'h2),
+    .INIT_L01(4'h1),
+    .INIT_L10(4'h8)
+  ) _0171_ (
+    .I0(\spi_slave.n277 ),
+    .I1(\spi_slave.i_ncs ),
+    .I2(\spi_slave.n448 ),
+    .I3(\spi_slave.n446 ),
+    .O(\spi_slave.n454 )
+  );
+  CC_L2T4 #(
+    .INIT_L00(4'h7),
+    .INIT_L01(4'h5),
+    .INIT_L10(4'he)
+  ) _0172_ (
+    .I0(\cfg_bank.n786 ),
+    .I1(\cfg_bank.n794 ),
+    .I2(\cfg_bank.n788 ),
+    .O(_0032_)
+  );
+  CC_L2T4 #(
+    .INIT_L00(4'h4),
+    .INIT_L01(4'h2),
+    .INIT_L10(4'h8)
+  ) _0173_ (
+    .I0(\rfs_sch.n722 [3]),
+    .I1(\rfs_sch.n722 [2]),
+    .I2(\rfs_sch.n722 [0]),
+    .I3(\rfs_sch.n722 [1]),
+    .O(_0033_)
+  );
+  CC_L2T4 #(
+    .INIT_L00(4'h8),
+    .INIT_L01(4'h8),
+    .INIT_L10(4'h8)
+  ) _0174_ (
+    .I0(\cfg_bank.n786 ),
+    .I1(\cfg_bank.n794 ),
+    .I2(\cfg_bank.n788 ),
+    .I3(_0033_),
+    .O(_0034_)
+  );
+  CC_LUT2 #(
+    .INIT(4'h1)
+  ) _0175_ (
+    .I0(\rfs_sch.n722 [3]),
+    .I1(\rfs_sch.n722 [0]),
+    .O(_0035_)
+  );
+  CC_L2T4 #(
+    .INIT_L00(4'he),
+    .INIT_L01(4'ha),
+    .INIT_L10(4'h8)
+  ) _0176_ (
+    .I0(\rfs_sch.n722 [3]),
+    .I1(\rfs_sch.n722 [0]),
+    .I2(\rfs_sch.n722 [2]),
+    .O(_0036_)
+  );
+  CC_L2T4 #(
+    .INIT_L00(4'hb),
+    .INIT_L01(4'ha),
+    .INIT_L10(4'h8)
+  ) _0177_ (
+    .I0(_0032_),
+    .I1(_0033_),
+    .I2(_0036_),
+    .O(_0024_)
+  );
+  CC_LUT2 #(
+    .INIT(4'h2)
+  ) _0178_ (
+    .I0(\spi_slave.n446 ),
+    .I1(\spi_slave.n450 ),
+    .O(\spi_slave.n335 )
+  );
+  CC_L2T4 #(
+    .INIT_L00(4'h8),
+    .INIT_L01(4'h5),
+    .INIT_L10(4'h8)
+  ) _0179_ (
+    .I0(\spi_slave.n338 ),
+    .I1(\spi_slave.n446 ),
+    .I2(\spi_slave.n450 ),
+    .O(\spi_slave.n350 )
+  );
+  CC_L2T4 #(
+    .INIT_L00(4'h4),
+    .INIT_L01(4'h5),
+    .INIT_L10(4'h8)
+  ) _0180_ (
+    .I0(\spi_slave.i_ncs ),
+    .I1(\spi_slave.n446 ),
+    .I2(\spi_slave.n450 ),
+    .O(\spi_slave.n424 )
+  );
+  CC_L2T4 #(
+    .INIT_L00(4'h4),
+    .INIT_L01(4'h2),
+    .INIT_L10(4'h8)
+  ) _0181_ (
+    .I0(\spi_slave.i_ncs ),
+    .I1(\spi_slave.n338 ),
+    .I2(\spi_slave.n446 ),
+    .I3(\spi_slave.n450 ),
+    .O(\spi_slave.n436 )
+  );
+  CC_L2T4 #(
+    .INIT_L00(4'h2),
+    .INIT_L01(4'h5),
+    .INIT_L10(4'h8)
+  ) _0182_ (
+    .I0(\rfs_sch.bram_read_data [9]),
+    .I1(\cfg_bram.addr_b [3]),
+    .I2(\cfg_bram.addr_b [4]),
+    .O(\cfg_bank.i_data [9])
+  );
+  CC_L2T4 #(
+    .INIT_L00(4'h1),
+    .INIT_L01(4'h1),
+    .INIT_L10(4'h8)
+  ) _0183_ (
+    .I0(\spi_slave.n277 ),
+    .I1(\spi_slave.i_ncs ),
+    .I2(\spi_slave.n448 ),
+    .I3(\spi_slave.n446 ),
+    .O(_0023_)
+  );
+  CC_L2T4 #(
+    .INIT_L00(4'h1),
+    .INIT_L01(4'h4),
+    .INIT_L10(4'h8)
+  ) _0184_ (
+    .I0(\spi_slave.n456 ),
+    .I1(\spi_slave.n448 ),
+    .I2(\spi_slave.n446 ),
+    .I3(\spi_slave.n282 ),
+    .O(_0022_)
+  );
+  CC_MX2 _0185_ (
+    .D0(\spi_slave.n386 [6]),
+    .D1(bram_spi_data[6]),
+    .S0(\spi_slave.n380 ),
+    .Y(\spi_slave.n390 [7])
+  );
+  CC_LUT2 #(
+    .INIT(4'h2)
+  ) _0186_ (
+    .I0(\spi_slave.n448 ),
+    .I1(\spi_slave.n452 ),
+    .O(\spi_slave.n379 )
+  );
+  CC_L2T4 #(
+    .INIT_L00(4'h4),
+    .INIT_L01(4'h5),
+    .INIT_L10(4'h8)
+  ) _0187_ (
+    .I0(\spi_slave.i_ncs ),
+    .I1(\spi_slave.n448 ),
+    .I2(\spi_slave.n452 ),
+    .O(\spi_slave.n415 )
+  );
+  CC_L2T4 #(
+    .INIT_L00(4'h8),
+    .INIT_L01(4'h5),
+    .INIT_L10(4'h8)
+  ) _0188_ (
+    .I0(\spi_slave.n391 ),
+    .I1(\spi_slave.n448 ),
+    .I2(\spi_slave.n452 ),
+    .O(\spi_slave.n400 )
+  );
+  CC_MX2 _0189_ (
+    .D0(\spi_slave.n386 [30]),
+    .D1(bram_spi_data[30]),
+    .S0(\spi_slave.n380 ),
+    .Y(\spi_slave.n390 [31])
+  );
+  CC_MX2 _0190_ (
+    .D0(\spi_slave.n385 ),
+    .D1(bram_spi_data[31]),
+    .S0(\spi_slave.n380 ),
+    .Y(\spi_slave.n389 )
+  );
+  CC_L2T4 #(
+    .INIT_L00(4'h1),
+    .INIT_L01(4'h1),
+    .INIT_L10(4'h8)
+  ) _0191_ (
+    .I0(\rfs_sch.n722 [3]),
+    .I1(\rfs_sch.n722 [2]),
+    .I2(\rfs_sch.n722 [0]),
+    .I3(\rfs_sch.n722 [1]),
+    .O(_0037_)
+  );
+  CC_L2T4 #(
+    .INIT_L00(4'he),
+    .INIT_L01(4'ha),
+    .INIT_L10(4'h8)
+  ) _0192_ (
+    .I0(_0031_),
+    .I1(_0037_),
+    .I2(\rfs_sch.n563 ),
+    .O(_0038_)
+  );
+  CC_L2T4 #(
+    .INIT_L00(4'h2),
+    .INIT_L01(4'ha),
+    .INIT_L10(4'he)
+  ) _0193_ (
+    .I0(\rfs_sch.n722 [3]),
+    .I1(\rfs_sch.n722 [2]),
+    .I2(_0038_),
+    .O(\rfs_sch.n693 [3])
+  );
+  CC_L2T4 #(
+    .INIT_L00(4'h8),
+    .INIT_L01(4'h8),
+    .INIT_L10(4'h8)
+  ) _0194_ (
+    .I0(\rfs_sch.n722 [2]),
+    .I1(\rfs_sch.n722 [1]),
+    .I2(_0030_),
+    .I3(_0035_),
+    .O(_0021_)
+  );
+  CC_L2T5 #(
+    .INIT_L02(4'h2),
+    .INIT_L03(4'h4),
+    .INIT_L11(4'h8),
+    .INIT_L20(4'h4)
+  ) _0195_ (
+    .I0(\rfs_sch.n722 [2]),
+    .I1(\rfs_sch.n722 [0]),
+    .I2(\rfs_sch.n722 [1]),
+    .I3(_0030_),
+    .I4(\rfs_sch.n722 [3]),
+    .O(_0020_)
+  );
+  CC_LUT1 #(
+    .INIT(2'h1)
+  ) _0196_ (
+    .I0(\spi_slave.n460 ),
+    .O(\spi_slave.n341 )
+  );
+  CC_L2T4 #(
+    .INIT_L00(4'he),
+    .INIT_L01(4'ha),
+    .INIT_L10(4'he)
+  ) _0197_ (
+    .I0(\rfs_sch.i_sta_data_bank_0 [12]),
+    .I1(\cfg_bram.addr_b [3]),
+    .I2(\cfg_bram.addr_b [4]),
+    .O(_0019_)
+  );
+  CC_MX2 _0198_ (
+    .D0(\spi_slave.n386 [12]),
+    .D1(bram_spi_data[12]),
+    .S0(\spi_slave.n380 ),
+    .Y(\spi_slave.n390 [13])
+  );
+  CC_L2T4 #(
+    .INIT_L00(4'h2),
+    .INIT_L01(4'h5),
+    .INIT_L10(4'h8)
+  ) _0199_ (
+    .I0(\rfs_sch.bram_read_data [8]),
+    .I1(\cfg_bram.addr_b [3]),
+    .I2(\cfg_bram.addr_b [4]),
+    .O(\cfg_bank.i_data [8])
+  );
+  CC_L2T4 #(
+    .INIT_L00(4'h2),
+    .INIT_L01(4'h5),
+    .INIT_L10(4'h8)
+  ) _0200_ (
+    .I0(\rfs_sch.bram_read_data [7]),
+    .I1(\cfg_bram.addr_b [3]),
+    .I2(\cfg_bram.addr_b [4]),
+    .O(\cfg_bank.i_data [7])
+  );
+  CC_L2T4 #(
+    .INIT_L00(4'h2),
+    .INIT_L01(4'h5),
+    .INIT_L10(4'h8)
+  ) _0201_ (
+    .I0(\rfs_sch.bram_read_data [11]),
+    .I1(\cfg_bram.addr_b [3]),
+    .I2(\cfg_bram.addr_b [4]),
+    .O(\cfg_bank.i_data [11])
+  );
+  CC_L2T4 #(
+    .INIT_L00(4'h2),
+    .INIT_L01(4'h5),
+    .INIT_L10(4'h8)
+  ) _0202_ (
+    .I0(\rfs_sch.bram_read_data [10]),
+    .I1(\cfg_bram.addr_b [3]),
+    .I2(\cfg_bram.addr_b [4]),
+    .O(\cfg_bank.i_data [10])
+  );
+  CC_L2T5 #(
+    .INIT_L02(4'h1),
+    .INIT_L03(4'h5),
+    .INIT_L11(4'h6),
+    .INIT_L20(4'hd)
+  ) _0203_ (
+    .I0(\rfs_sch.n722 [0]),
+    .I1(\rfs_sch.n722 [1]),
+    .I2(\rfs_sch.n722 [2]),
+    .I4(\rfs_sch.n722 [3]),
+    .O(_0000_)
+  );
+  CC_LUT2 #(
+    .INIT(4'h8)
+  ) _0204_ (
+    .I0(\spi_slave.n380 ),
+    .I1(bram_spi_data[0]),
+    .O(_0018_)
+  );
+  CC_LUT2 #(
+    .INIT(4'he)
+  ) _0205_ (
+    .I0(\cfg_bank.n794 ),
+    .I1(\cfg_bank.n788 ),
+    .O(_0039_)
+  );
+  CC_LUT2 #(
+    .INIT(4'h6)
+  ) _0206_ (
+    .I0(\cfg_bank.n794 ),
+    .I1(\cfg_bank.n788 ),
+    .O(_0016_)
+  );
+  CC_ADDF _0207_ (
+    .A(1'h1),
+    .B(\cfg_bank.n794 ),
     .CI(1'h0),
-    .CO(_000_[1]),
-    .S(\dds_inst.n95 [10])
+    .CO(_0042_[1]),
+    .S(\rfs_sch.n604 [0])
   );
-  CC_ADDF _054_ (
+  CC_ADDF _0208_ (
     .A(1'h0),
-    .B(\dds_inst.interp_hi_prod [10]),
-    .CI(_000_[10]),
-    .CO(_000_[11]),
-    .S(\dds_inst.n95 [20])
+    .B(\cfg_bank.n788 ),
+    .CI(_0042_[1]),
+    .CO(_0042_[2]),
+    .S(\rfs_sch.n604 [1])
   );
-  CC_ADDF _055_ (
+  CC_ADDF _0209_ (
     .A(1'h0),
-    .B(\dds_inst.interp_hi_prod [11]),
-    .CI(_000_[11]),
-    .CO(_000_[12]),
-    .S(\dds_inst.n95 [21])
+    .B(\cfg_bank.n786 ),
+    .CI(_0042_[2]),
+    .CO(_0042_[3]),
+    .S(\rfs_sch.n604 [2])
   );
-  CC_ADDF _056_ (
+  CC_ADDF _0210_ (
     .A(1'h0),
-    .B(\dds_inst.interp_hi_prod [12]),
-    .CI(_000_[12]),
-    .CO(_000_[13]),
-    .S(\dds_inst.n95 [22])
+    .B(\cfg_bram.addr_b [3]),
+    .CI(_0042_[3]),
+    .CO(_0042_[4]),
+    .S(\rfs_sch.n604 [3])
   );
-  CC_ADDF _057_ (
+  CC_ADDF _0211_ (
     .A(1'h0),
-    .B(\dds_inst.interp_hi_prod [13]),
-    .CI(_000_[13]),
-    .CO(_000_[14]),
-    .S(\dds_inst.n95 [23])
+    .B(\cfg_bram.addr_b [4]),
+    .CI(_0042_[4]),
+    .CO(_0042_[5]),
+    .S(\rfs_sch.n604 [4])
   );
-  CC_ADDF _058_ (
+  CC_ADDF _0212_ (
     .A(1'h0),
-    .B(\dds_inst.interp_hi_prod [14]),
-    .CI(_000_[14]),
-    .CO(_000_[15]),
-    .S(\dds_inst.n95 [24])
-  );
-  CC_ADDF _059_ (
-    .A(1'h0),
-    .B(\dds_inst.interp_hi_prod [15]),
-    .CI(_000_[15]),
-    .CO(_000_[16]),
-    .S(\dds_inst.n95 [25])
-  );
-  CC_ADDF _060_ (
-    .A(1'h0),
-    .B(\dds_inst.interp_hi_prod [16]),
-    .CI(_000_[16]),
-    .CO(_000_[17]),
-    .S(\dds_inst.n95 [26])
-  );
-  CC_ADDF _061_ (
-    .A(1'h0),
-    .B(\dds_inst.interp_hi_prod [17]),
-    .CI(_000_[17]),
-    .CO(_000_[18]),
-    .S(\dds_inst.n95 [27])
-  );
-  CC_ADDF _062_ (
-    .A(1'h0),
-    .B(\dds_inst.interp_hi_prod [18]),
-    .CI(_000_[18]),
-    .CO(_001_[18]),
-    .S(\dds_inst.n95 [28])
-  );
-  CC_ADDF _063_ (
-    .A(\dds_inst.interp_lo_prod [11]),
-    .B(\dds_inst.interp_hi_prod [1]),
-    .CI(_000_[1]),
-    .CO(_000_[2]),
-    .S(\dds_inst.n95 [11])
-  );
-  CC_ADDF _064_ (
-    .A(\dds_inst.interp_lo_prod [12]),
-    .B(\dds_inst.interp_hi_prod [2]),
-    .CI(_000_[2]),
-    .CO(_000_[3]),
-    .S(\dds_inst.n95 [12])
-  );
-  CC_ADDF _065_ (
-    .A(\dds_inst.interp_lo_prod [13]),
-    .B(\dds_inst.interp_hi_prod [3]),
-    .CI(_000_[3]),
-    .CO(_000_[4]),
-    .S(\dds_inst.n95 [13])
-  );
-  CC_ADDF _066_ (
-    .A(\dds_inst.interp_lo_prod [14]),
-    .B(\dds_inst.interp_hi_prod [4]),
-    .CI(_000_[4]),
-    .CO(_000_[5]),
-    .S(\dds_inst.n95 [14])
-  );
-  CC_ADDF _067_ (
-    .A(\dds_inst.interp_lo_prod [15]),
-    .B(\dds_inst.interp_hi_prod [5]),
-    .CI(_000_[5]),
-    .CO(_000_[6]),
-    .S(\dds_inst.n95 [15])
-  );
-  CC_ADDF _068_ (
-    .A(\dds_inst.interp_lo_prod [16]),
-    .B(\dds_inst.interp_hi_prod [6]),
-    .CI(_000_[6]),
-    .CO(_000_[7]),
-    .S(\dds_inst.n95 [16])
-  );
-  CC_ADDF _069_ (
-    .A(\dds_inst.interp_lo_prod [17]),
-    .B(\dds_inst.interp_hi_prod [7]),
-    .CI(_000_[7]),
-    .CO(_000_[8]),
-    .S(\dds_inst.n95 [17])
-  );
-  CC_ADDF _070_ (
-    .A(1'h0),
-    .B(\dds_inst.interp_hi_prod [8]),
-    .CI(_000_[8]),
-    .CO(_000_[9]),
-    .S(\dds_inst.n95 [18])
-  );
-  CC_ADDF _071_ (
-    .A(1'h0),
-    .B(\dds_inst.interp_hi_prod [9]),
-    .CI(_000_[9]),
-    .CO(_000_[10]),
-    .S(\dds_inst.n95 [19])
-  );
-  CC_ADDF _072_ (
-    .A(\bram_inst.do_b [0]),
-    .B(_002_[0]),
-    .CI(1'h1),
-    .CO(_003_[1]),
-    .S(\dds_inst.n75 [0])
-  );
-  CC_ADDF _073_ (
-    .A(\bram_inst.do_b [10]),
-    .B(_002_[10]),
-    .CI(_003_[10]),
-    .CO(_003_[11]),
-    .S(\dds_inst.n75 [10])
-  );
-  CC_ADDF _074_ (
-    .A(\bram_inst.do_b [11]),
-    .B(_002_[11]),
-    .CI(_003_[11]),
-    .CO(_003_[12]),
-    .S(\dds_inst.n75 [11])
-  );
-  CC_ADDF _075_ (
-    .A(\bram_inst.do_b [12]),
-    .B(_002_[12]),
-    .CI(_003_[12]),
-    .CO(_003_[13]),
-    .S(\dds_inst.n75 [12])
-  );
-  CC_ADDF _076_ (
-    .A(\bram_inst.do_b [13]),
-    .B(_002_[13]),
-    .CI(_003_[13]),
-    .CO(_003_[14]),
-    .S(\dds_inst.n75 [13])
-  );
-  CC_ADDF _077_ (
-    .A(\bram_inst.do_b [14]),
-    .B(_002_[14]),
-    .CI(_003_[14]),
-    .CO(_003_[15]),
-    .S(\dds_inst.n75 [14])
-  );
-  CC_ADDF _078_ (
-    .A(\bram_inst.do_b [15]),
-    .B(_002_[15]),
-    .CI(_003_[15]),
-    .CO(_003_[16]),
-    .S(\dds_inst.n75 [15])
-  );
-  CC_ADDF _079_ (
-    .A(\bram_inst.do_b [16]),
-    .B(_002_[16]),
-    .CI(_003_[16]),
-    .CO(_003_[17]),
-    .S(\dds_inst.n75 [16])
-  );
-  CC_ADDF _080_ (
-    .A(\bram_inst.do_b [17]),
-    .B(_002_[17]),
-    .CI(_003_[17]),
-    .CO(_003_[18]),
-    .S(\dds_inst.n75 [17])
-  );
-  CC_ADDF _081_ (
-    .A(\bram_inst.do_b [18]),
-    .B(_002_[18]),
-    .CI(_003_[18]),
-    .CO(_003_[19]),
-    .S(\dds_inst.n75 [18])
-  );
-  CC_ADDF _082_ (
-    .A(\bram_inst.do_b [19]),
-    .B(_002_[19]),
-    .CI(_003_[19]),
-    .CO(_003_[20]),
-    .S(\dds_inst.n75 [19])
-  );
-  CC_ADDF _083_ (
-    .A(\bram_inst.do_b [1]),
-    .B(_002_[1]),
-    .CI(_003_[1]),
-    .CO(_003_[2]),
-    .S(\dds_inst.n75 [1])
-  );
-  CC_ADDF _084_ (
-    .A(\bram_inst.do_b [19]),
-    .B(_002_[19]),
-    .CI(_003_[20]),
-    .CO(_004_[20]),
-    .S(\dds_inst.n75 [20])
-  );
-  CC_ADDF _085_ (
-    .A(\bram_inst.do_b [2]),
-    .B(_002_[2]),
-    .CI(_003_[2]),
-    .CO(_003_[3]),
-    .S(\dds_inst.n75 [2])
-  );
-  CC_ADDF _086_ (
-    .A(\bram_inst.do_b [3]),
-    .B(_002_[3]),
-    .CI(_003_[3]),
-    .CO(_003_[4]),
-    .S(\dds_inst.n75 [3])
-  );
-  CC_ADDF _087_ (
-    .A(\bram_inst.do_b [4]),
-    .B(_002_[4]),
-    .CI(_003_[4]),
-    .CO(_003_[5]),
-    .S(\dds_inst.n75 [4])
-  );
-  CC_ADDF _088_ (
-    .A(\bram_inst.do_b [5]),
-    .B(_002_[5]),
-    .CI(_003_[5]),
-    .CO(_003_[6]),
-    .S(\dds_inst.n75 [5])
-  );
-  CC_ADDF _089_ (
-    .A(\bram_inst.do_b [6]),
-    .B(_002_[6]),
-    .CI(_003_[6]),
-    .CO(_003_[7]),
-    .S(\dds_inst.n75 [6])
-  );
-  CC_ADDF _090_ (
-    .A(\bram_inst.do_b [7]),
-    .B(_002_[7]),
-    .CI(_003_[7]),
-    .CO(_003_[8]),
-    .S(\dds_inst.n75 [7])
-  );
-  CC_ADDF _091_ (
-    .A(\bram_inst.do_b [8]),
-    .B(_002_[8]),
-    .CI(_003_[8]),
-    .CO(_003_[9]),
-    .S(\dds_inst.n75 [8])
-  );
-  CC_ADDF _092_ (
-    .A(\bram_inst.do_b [9]),
-    .B(_002_[9]),
-    .CI(_003_[9]),
-    .CO(_003_[10]),
-    .S(\dds_inst.n75 [9])
-  );
-  CC_ADDF _093_ (
-    .A(\dds_inst.accumulator [0]),
-    .B(\dds_inst.m_reg [0]),
-    .CI(1'h0),
-    .CO(_005_[1]),
-    .S(\dds_inst.n71 [0])
-  );
-  CC_ADDF _094_ (
-    .A(\dds_inst.accumulator [10]),
-    .B(\dds_inst.m_reg [10]),
-    .CI(_005_[10]),
-    .CO(_005_[11]),
-    .S(\dds_inst.n71 [10])
-  );
-  CC_ADDF _095_ (
-    .A(\dds_inst.accumulator [11]),
-    .B(\dds_inst.m_reg [11]),
-    .CI(_005_[11]),
-    .CO(_005_[12]),
-    .S(\dds_inst.n71 [11])
-  );
-  CC_ADDF _096_ (
-    .A(\dds_inst.accumulator [12]),
-    .B(\dds_inst.m_reg [12]),
-    .CI(_005_[12]),
-    .CO(_005_[13]),
-    .S(\dds_inst.n71 [12])
-  );
-  CC_ADDF _097_ (
-    .A(\dds_inst.accumulator [13]),
-    .B(\dds_inst.m_reg [13]),
-    .CI(_005_[13]),
-    .CO(_005_[14]),
-    .S(\dds_inst.n71 [13])
-  );
-  CC_ADDF _098_ (
-    .A(\dds_inst.accumulator [14]),
-    .B(\dds_inst.m_reg [14]),
-    .CI(_005_[14]),
-    .CO(_005_[15]),
-    .S(\dds_inst.n71 [14])
-  );
-  CC_ADDF _099_ (
-    .A(\dds_inst.accumulator [15]),
-    .B(\dds_inst.m_reg [15]),
-    .CI(_005_[15]),
-    .CO(_005_[16]),
-    .S(\dds_inst.n71 [15])
-  );
-  CC_ADDF _100_ (
-    .A(\dds_inst.accumulator [16]),
-    .B(\dds_inst.m_reg [16]),
-    .CI(_005_[16]),
-    .CO(_005_[17]),
-    .S(\dds_inst.n71 [16])
-  );
-  CC_ADDF _101_ (
-    .A(\dds_inst.accumulator [17]),
-    .B(\dds_inst.m_reg [17]),
-    .CI(_005_[17]),
-    .CO(_005_[18]),
-    .S(\dds_inst.n71 [17])
-  );
-  CC_ADDF _102_ (
-    .A(\dds_inst.accumulator [18]),
-    .B(\dds_inst.m_reg [18]),
-    .CI(_005_[18]),
-    .CO(_005_[19]),
-    .S(\dds_inst.n71 [18])
-  );
-  CC_ADDF _103_ (
-    .A(\dds_inst.accumulator [19]),
-    .B(\dds_inst.m_reg [19]),
-    .CI(_005_[19]),
-    .CO(_005_[20]),
-    .S(\dds_inst.n71 [19])
-  );
-  CC_ADDF _104_ (
-    .A(\dds_inst.accumulator [1]),
-    .B(\dds_inst.m_reg [1]),
-    .CI(_005_[1]),
-    .CO(_005_[2]),
-    .S(\dds_inst.n71 [1])
-  );
-  CC_ADDF _105_ (
-    .A(\dds_inst.accumulator [20]),
-    .B(\dds_inst.m_reg [20]),
-    .CI(_005_[20]),
-    .CO(_005_[21]),
-    .S(\dds_inst.n71 [20])
-  );
-  CC_ADDF _106_ (
-    .A(\dds_inst.accumulator [21]),
-    .B(\dds_inst.m_reg [21]),
-    .CI(_005_[21]),
-    .CO(_005_[22]),
-    .S(\dds_inst.n71 [21])
-  );
-  CC_ADDF _107_ (
-    .A(\dds_inst.accumulator [22]),
-    .B(\dds_inst.m_reg [22]),
-    .CI(_005_[22]),
-    .CO(_005_[23]),
-    .S(\dds_inst.n71 [22])
-  );
-  CC_ADDF _108_ (
-    .A(\dds_inst.accumulator [23]),
-    .B(\dds_inst.m_reg [23]),
-    .CI(_005_[23]),
-    .CO(_005_[24]),
-    .S(\dds_inst.n71 [23])
-  );
-  CC_ADDF _109_ (
-    .A(\dds_inst.accumulator [24]),
-    .B(\dds_inst.m_reg [24]),
-    .CI(_005_[24]),
-    .CO(_005_[25]),
-    .S(\dds_inst.n71 [24])
-  );
-  CC_ADDF _110_ (
-    .A(\dds_inst.accumulator [25]),
-    .B(\dds_inst.m_reg [25]),
-    .CI(_005_[25]),
-    .CO(_005_[26]),
-    .S(\dds_inst.n71 [25])
-  );
-  CC_ADDF _111_ (
-    .A(\dds_inst.accumulator [26]),
-    .B(\dds_inst.m_reg [26]),
-    .CI(_005_[26]),
-    .CO(_005_[27]),
-    .S(\dds_inst.n71 [26])
-  );
-  CC_ADDF _112_ (
-    .A(\dds_inst.accumulator [27]),
-    .B(\dds_inst.m_reg [27]),
-    .CI(_005_[27]),
-    .CO(_005_[28]),
-    .S(\dds_inst.n71 [27])
-  );
-  CC_ADDF _113_ (
-    .A(\dds_inst.accumulator [28]),
-    .B(\dds_inst.m_reg [28]),
-    .CI(_005_[28]),
-    .CO(_005_[29]),
-    .S(\dds_inst.n71 [28])
-  );
-  CC_ADDF _114_ (
-    .A(\dds_inst.accumulator [29]),
-    .B(\dds_inst.m_reg [29]),
-    .CI(_005_[29]),
-    .CO(_005_[30]),
-    .S(\dds_inst.n71 [29])
-  );
-  CC_ADDF _115_ (
-    .A(\dds_inst.accumulator [2]),
-    .B(\dds_inst.m_reg [2]),
-    .CI(_005_[2]),
-    .CO(_005_[3]),
-    .S(\dds_inst.n71 [2])
-  );
-  CC_ADDF _116_ (
-    .A(\dds_inst.accumulator [30]),
-    .B(\dds_inst.m_reg [30]),
-    .CI(_005_[30]),
-    .CO(_005_[31]),
-    .S(\dds_inst.n71 [30])
-  );
-  CC_ADDF _117_ (
-    .A(\dds_inst.accumulator [31]),
-    .B(\dds_inst.m_reg [31]),
-    .CI(_005_[31]),
-    .CO(_006_[31]),
-    .S(\dds_inst.n71 [31])
-  );
-  CC_ADDF _118_ (
-    .A(\dds_inst.accumulator [3]),
-    .B(\dds_inst.m_reg [3]),
-    .CI(_005_[3]),
-    .CO(_005_[4]),
-    .S(\dds_inst.n71 [3])
-  );
-  CC_ADDF _119_ (
-    .A(\dds_inst.accumulator [4]),
-    .B(\dds_inst.m_reg [4]),
-    .CI(_005_[4]),
-    .CO(_005_[5]),
-    .S(\dds_inst.n71 [4])
-  );
-  CC_ADDF _120_ (
-    .A(\dds_inst.accumulator [5]),
-    .B(\dds_inst.m_reg [5]),
-    .CI(_005_[5]),
-    .CO(_005_[6]),
-    .S(\dds_inst.n71 [5])
-  );
-  CC_ADDF _121_ (
-    .A(\dds_inst.accumulator [6]),
-    .B(\dds_inst.m_reg [6]),
-    .CI(_005_[6]),
-    .CO(_005_[7]),
-    .S(\dds_inst.n71 [6])
-  );
-  CC_ADDF _122_ (
-    .A(\dds_inst.accumulator [7]),
-    .B(\dds_inst.m_reg [7]),
-    .CI(_005_[7]),
-    .CO(_005_[8]),
-    .S(\dds_inst.n71 [7])
-  );
-  CC_ADDF _123_ (
-    .A(\dds_inst.accumulator [8]),
-    .B(\dds_inst.m_reg [8]),
-    .CI(_005_[8]),
-    .CO(_005_[9]),
-    .S(\dds_inst.n71 [8])
-  );
-  CC_ADDF _124_ (
-    .A(\dds_inst.accumulator [9]),
-    .B(\dds_inst.m_reg [9]),
-    .CI(_005_[9]),
-    .CO(_005_[10]),
-    .S(\dds_inst.n71 [9])
-  );
-  CC_ADDF _125_ (
-    .A(\dds_inst.n144 [0]),
-    .B(\dds_inst.n143 [8]),
-    .CI(1'h0),
-    .CO(_007_[1]),
-    .S(\dds_inst.n68 [8])
-  );
-  CC_ADDF _126_ (
-    .A(\dds_inst.n144 [10]),
-    .B(\dds_inst.n143 [18]),
-    .CI(_007_[10]),
-    .CO(_007_[11]),
-    .S(\dds_inst.n68 [18])
-  );
-  CC_ADDF _127_ (
-    .A(\dds_inst.n144 [11]),
-    .B(\dds_inst.n143 [19]),
-    .CI(_007_[11]),
-    .CO(_007_[12]),
-    .S(\dds_inst.n68 [19])
-  );
-  CC_ADDF _128_ (
-    .A(\dds_inst.n144 [12]),
-    .B(\dds_inst.n143 [20]),
-    .CI(_007_[12]),
-    .CO(_007_[13]),
-    .S(\dds_inst.n68 [20])
-  );
-  CC_ADDF _129_ (
-    .A(\dds_inst.n144 [13]),
-    .B(\dds_inst.n143 [21]),
-    .CI(_007_[13]),
-    .CO(_007_[14]),
-    .S(\dds_inst.n68 [21])
-  );
-  CC_ADDF _130_ (
-    .A(\dds_inst.n144 [14]),
-    .B(\dds_inst.n143 [22]),
-    .CI(_007_[14]),
-    .CO(_007_[15]),
-    .S(\dds_inst.n68 [22])
-  );
-  CC_ADDF _131_ (
-    .A(\dds_inst.n144 [15]),
-    .B(\dds_inst.n143 [23]),
-    .CI(_007_[15]),
-    .CO(_007_[16]),
-    .S(\dds_inst.n68 [23])
-  );
-  CC_ADDF _132_ (
-    .A(\dds_inst.n144 [16]),
-    .B(\dds_inst.n143 [24]),
-    .CI(_007_[16]),
-    .CO(_007_[17]),
-    .S(\dds_inst.n68 [24])
-  );
-  CC_ADDF _133_ (
-    .A(\dds_inst.n144 [17]),
-    .B(\dds_inst.n143 [25]),
-    .CI(_007_[17]),
-    .CO(_007_[18]),
-    .S(\dds_inst.n68 [25])
-  );
-  CC_ADDF _134_ (
-    .A(\dds_inst.n144 [18]),
-    .B(\dds_inst.n143 [26]),
-    .CI(_007_[18]),
-    .CO(_007_[19]),
-    .S(\dds_inst.n68 [26])
-  );
-  CC_ADDF _135_ (
-    .A(\dds_inst.n144 [19]),
-    .B(\dds_inst.n143 [27]),
-    .CI(_007_[19]),
-    .CO(_007_[20]),
-    .S(\dds_inst.n107 [0])
-  );
-  CC_ADDF _136_ (
-    .A(\dds_inst.n144 [1]),
-    .B(\dds_inst.n143 [9]),
-    .CI(_007_[1]),
-    .CO(_007_[2]),
-    .S(\dds_inst.n68 [9])
-  );
-  CC_ADDF _137_ (
-    .A(\dds_inst.n144 [20]),
-    .B(\dds_inst.n143 [28]),
-    .CI(_007_[20]),
-    .CO(_007_[21]),
-    .S(\dds_inst.n107 [1])
-  );
-  CC_ADDF _138_ (
-    .A(\dds_inst.n144 [21]),
-    .B(\dds_inst.n143 [29]),
-    .CI(_007_[21]),
-    .CO(_007_[22]),
-    .S(\dds_inst.n107 [2])
-  );
-  CC_ADDF _139_ (
-    .A(\dds_inst.n144 [22]),
-    .B(\dds_inst.n143 [29]),
-    .CI(_007_[22]),
-    .CO(_007_[23]),
-    .S(\dds_inst.n107 [3])
-  );
-  CC_ADDF _140_ (
-    .A(\dds_inst.n144 [23]),
-    .B(\dds_inst.n143 [29]),
-    .CI(_007_[23]),
-    .CO(_007_[24]),
-    .S(\dds_inst.n107 [4])
-  );
-  CC_ADDF _141_ (
-    .A(\dds_inst.n144 [24]),
-    .B(\dds_inst.n143 [29]),
-    .CI(_007_[24]),
-    .CO(_007_[25]),
-    .S(\dds_inst.n107 [5])
-  );
-  CC_ADDF _142_ (
-    .A(\dds_inst.n144 [25]),
-    .B(\dds_inst.n143 [29]),
-    .CI(_007_[25]),
-    .CO(_007_[26]),
-    .S(\dds_inst.n107 [6])
-  );
-  CC_ADDF _143_ (
-    .A(\dds_inst.n144 [26]),
-    .B(\dds_inst.n143 [29]),
-    .CI(_007_[26]),
-    .CO(_008_[26]),
-    .S(\dds_inst.n107 [7])
-  );
-  CC_ADDF _144_ (
-    .A(\dds_inst.n144 [2]),
-    .B(\dds_inst.n143 [10]),
-    .CI(_007_[2]),
-    .CO(_007_[3]),
-    .S(\dds_inst.n68 [10])
-  );
-  CC_ADDF _145_ (
-    .A(\dds_inst.n144 [3]),
-    .B(\dds_inst.n143 [11]),
-    .CI(_007_[3]),
-    .CO(_007_[4]),
-    .S(\dds_inst.n68 [11])
-  );
-  CC_ADDF _146_ (
-    .A(\dds_inst.n144 [4]),
-    .B(\dds_inst.n143 [12]),
-    .CI(_007_[4]),
-    .CO(_007_[5]),
-    .S(\dds_inst.n68 [12])
-  );
-  CC_ADDF _147_ (
-    .A(\dds_inst.n144 [5]),
-    .B(\dds_inst.n143 [13]),
-    .CI(_007_[5]),
-    .CO(_007_[6]),
-    .S(\dds_inst.n68 [13])
-  );
-  CC_ADDF _148_ (
-    .A(\dds_inst.n144 [6]),
-    .B(\dds_inst.n143 [14]),
-    .CI(_007_[6]),
-    .CO(_007_[7]),
-    .S(\dds_inst.n68 [14])
-  );
-  CC_ADDF _149_ (
-    .A(\dds_inst.n144 [7]),
-    .B(\dds_inst.n143 [15]),
-    .CI(_007_[7]),
-    .CO(_007_[8]),
-    .S(\dds_inst.n68 [15])
-  );
-  CC_ADDF _150_ (
-    .A(\dds_inst.n144 [8]),
-    .B(\dds_inst.n143 [16]),
-    .CI(_007_[8]),
-    .CO(_007_[9]),
-    .S(\dds_inst.n68 [16])
-  );
-  CC_ADDF _151_ (
-    .A(\dds_inst.n144 [9]),
-    .B(\dds_inst.n143 [17]),
-    .CI(_007_[9]),
-    .CO(_007_[10]),
-    .S(\dds_inst.n68 [17])
-  );
-  CC_ADDF _152_ (
-    .A(\dds_inst.n138 [0]),
-    .B(\dds_inst.n136 [8]),
-    .CI(1'h0),
-    .CO(_009_[1]),
-    .S(\dds_inst.interp_sum [8])
-  );
-  CC_ADDF _153_ (
-    .A(\dds_inst.n138 [10]),
-    .B(\dds_inst.n136 [18]),
-    .CI(_009_[10]),
-    .CO(_009_[11]),
-    .S(\dds_inst.interp_sum [18])
-  );
-  CC_ADDF _154_ (
-    .A(\dds_inst.n138 [11]),
-    .B(\dds_inst.n136 [19]),
-    .CI(_009_[11]),
-    .CO(_009_[12]),
-    .S(\dds_inst.interp_sum [19])
-  );
-  CC_ADDF _155_ (
-    .A(\dds_inst.n138 [12]),
-    .B(\dds_inst.n136 [20]),
-    .CI(_009_[12]),
-    .CO(_009_[13]),
-    .S(\dds_inst.interp_sum [20])
-  );
-  CC_ADDF _156_ (
-    .A(\dds_inst.n138 [13]),
-    .B(\dds_inst.n136 [21]),
-    .CI(_009_[13]),
-    .CO(_009_[14]),
-    .S(\dds_inst.interp_sum [21])
-  );
-  CC_ADDF _157_ (
-    .A(\dds_inst.n138 [14]),
-    .B(\dds_inst.n136 [22]),
-    .CI(_009_[14]),
-    .CO(_009_[15]),
-    .S(\dds_inst.interp_sum [22])
-  );
-  CC_ADDF _158_ (
-    .A(\dds_inst.n138 [15]),
-    .B(\dds_inst.n136 [23]),
-    .CI(_009_[15]),
-    .CO(_009_[16]),
-    .S(\dds_inst.interp_sum [23])
-  );
-  CC_ADDF _159_ (
-    .A(\dds_inst.n138 [16]),
-    .B(\dds_inst.n136 [24]),
-    .CI(_009_[16]),
-    .CO(_009_[17]),
-    .S(\dds_inst.interp_sum [24])
-  );
-  CC_ADDF _160_ (
-    .A(\dds_inst.n138 [17]),
-    .B(\dds_inst.n136 [25]),
-    .CI(_009_[17]),
-    .CO(_009_[18]),
-    .S(\dds_inst.interp_sum [25])
-  );
-  CC_ADDF _161_ (
-    .A(\dds_inst.n138 [18]),
-    .B(\dds_inst.n136 [26]),
-    .CI(_009_[18]),
-    .CO(_009_[19]),
-    .S(\dds_inst.interp_sum [26])
-  );
-  CC_ADDF _162_ (
-    .A(\dds_inst.n138 [19]),
-    .B(\dds_inst.n136 [27]),
-    .CI(_009_[19]),
-    .CO(_009_[20]),
-    .S(\dds_inst.interp_sum [27])
-  );
-  CC_ADDF _163_ (
-    .A(\dds_inst.n138 [1]),
-    .B(\dds_inst.n136 [9]),
-    .CI(_009_[1]),
-    .CO(_009_[2]),
-    .S(\dds_inst.interp_sum [9])
-  );
-  CC_ADDF _164_ (
-    .A(\dds_inst.n138 [19]),
-    .B(\dds_inst.n136 [28]),
-    .CI(_009_[20]),
-    .CO(_010_[20]),
-    .S(\dds_inst.interp_sum [28])
-  );
-  CC_ADDF _165_ (
-    .A(\dds_inst.n138 [2]),
-    .B(\dds_inst.n136 [10]),
-    .CI(_009_[2]),
-    .CO(_009_[3]),
-    .S(\dds_inst.interp_sum [10])
-  );
-  CC_ADDF _166_ (
-    .A(\dds_inst.n138 [3]),
-    .B(\dds_inst.n136 [11]),
-    .CI(_009_[3]),
-    .CO(_009_[4]),
-    .S(\dds_inst.interp_sum [11])
-  );
-  CC_ADDF _167_ (
-    .A(\dds_inst.n138 [4]),
-    .B(\dds_inst.n136 [12]),
-    .CI(_009_[4]),
-    .CO(_009_[5]),
-    .S(\dds_inst.interp_sum [12])
-  );
-  CC_ADDF _168_ (
-    .A(\dds_inst.n138 [5]),
-    .B(\dds_inst.n136 [13]),
-    .CI(_009_[5]),
-    .CO(_009_[6]),
-    .S(\dds_inst.interp_sum [13])
-  );
-  CC_ADDF _169_ (
-    .A(\dds_inst.n138 [6]),
-    .B(\dds_inst.n136 [14]),
-    .CI(_009_[6]),
-    .CO(_009_[7]),
-    .S(\dds_inst.interp_sum [14])
-  );
-  CC_ADDF _170_ (
-    .A(\dds_inst.n138 [7]),
-    .B(\dds_inst.n136 [15]),
-    .CI(_009_[7]),
-    .CO(_009_[8]),
-    .S(\dds_inst.interp_sum [15])
-  );
-  CC_ADDF _171_ (
-    .A(\dds_inst.n138 [8]),
-    .B(\dds_inst.n136 [16]),
-    .CI(_009_[8]),
-    .CO(_009_[9]),
-    .S(\dds_inst.interp_sum [16])
-  );
-  CC_ADDF _172_ (
-    .A(\dds_inst.n138 [9]),
-    .B(\dds_inst.n136 [17]),
-    .CI(_009_[9]),
-    .CO(_009_[10]),
-    .S(\dds_inst.interp_sum [17])
-  );
-  CC_ADDF _173_ (
+    .B(\rfs_sch.n563 ),
+    .CI(_0042_[5]),
+    .CO(_0043_[5]),
+    .S(\rfs_sch.n604 [5])
+  );
+  CC_ADDF _0213_ (
     .A(1'h1),
     .B(\bram_inst.addr_a [0]),
     .CI(1'h0),
-    .CO(_011_[1]),
+    .CO(_0044_[1]),
     .S(\bram_inst.addr_b [0])
   );
-  CC_ADDF _174_ (
+  CC_ADDF _0214_ (
     .A(1'h0),
     .B(\bram_inst.addr_a [1]),
-    .CI(_011_[1]),
-    .CO(_011_[2]),
+    .CI(_0044_[1]),
+    .CO(_0044_[2]),
     .S(\bram_inst.addr_b [1])
   );
-  CC_ADDF _175_ (
+  CC_ADDF _0215_ (
     .A(1'h0),
     .B(\bram_inst.addr_a [2]),
-    .CI(_011_[2]),
-    .CO(_011_[3]),
+    .CI(_0044_[2]),
+    .CO(_0044_[3]),
     .S(\bram_inst.addr_b [2])
   );
-  CC_ADDF _176_ (
+  CC_ADDF _0216_ (
     .A(1'h0),
     .B(\bram_inst.addr_a [3]),
-    .CI(_011_[3]),
-    .CO(_011_[4]),
+    .CI(_0044_[3]),
+    .CO(_0044_[4]),
     .S(\bram_inst.addr_b [3])
   );
-  CC_ADDF _177_ (
+  CC_ADDF _0217_ (
     .A(1'h0),
     .B(\bram_inst.addr_a [4]),
-    .CI(_011_[4]),
-    .CO(_011_[5]),
+    .CI(_0044_[4]),
+    .CO(_0044_[5]),
     .S(\bram_inst.addr_b [4])
   );
-  CC_ADDF _178_ (
+  CC_ADDF _0218_ (
     .A(1'h0),
     .B(\bram_inst.addr_a [5]),
-    .CI(_011_[5]),
-    .CO(_011_[6]),
+    .CI(_0044_[5]),
+    .CO(_0044_[6]),
     .S(\bram_inst.addr_b [5])
   );
-  CC_ADDF _179_ (
+  CC_ADDF _0219_ (
     .A(1'h0),
     .B(\bram_inst.addr_a [6]),
-    .CI(_011_[6]),
-    .CO(_011_[7]),
+    .CI(_0044_[6]),
+    .CO(_0044_[7]),
     .S(\bram_inst.addr_b [6])
   );
-  CC_ADDF _180_ (
+  CC_ADDF _0220_ (
     .A(1'h0),
     .B(\bram_inst.addr_a [7]),
-    .CI(_011_[7]),
-    .CO(_011_[8]),
+    .CI(_0044_[7]),
+    .CO(_0044_[8]),
     .S(\bram_inst.addr_b [7])
   );
-  CC_ADDF _181_ (
+  CC_ADDF _0221_ (
     .A(1'h0),
     .B(\bram_inst.addr_a [8]),
-    .CI(_011_[8]),
-    .CO(_011_[9]),
+    .CI(_0044_[8]),
+    .CO(_0044_[9]),
     .S(\bram_inst.addr_b [8])
   );
-  CC_ADDF _182_ (
+  CC_ADDF _0222_ (
     .A(1'h0),
     .B(\bram_inst.addr_a [9]),
-    .CI(_011_[9]),
-    .CO(_012_[9]),
+    .CI(_0044_[9]),
+    .CO(_0045_[9]),
     .S(\bram_inst.addr_b [9])
   );
-  CC_ADDF _183_ (
-    .A(\dds_inst.accumulator [0]),
-    .B(\dds_inst.n147 [0]),
+  CC_ADDF _0223_ (
+    .A(\dds_inst.n101 [8]),
+    .B(\dds_inst.n175 [8]),
     .CI(1'h0),
-    .CO(_013_[1]),
-    .S(\dds_inst.n55 [0])
+    .CO(_0046_[1]),
+    .S(\dds_inst.interp_sum [8])
   );
-  CC_ADDF _184_ (
-    .A(\dds_inst.accumulator [10]),
-    .B(\dds_inst.n147 [10]),
-    .CI(_013_[10]),
-    .CO(_013_[11]),
-    .S(\dds_inst.n55 [10])
+  CC_ADDF _0224_ (
+    .A(\dds_inst.n101 [18]),
+    .B(\dds_inst.n175 [18]),
+    .CI(_0046_[10]),
+    .CO(_0046_[11]),
+    .S(\dds_inst.interp_sum [18])
   );
-  CC_ADDF _185_ (
-    .A(\dds_inst.accumulator [11]),
-    .B(\dds_inst.n147 [11]),
-    .CI(_013_[11]),
-    .CO(_013_[12]),
-    .S(\dds_inst.n55 [11])
+  CC_ADDF _0225_ (
+    .A(\dds_inst.n101 [19]),
+    .B(\dds_inst.n175 [19]),
+    .CI(_0046_[11]),
+    .CO(_0046_[12]),
+    .S(\dds_inst.interp_sum [19])
   );
-  CC_ADDF _186_ (
-    .A(\dds_inst.accumulator [12]),
-    .B(\dds_inst.n147 [12]),
-    .CI(_013_[12]),
-    .CO(_013_[13]),
-    .S(\dds_inst.n55 [12])
+  CC_ADDF _0226_ (
+    .A(\dds_inst.n101 [20]),
+    .B(\dds_inst.n175 [20]),
+    .CI(_0046_[12]),
+    .CO(_0046_[13]),
+    .S(\dds_inst.interp_sum [20])
   );
-  CC_ADDF _187_ (
-    .A(\dds_inst.accumulator [13]),
-    .B(\dds_inst.n147 [13]),
-    .CI(_013_[13]),
-    .CO(_013_[14]),
-    .S(\dds_inst.n55 [13])
+  CC_ADDF _0227_ (
+    .A(\dds_inst.n101 [21]),
+    .B(\dds_inst.n175 [21]),
+    .CI(_0046_[13]),
+    .CO(_0046_[14]),
+    .S(\dds_inst.interp_sum [21])
   );
-  CC_ADDF _188_ (
-    .A(\dds_inst.accumulator [14]),
-    .B(\dds_inst.n147 [14]),
-    .CI(_013_[14]),
-    .CO(_013_[15]),
-    .S(\dds_inst.n55 [14])
+  CC_ADDF _0228_ (
+    .A(\dds_inst.n101 [22]),
+    .B(\dds_inst.n175 [22]),
+    .CI(_0046_[14]),
+    .CO(_0046_[15]),
+    .S(\dds_inst.interp_sum [22])
   );
-  CC_ADDF _189_ (
-    .A(\dds_inst.accumulator [15]),
-    .B(\dds_inst.n147 [15]),
-    .CI(_013_[15]),
-    .CO(_013_[16]),
-    .S(\dds_inst.n55 [15])
+  CC_ADDF _0229_ (
+    .A(\dds_inst.n101 [23]),
+    .B(\dds_inst.n175 [23]),
+    .CI(_0046_[15]),
+    .CO(_0046_[16]),
+    .S(\dds_inst.interp_sum [23])
   );
-  CC_ADDF _190_ (
-    .A(\dds_inst.accumulator [16]),
-    .B(\dds_inst.n147 [16]),
-    .CI(_013_[16]),
-    .CO(_013_[17]),
-    .S(\dds_inst.n55 [16])
+  CC_ADDF _0230_ (
+    .A(\dds_inst.n101 [24]),
+    .B(\dds_inst.n175 [24]),
+    .CI(_0046_[16]),
+    .CO(_0046_[17]),
+    .S(\dds_inst.interp_sum [24])
   );
-  CC_ADDF _191_ (
-    .A(\dds_inst.accumulator [17]),
-    .B(\dds_inst.n147 [17]),
-    .CI(_013_[17]),
-    .CO(_013_[18]),
-    .S(\dds_inst.n55 [17])
+  CC_ADDF _0231_ (
+    .A(\dds_inst.n101 [25]),
+    .B(\dds_inst.n175 [25]),
+    .CI(_0046_[17]),
+    .CO(_0046_[18]),
+    .S(\dds_inst.interp_sum [25])
   );
-  CC_ADDF _192_ (
-    .A(\dds_inst.accumulator [18]),
-    .B(\dds_inst.n147 [18]),
-    .CI(_013_[18]),
-    .CO(_013_[19]),
-    .S(\dds_inst.n55 [18])
+  CC_ADDF _0232_ (
+    .A(\dds_inst.n101 [26]),
+    .B(\dds_inst.n175 [26]),
+    .CI(_0046_[18]),
+    .CO(_0046_[19]),
+    .S(\dds_inst.interp_sum [26])
   );
-  CC_ADDF _193_ (
-    .A(\dds_inst.accumulator [19]),
-    .B(\dds_inst.n147 [19]),
-    .CI(_013_[19]),
-    .CO(_013_[20]),
-    .S(\dds_inst.n55 [19])
+  CC_ADDF _0233_ (
+    .A(\dds_inst.n101 [27]),
+    .B(\dds_inst.n175 [27]),
+    .CI(_0046_[19]),
+    .CO(_0046_[20]),
+    .S(\dds_inst.interp_sum [27])
   );
-  CC_ADDF _194_ (
-    .A(\dds_inst.accumulator [1]),
-    .B(\dds_inst.n147 [1]),
-    .CI(_013_[1]),
-    .CO(_013_[2]),
-    .S(\dds_inst.n55 [1])
+  CC_ADDF _0234_ (
+    .A(\dds_inst.n101 [9]),
+    .B(\dds_inst.n175 [9]),
+    .CI(_0046_[1]),
+    .CO(_0046_[2]),
+    .S(\dds_inst.interp_sum [9])
   );
-  CC_ADDF _195_ (
-    .A(\dds_inst.accumulator [20]),
-    .B(\dds_inst.n147 [20]),
-    .CI(_013_[20]),
-    .CO(_013_[21]),
-    .S(\dds_inst.n55 [20])
+  CC_ADDF _0235_ (
+    .A(\dds_inst.n101 [27]),
+    .B(\dds_inst.n175 [28]),
+    .CI(_0046_[20]),
+    .CO(_0047_[20]),
+    .S(\dds_inst.interp_sum [28])
   );
-  CC_ADDF _196_ (
-    .A(\dds_inst.accumulator [21]),
-    .B(\dds_inst.n147 [21]),
-    .CI(_013_[21]),
-    .CO(_013_[22]),
-    .S(\dds_inst.n55 [21])
+  CC_ADDF _0236_ (
+    .A(\dds_inst.n101 [10]),
+    .B(\dds_inst.n175 [10]),
+    .CI(_0046_[2]),
+    .CO(_0046_[3]),
+    .S(\dds_inst.interp_sum [10])
   );
-  CC_ADDF _197_ (
-    .A(\dds_inst.accumulator [22]),
-    .B(\dds_inst.n147 [22]),
-    .CI(_013_[22]),
-    .CO(_013_[23]),
+  CC_ADDF _0237_ (
+    .A(\dds_inst.n101 [11]),
+    .B(\dds_inst.n175 [11]),
+    .CI(_0046_[3]),
+    .CO(_0046_[4]),
+    .S(\dds_inst.interp_sum [11])
+  );
+  CC_ADDF _0238_ (
+    .A(\dds_inst.n101 [12]),
+    .B(\dds_inst.n175 [12]),
+    .CI(_0046_[4]),
+    .CO(_0046_[5]),
+    .S(\dds_inst.interp_sum [12])
+  );
+  CC_ADDF _0239_ (
+    .A(\dds_inst.n101 [13]),
+    .B(\dds_inst.n175 [13]),
+    .CI(_0046_[5]),
+    .CO(_0046_[6]),
+    .S(\dds_inst.interp_sum [13])
+  );
+  CC_ADDF _0240_ (
+    .A(\dds_inst.n101 [14]),
+    .B(\dds_inst.n175 [14]),
+    .CI(_0046_[6]),
+    .CO(_0046_[7]),
+    .S(\dds_inst.interp_sum [14])
+  );
+  CC_ADDF _0241_ (
+    .A(\dds_inst.n101 [15]),
+    .B(\dds_inst.n175 [15]),
+    .CI(_0046_[7]),
+    .CO(_0046_[8]),
+    .S(\dds_inst.interp_sum [15])
+  );
+  CC_ADDF _0242_ (
+    .A(\dds_inst.n101 [16]),
+    .B(\dds_inst.n175 [16]),
+    .CI(_0046_[8]),
+    .CO(_0046_[9]),
+    .S(\dds_inst.interp_sum [16])
+  );
+  CC_ADDF _0243_ (
+    .A(\dds_inst.n101 [17]),
+    .B(\dds_inst.n175 [17]),
+    .CI(_0046_[9]),
+    .CO(_0046_[10]),
+    .S(\dds_inst.interp_sum [17])
+  );
+  CC_ADDF _0244_ (
+    .A(\dds_inst.n103 [0]),
+    .B(\dds_inst.n106 [8]),
+    .CI(1'h0),
+    .CO(_0048_[1]),
+    .S(\dds_inst.n107 [8])
+  );
+  CC_ADDF _0245_ (
+    .A(\dds_inst.n103 [10]),
+    .B(\dds_inst.n106 [18]),
+    .CI(_0048_[10]),
+    .CO(_0048_[11]),
+    .S(\dds_inst.n107 [18])
+  );
+  CC_ADDF _0246_ (
+    .A(\dds_inst.n103 [11]),
+    .B(\dds_inst.n106 [19]),
+    .CI(_0048_[11]),
+    .CO(_0048_[12]),
+    .S(\dds_inst.n107 [19])
+  );
+  CC_ADDF _0247_ (
+    .A(\dds_inst.n103 [12]),
+    .B(\dds_inst.n106 [20]),
+    .CI(_0048_[12]),
+    .CO(_0048_[13]),
+    .S(\dds_inst.n107 [20])
+  );
+  CC_ADDF _0248_ (
+    .A(\dds_inst.n103 [13]),
+    .B(\dds_inst.n106 [21]),
+    .CI(_0048_[13]),
+    .CO(_0048_[14]),
+    .S(\dds_inst.n107 [21])
+  );
+  CC_ADDF _0249_ (
+    .A(\dds_inst.n103 [14]),
+    .B(\dds_inst.n106 [22]),
+    .CI(_0048_[14]),
+    .CO(_0048_[15]),
+    .S(\dds_inst.n107 [22])
+  );
+  CC_ADDF _0250_ (
+    .A(\dds_inst.n103 [15]),
+    .B(\dds_inst.n106 [23]),
+    .CI(_0048_[15]),
+    .CO(_0048_[16]),
+    .S(\dds_inst.n107 [23])
+  );
+  CC_ADDF _0251_ (
+    .A(\dds_inst.n103 [16]),
+    .B(\dds_inst.n106 [24]),
+    .CI(_0048_[16]),
+    .CO(_0048_[17]),
+    .S(\dds_inst.n107 [24])
+  );
+  CC_ADDF _0252_ (
+    .A(\dds_inst.n103 [17]),
+    .B(\dds_inst.n106 [25]),
+    .CI(_0048_[17]),
+    .CO(_0048_[18]),
+    .S(\dds_inst.n107 [25])
+  );
+  CC_ADDF _0253_ (
+    .A(\dds_inst.n103 [18]),
+    .B(\dds_inst.n106 [26]),
+    .CI(_0048_[18]),
+    .CO(_0048_[19]),
+    .S(\dds_inst.n107 [26])
+  );
+  CC_ADDF _0254_ (
+    .A(\dds_inst.n103 [19]),
+    .B(\dds_inst.n106 [27]),
+    .CI(_0048_[19]),
+    .CO(_0048_[20]),
+    .S(\dds_inst.n107 [27])
+  );
+  CC_ADDF _0255_ (
+    .A(\dds_inst.n103 [1]),
+    .B(\dds_inst.n106 [9]),
+    .CI(_0048_[1]),
+    .CO(_0048_[2]),
+    .S(\dds_inst.n107 [9])
+  );
+  CC_ADDF _0256_ (
+    .A(\dds_inst.n103 [20]),
+    .B(\dds_inst.n106 [28]),
+    .CI(_0048_[20]),
+    .CO(_0048_[21]),
+    .S(\dds_inst.n107 [28])
+  );
+  CC_ADDF _0257_ (
+    .A(\dds_inst.n103 [21]),
+    .B(\dds_inst.n106 [29]),
+    .CI(_0048_[21]),
+    .CO(_0048_[22]),
+    .S(\dds_inst.n107 [29])
+  );
+  CC_ADDF _0258_ (
+    .A(\dds_inst.n103 [22]),
+    .B(\dds_inst.n106 [29]),
+    .CI(_0048_[22]),
+    .CO(_0048_[23]),
+    .S(\dds_inst.n107 [30])
+  );
+  CC_ADDF _0259_ (
+    .A(\dds_inst.n103 [23]),
+    .B(\dds_inst.n106 [29]),
+    .CI(_0048_[23]),
+    .CO(_0048_[24]),
+    .S(\dds_inst.n107 [31])
+  );
+  CC_ADDF _0260_ (
+    .A(\dds_inst.n103 [24]),
+    .B(\dds_inst.n106 [29]),
+    .CI(_0048_[24]),
+    .CO(_0048_[25]),
+    .S(\dds_inst.n107 [32])
+  );
+  CC_ADDF _0261_ (
+    .A(\dds_inst.n103 [25]),
+    .B(\dds_inst.n106 [29]),
+    .CI(_0048_[25]),
+    .CO(_0048_[26]),
+    .S(\dds_inst.n107 [33])
+  );
+  CC_ADDF _0262_ (
+    .A(\dds_inst.n103 [26]),
+    .B(\dds_inst.n106 [29]),
+    .CI(_0048_[26]),
+    .CO(_0049_[26]),
+    .S(\dds_inst.n107 [34])
+  );
+  CC_ADDF _0263_ (
+    .A(\dds_inst.n103 [2]),
+    .B(\dds_inst.n106 [10]),
+    .CI(_0048_[2]),
+    .CO(_0048_[3]),
+    .S(\dds_inst.n107 [10])
+  );
+  CC_ADDF _0264_ (
+    .A(\dds_inst.n103 [3]),
+    .B(\dds_inst.n106 [11]),
+    .CI(_0048_[3]),
+    .CO(_0048_[4]),
+    .S(\dds_inst.n107 [11])
+  );
+  CC_ADDF _0265_ (
+    .A(\dds_inst.n103 [4]),
+    .B(\dds_inst.n106 [12]),
+    .CI(_0048_[4]),
+    .CO(_0048_[5]),
+    .S(\dds_inst.n107 [12])
+  );
+  CC_ADDF _0266_ (
+    .A(\dds_inst.n103 [5]),
+    .B(\dds_inst.n106 [13]),
+    .CI(_0048_[5]),
+    .CO(_0048_[6]),
+    .S(\dds_inst.n107 [13])
+  );
+  CC_ADDF _0267_ (
+    .A(\dds_inst.n103 [6]),
+    .B(\dds_inst.n106 [14]),
+    .CI(_0048_[6]),
+    .CO(_0048_[7]),
+    .S(\dds_inst.n107 [14])
+  );
+  CC_ADDF _0268_ (
+    .A(\dds_inst.n103 [7]),
+    .B(\dds_inst.n106 [15]),
+    .CI(_0048_[7]),
+    .CO(_0048_[8]),
+    .S(\dds_inst.n107 [15])
+  );
+  CC_ADDF _0269_ (
+    .A(\dds_inst.n103 [8]),
+    .B(\dds_inst.n106 [16]),
+    .CI(_0048_[8]),
+    .CO(_0048_[9]),
+    .S(\dds_inst.n107 [16])
+  );
+  CC_ADDF _0270_ (
+    .A(\dds_inst.n103 [9]),
+    .B(\dds_inst.n106 [17]),
+    .CI(_0048_[9]),
+    .CO(_0048_[10]),
+    .S(\dds_inst.n107 [17])
+  );
+  CC_ADDF _0271_ (
+    .A(\dds_inst.m_reg [0]),
+    .B(\dds_inst.accumulator [0]),
+    .CI(1'h0),
+    .CO(_0050_[1]),
+    .S(\dds_inst.n110 [0])
+  );
+  CC_ADDF _0272_ (
+    .A(\dds_inst.m_reg [10]),
+    .B(\dds_inst.accumulator [10]),
+    .CI(_0050_[10]),
+    .CO(_0050_[11]),
+    .S(\dds_inst.n110 [10])
+  );
+  CC_ADDF _0273_ (
+    .A(\dds_inst.m_reg [11]),
+    .B(\dds_inst.accumulator [11]),
+    .CI(_0050_[11]),
+    .CO(_0050_[12]),
+    .S(\dds_inst.n110 [11])
+  );
+  CC_ADDF _0274_ (
+    .A(\dds_inst.m_reg [12]),
+    .B(\dds_inst.accumulator [12]),
+    .CI(_0050_[12]),
+    .CO(_0050_[13]),
+    .S(\dds_inst.n110 [12])
+  );
+  CC_ADDF _0275_ (
+    .A(\dds_inst.m_reg [13]),
+    .B(\dds_inst.accumulator [13]),
+    .CI(_0050_[13]),
+    .CO(_0050_[14]),
+    .S(\dds_inst.n110 [13])
+  );
+  CC_ADDF _0276_ (
+    .A(\dds_inst.m_reg [14]),
+    .B(\dds_inst.accumulator [14]),
+    .CI(_0050_[14]),
+    .CO(_0050_[15]),
+    .S(\dds_inst.n110 [14])
+  );
+  CC_ADDF _0277_ (
+    .A(\dds_inst.m_reg [15]),
+    .B(\dds_inst.accumulator [15]),
+    .CI(_0050_[15]),
+    .CO(_0050_[16]),
+    .S(\dds_inst.n110 [15])
+  );
+  CC_ADDF _0278_ (
+    .A(\dds_inst.m_reg [16]),
+    .B(\dds_inst.accumulator [16]),
+    .CI(_0050_[16]),
+    .CO(_0050_[17]),
+    .S(\dds_inst.n110 [16])
+  );
+  CC_ADDF _0279_ (
+    .A(\dds_inst.m_reg [17]),
+    .B(\dds_inst.accumulator [17]),
+    .CI(_0050_[17]),
+    .CO(_0050_[18]),
+    .S(\dds_inst.n110 [17])
+  );
+  CC_ADDF _0280_ (
+    .A(\dds_inst.m_reg [18]),
+    .B(\dds_inst.accumulator [18]),
+    .CI(_0050_[18]),
+    .CO(_0050_[19]),
+    .S(\dds_inst.n110 [18])
+  );
+  CC_ADDF _0281_ (
+    .A(\dds_inst.m_reg [19]),
+    .B(\dds_inst.accumulator [19]),
+    .CI(_0050_[19]),
+    .CO(_0050_[20]),
+    .S(\dds_inst.n110 [19])
+  );
+  CC_ADDF _0282_ (
+    .A(\dds_inst.m_reg [1]),
+    .B(\dds_inst.accumulator [1]),
+    .CI(_0050_[1]),
+    .CO(_0050_[2]),
+    .S(\dds_inst.n110 [1])
+  );
+  CC_ADDF _0283_ (
+    .A(\dds_inst.m_reg [20]),
+    .B(\dds_inst.accumulator [20]),
+    .CI(_0050_[20]),
+    .CO(_0050_[21]),
+    .S(\dds_inst.n110 [20])
+  );
+  CC_ADDF _0284_ (
+    .A(\dds_inst.m_reg [21]),
+    .B(\dds_inst.accumulator [21]),
+    .CI(_0050_[21]),
+    .CO(_0050_[22]),
+    .S(\dds_inst.n110 [21])
+  );
+  CC_ADDF _0285_ (
+    .A(\dds_inst.m_reg [22]),
+    .B(\dds_inst.accumulator [22]),
+    .CI(_0050_[22]),
+    .CO(_0050_[23]),
+    .S(\dds_inst.n110 [22])
+  );
+  CC_ADDF _0286_ (
+    .A(\dds_inst.m_reg [23]),
+    .B(\dds_inst.accumulator [23]),
+    .CI(_0050_[23]),
+    .CO(_0050_[24]),
+    .S(\dds_inst.n110 [23])
+  );
+  CC_ADDF _0287_ (
+    .A(\dds_inst.m_reg [24]),
+    .B(\dds_inst.accumulator [24]),
+    .CI(_0050_[24]),
+    .CO(_0050_[25]),
+    .S(\dds_inst.n110 [24])
+  );
+  CC_ADDF _0288_ (
+    .A(\dds_inst.m_reg [25]),
+    .B(\dds_inst.accumulator [25]),
+    .CI(_0050_[25]),
+    .CO(_0050_[26]),
+    .S(\dds_inst.n110 [25])
+  );
+  CC_ADDF _0289_ (
+    .A(\dds_inst.m_reg [26]),
+    .B(\dds_inst.accumulator [26]),
+    .CI(_0050_[26]),
+    .CO(_0050_[27]),
+    .S(\dds_inst.n110 [26])
+  );
+  CC_ADDF _0290_ (
+    .A(\dds_inst.m_reg [27]),
+    .B(\dds_inst.accumulator [27]),
+    .CI(_0050_[27]),
+    .CO(_0050_[28]),
+    .S(\dds_inst.n110 [27])
+  );
+  CC_ADDF _0291_ (
+    .A(\dds_inst.m_reg [28]),
+    .B(\dds_inst.accumulator [28]),
+    .CI(_0050_[28]),
+    .CO(_0050_[29]),
+    .S(\dds_inst.n110 [28])
+  );
+  CC_ADDF _0292_ (
+    .A(\dds_inst.m_reg [29]),
+    .B(\dds_inst.accumulator [29]),
+    .CI(_0050_[29]),
+    .CO(_0050_[30]),
+    .S(\dds_inst.n110 [29])
+  );
+  CC_ADDF _0293_ (
+    .A(\dds_inst.m_reg [2]),
+    .B(\dds_inst.accumulator [2]),
+    .CI(_0050_[2]),
+    .CO(_0050_[3]),
+    .S(\dds_inst.n110 [2])
+  );
+  CC_ADDF _0294_ (
+    .A(\dds_inst.m_reg [30]),
+    .B(\dds_inst.accumulator [30]),
+    .CI(_0050_[30]),
+    .CO(_0050_[31]),
+    .S(\dds_inst.n110 [30])
+  );
+  CC_ADDF _0295_ (
+    .A(\dds_inst.m_reg [31]),
+    .B(\dds_inst.accumulator [31]),
+    .CI(_0050_[31]),
+    .CO(_0051_[31]),
+    .S(\dds_inst.n110 [31])
+  );
+  CC_ADDF _0296_ (
+    .A(\dds_inst.m_reg [3]),
+    .B(\dds_inst.accumulator [3]),
+    .CI(_0050_[3]),
+    .CO(_0050_[4]),
+    .S(\dds_inst.n110 [3])
+  );
+  CC_ADDF _0297_ (
+    .A(\dds_inst.m_reg [4]),
+    .B(\dds_inst.accumulator [4]),
+    .CI(_0050_[4]),
+    .CO(_0050_[5]),
+    .S(\dds_inst.n110 [4])
+  );
+  CC_ADDF _0298_ (
+    .A(\dds_inst.m_reg [5]),
+    .B(\dds_inst.accumulator [5]),
+    .CI(_0050_[5]),
+    .CO(_0050_[6]),
+    .S(\dds_inst.n110 [5])
+  );
+  CC_ADDF _0299_ (
+    .A(\dds_inst.m_reg [6]),
+    .B(\dds_inst.accumulator [6]),
+    .CI(_0050_[6]),
+    .CO(_0050_[7]),
+    .S(\dds_inst.n110 [6])
+  );
+  CC_ADDF _0300_ (
+    .A(\dds_inst.m_reg [7]),
+    .B(\dds_inst.accumulator [7]),
+    .CI(_0050_[7]),
+    .CO(_0050_[8]),
+    .S(\dds_inst.n110 [7])
+  );
+  CC_ADDF _0301_ (
+    .A(\dds_inst.m_reg [8]),
+    .B(\dds_inst.accumulator [8]),
+    .CI(_0050_[8]),
+    .CO(_0050_[9]),
+    .S(\dds_inst.n110 [8])
+  );
+  CC_ADDF _0302_ (
+    .A(\dds_inst.m_reg [9]),
+    .B(\dds_inst.accumulator [9]),
+    .CI(_0050_[9]),
+    .CO(_0050_[10]),
+    .S(\dds_inst.n110 [9])
+  );
+  CC_ADDF _0303_ (
+    .A(\bram_inst.do_b [0]),
+    .B(_0052_[0]),
+    .CI(1'h1),
+    .CO(_0053_[1]),
+    .S(\dds_inst.n114 [0])
+  );
+  CC_ADDF _0304_ (
+    .A(\bram_inst.do_b [10]),
+    .B(_0052_[10]),
+    .CI(_0053_[10]),
+    .CO(_0053_[11]),
+    .S(\dds_inst.n114 [10])
+  );
+  CC_ADDF _0305_ (
+    .A(\bram_inst.do_b [11]),
+    .B(_0052_[11]),
+    .CI(_0053_[11]),
+    .CO(_0053_[12]),
+    .S(\dds_inst.n114 [11])
+  );
+  CC_ADDF _0306_ (
+    .A(\bram_inst.do_b [12]),
+    .B(_0052_[12]),
+    .CI(_0053_[12]),
+    .CO(_0053_[13]),
+    .S(\dds_inst.n114 [12])
+  );
+  CC_ADDF _0307_ (
+    .A(\bram_inst.do_b [13]),
+    .B(_0052_[13]),
+    .CI(_0053_[13]),
+    .CO(_0053_[14]),
+    .S(\dds_inst.n114 [13])
+  );
+  CC_ADDF _0308_ (
+    .A(\bram_inst.do_b [14]),
+    .B(_0052_[14]),
+    .CI(_0053_[14]),
+    .CO(_0053_[15]),
+    .S(\dds_inst.n114 [14])
+  );
+  CC_ADDF _0309_ (
+    .A(\bram_inst.do_b [15]),
+    .B(_0052_[15]),
+    .CI(_0053_[15]),
+    .CO(_0053_[16]),
+    .S(\dds_inst.n114 [15])
+  );
+  CC_ADDF _0310_ (
+    .A(\bram_inst.do_b [16]),
+    .B(_0052_[16]),
+    .CI(_0053_[16]),
+    .CO(_0053_[17]),
+    .S(\dds_inst.n114 [16])
+  );
+  CC_ADDF _0311_ (
+    .A(\bram_inst.do_b [17]),
+    .B(_0052_[17]),
+    .CI(_0053_[17]),
+    .CO(_0053_[18]),
+    .S(\dds_inst.n114 [17])
+  );
+  CC_ADDF _0312_ (
+    .A(\bram_inst.do_b [18]),
+    .B(_0052_[18]),
+    .CI(_0053_[18]),
+    .CO(_0053_[19]),
+    .S(\dds_inst.n114 [18])
+  );
+  CC_ADDF _0313_ (
+    .A(\bram_inst.do_b [19]),
+    .B(_0052_[19]),
+    .CI(_0053_[19]),
+    .CO(_0053_[20]),
+    .S(\dds_inst.n114 [19])
+  );
+  CC_ADDF _0314_ (
+    .A(\bram_inst.do_b [1]),
+    .B(_0052_[1]),
+    .CI(_0053_[1]),
+    .CO(_0053_[2]),
+    .S(\dds_inst.n114 [1])
+  );
+  CC_ADDF _0315_ (
+    .A(\bram_inst.do_b [19]),
+    .B(_0052_[19]),
+    .CI(_0053_[20]),
+    .CO(_0054_[20]),
+    .S(\dds_inst.n114 [20])
+  );
+  CC_ADDF _0316_ (
+    .A(\bram_inst.do_b [2]),
+    .B(_0052_[2]),
+    .CI(_0053_[2]),
+    .CO(_0053_[3]),
+    .S(\dds_inst.n114 [2])
+  );
+  CC_ADDF _0317_ (
+    .A(\bram_inst.do_b [3]),
+    .B(_0052_[3]),
+    .CI(_0053_[3]),
+    .CO(_0053_[4]),
+    .S(\dds_inst.n114 [3])
+  );
+  CC_ADDF _0318_ (
+    .A(\bram_inst.do_b [4]),
+    .B(_0052_[4]),
+    .CI(_0053_[4]),
+    .CO(_0053_[5]),
+    .S(\dds_inst.n114 [4])
+  );
+  CC_ADDF _0319_ (
+    .A(\bram_inst.do_b [5]),
+    .B(_0052_[5]),
+    .CI(_0053_[5]),
+    .CO(_0053_[6]),
+    .S(\dds_inst.n114 [5])
+  );
+  CC_ADDF _0320_ (
+    .A(\bram_inst.do_b [6]),
+    .B(_0052_[6]),
+    .CI(_0053_[6]),
+    .CO(_0053_[7]),
+    .S(\dds_inst.n114 [6])
+  );
+  CC_ADDF _0321_ (
+    .A(\bram_inst.do_b [7]),
+    .B(_0052_[7]),
+    .CI(_0053_[7]),
+    .CO(_0053_[8]),
+    .S(\dds_inst.n114 [7])
+  );
+  CC_ADDF _0322_ (
+    .A(\bram_inst.do_b [8]),
+    .B(_0052_[8]),
+    .CI(_0053_[8]),
+    .CO(_0053_[9]),
+    .S(\dds_inst.n114 [8])
+  );
+  CC_ADDF _0323_ (
+    .A(\bram_inst.do_b [9]),
+    .B(_0052_[9]),
+    .CI(_0053_[9]),
+    .CO(_0053_[10]),
+    .S(\dds_inst.n114 [9])
+  );
+  CC_ADDF _0324_ (
+    .A(\dds_inst.interp_lo_prod [10]),
+    .B(\dds_inst.interp_hi_prod [0]),
+    .CI(1'h0),
+    .CO(_0055_[1]),
+    .S(\dds_inst.n134 [10])
+  );
+  CC_ADDF _0325_ (
+    .A(1'h0),
+    .B(\dds_inst.interp_hi_prod [10]),
+    .CI(_0055_[10]),
+    .CO(_0055_[11]),
+    .S(\dds_inst.n134 [20])
+  );
+  CC_ADDF _0326_ (
+    .A(1'h0),
+    .B(\dds_inst.interp_hi_prod [11]),
+    .CI(_0055_[11]),
+    .CO(_0055_[12]),
+    .S(\dds_inst.n134 [21])
+  );
+  CC_ADDF _0327_ (
+    .A(1'h0),
+    .B(\dds_inst.interp_hi_prod [12]),
+    .CI(_0055_[12]),
+    .CO(_0055_[13]),
+    .S(\dds_inst.n134 [22])
+  );
+  CC_ADDF _0328_ (
+    .A(1'h0),
+    .B(\dds_inst.interp_hi_prod [13]),
+    .CI(_0055_[13]),
+    .CO(_0055_[14]),
+    .S(\dds_inst.n134 [23])
+  );
+  CC_ADDF _0329_ (
+    .A(1'h0),
+    .B(\dds_inst.interp_hi_prod [14]),
+    .CI(_0055_[14]),
+    .CO(_0055_[15]),
+    .S(\dds_inst.n134 [24])
+  );
+  CC_ADDF _0330_ (
+    .A(1'h0),
+    .B(\dds_inst.interp_hi_prod [15]),
+    .CI(_0055_[15]),
+    .CO(_0055_[16]),
+    .S(\dds_inst.n134 [25])
+  );
+  CC_ADDF _0331_ (
+    .A(1'h0),
+    .B(\dds_inst.interp_hi_prod [16]),
+    .CI(_0055_[16]),
+    .CO(_0055_[17]),
+    .S(\dds_inst.n134 [26])
+  );
+  CC_ADDF _0332_ (
+    .A(1'h0),
+    .B(\dds_inst.interp_hi_prod [17]),
+    .CI(_0055_[17]),
+    .CO(_0055_[18]),
+    .S(\dds_inst.n134 [27])
+  );
+  CC_ADDF _0333_ (
+    .A(1'h0),
+    .B(\dds_inst.interp_hi_prod [18]),
+    .CI(_0055_[18]),
+    .CO(_0056_[18]),
+    .S(\dds_inst.n134 [28])
+  );
+  CC_ADDF _0334_ (
+    .A(\dds_inst.interp_lo_prod [11]),
+    .B(\dds_inst.interp_hi_prod [1]),
+    .CI(_0055_[1]),
+    .CO(_0055_[2]),
+    .S(\dds_inst.n134 [11])
+  );
+  CC_ADDF _0335_ (
+    .A(\dds_inst.interp_lo_prod [12]),
+    .B(\dds_inst.interp_hi_prod [2]),
+    .CI(_0055_[2]),
+    .CO(_0055_[3]),
+    .S(\dds_inst.n134 [12])
+  );
+  CC_ADDF _0336_ (
+    .A(\dds_inst.interp_lo_prod [13]),
+    .B(\dds_inst.interp_hi_prod [3]),
+    .CI(_0055_[3]),
+    .CO(_0055_[4]),
+    .S(\dds_inst.n134 [13])
+  );
+  CC_ADDF _0337_ (
+    .A(\dds_inst.interp_lo_prod [14]),
+    .B(\dds_inst.interp_hi_prod [4]),
+    .CI(_0055_[4]),
+    .CO(_0055_[5]),
+    .S(\dds_inst.n134 [14])
+  );
+  CC_ADDF _0338_ (
+    .A(\dds_inst.interp_lo_prod [15]),
+    .B(\dds_inst.interp_hi_prod [5]),
+    .CI(_0055_[5]),
+    .CO(_0055_[6]),
+    .S(\dds_inst.n134 [15])
+  );
+  CC_ADDF _0339_ (
+    .A(\dds_inst.interp_lo_prod [16]),
+    .B(\dds_inst.interp_hi_prod [6]),
+    .CI(_0055_[6]),
+    .CO(_0055_[7]),
+    .S(\dds_inst.n134 [16])
+  );
+  CC_ADDF _0340_ (
+    .A(\dds_inst.interp_lo_prod [17]),
+    .B(\dds_inst.interp_hi_prod [7]),
+    .CI(_0055_[7]),
+    .CO(_0055_[8]),
+    .S(\dds_inst.n134 [17])
+  );
+  CC_ADDF _0341_ (
+    .A(1'h0),
+    .B(\dds_inst.interp_hi_prod [8]),
+    .CI(_0055_[8]),
+    .CO(_0055_[9]),
+    .S(\dds_inst.n134 [18])
+  );
+  CC_ADDF _0342_ (
+    .A(1'h0),
+    .B(\dds_inst.interp_hi_prod [9]),
+    .CI(_0055_[9]),
+    .CO(_0055_[10]),
+    .S(\dds_inst.n134 [19])
+  );
+  CC_ADDF _0343_ (
+    .A(\dds_inst.n186 [0]),
+    .B(\dds_inst.accumulator [0]),
+    .CI(1'h0),
+    .CO(_0057_[1]),
+    .S(\dds_inst.n94 [0])
+  );
+  CC_ADDF _0344_ (
+    .A(\dds_inst.n186 [10]),
+    .B(\dds_inst.accumulator [10]),
+    .CI(_0057_[10]),
+    .CO(_0057_[11]),
+    .S(\dds_inst.n94 [10])
+  );
+  CC_ADDF _0345_ (
+    .A(\dds_inst.n186 [11]),
+    .B(\dds_inst.accumulator [11]),
+    .CI(_0057_[11]),
+    .CO(_0057_[12]),
+    .S(\dds_inst.n94 [11])
+  );
+  CC_ADDF _0346_ (
+    .A(\dds_inst.n186 [12]),
+    .B(\dds_inst.accumulator [12]),
+    .CI(_0057_[12]),
+    .CO(_0057_[13]),
+    .S(\dds_inst.n94 [12])
+  );
+  CC_ADDF _0347_ (
+    .A(\dds_inst.n186 [13]),
+    .B(\dds_inst.accumulator [13]),
+    .CI(_0057_[13]),
+    .CO(_0057_[14]),
+    .S(\dds_inst.n94 [13])
+  );
+  CC_ADDF _0348_ (
+    .A(\dds_inst.n186 [14]),
+    .B(\dds_inst.accumulator [14]),
+    .CI(_0057_[14]),
+    .CO(_0057_[15]),
+    .S(\dds_inst.n111 [0])
+  );
+  CC_ADDF _0349_ (
+    .A(\dds_inst.n186 [15]),
+    .B(\dds_inst.accumulator [15]),
+    .CI(_0057_[15]),
+    .CO(_0057_[16]),
+    .S(\dds_inst.n111 [1])
+  );
+  CC_ADDF _0350_ (
+    .A(\dds_inst.n186 [16]),
+    .B(\dds_inst.accumulator [16]),
+    .CI(_0057_[16]),
+    .CO(_0057_[17]),
+    .S(\dds_inst.n111 [2])
+  );
+  CC_ADDF _0351_ (
+    .A(\dds_inst.n186 [17]),
+    .B(\dds_inst.accumulator [17]),
+    .CI(_0057_[17]),
+    .CO(_0057_[18]),
+    .S(\dds_inst.n111 [3])
+  );
+  CC_ADDF _0352_ (
+    .A(\dds_inst.n186 [18]),
+    .B(\dds_inst.accumulator [18]),
+    .CI(_0057_[18]),
+    .CO(_0057_[19]),
+    .S(\dds_inst.n111 [4])
+  );
+  CC_ADDF _0353_ (
+    .A(\dds_inst.n186 [19]),
+    .B(\dds_inst.accumulator [19]),
+    .CI(_0057_[19]),
+    .CO(_0057_[20]),
+    .S(\dds_inst.n111 [5])
+  );
+  CC_ADDF _0354_ (
+    .A(\dds_inst.n186 [1]),
+    .B(\dds_inst.accumulator [1]),
+    .CI(_0057_[1]),
+    .CO(_0057_[2]),
+    .S(\dds_inst.n94 [1])
+  );
+  CC_ADDF _0355_ (
+    .A(\dds_inst.n186 [20]),
+    .B(\dds_inst.accumulator [20]),
+    .CI(_0057_[20]),
+    .CO(_0057_[21]),
+    .S(\dds_inst.n111 [6])
+  );
+  CC_ADDF _0356_ (
+    .A(\dds_inst.n186 [21]),
+    .B(\dds_inst.accumulator [21]),
+    .CI(_0057_[21]),
+    .CO(_0057_[22]),
+    .S(\dds_inst.n111 [7])
+  );
+  CC_ADDF _0357_ (
+    .A(\dds_inst.n186 [22]),
+    .B(\dds_inst.accumulator [22]),
+    .CI(_0057_[22]),
+    .CO(_0057_[23]),
     .S(\bram_inst.addr_a [0])
   );
-  CC_ADDF _198_ (
-    .A(\dds_inst.accumulator [23]),
-    .B(\dds_inst.n147 [23]),
-    .CI(_013_[23]),
-    .CO(_013_[24]),
+  CC_ADDF _0358_ (
+    .A(\dds_inst.n186 [23]),
+    .B(\dds_inst.accumulator [23]),
+    .CI(_0057_[23]),
+    .CO(_0057_[24]),
     .S(\bram_inst.addr_a [1])
   );
-  CC_ADDF _199_ (
-    .A(\dds_inst.accumulator [24]),
-    .B(\dds_inst.n147 [24]),
-    .CI(_013_[24]),
-    .CO(_013_[25]),
+  CC_ADDF _0359_ (
+    .A(\dds_inst.n186 [24]),
+    .B(\dds_inst.accumulator [24]),
+    .CI(_0057_[24]),
+    .CO(_0057_[25]),
     .S(\bram_inst.addr_a [2])
   );
-  CC_ADDF _200_ (
-    .A(\dds_inst.accumulator [25]),
-    .B(\dds_inst.n147 [25]),
-    .CI(_013_[25]),
-    .CO(_013_[26]),
+  CC_ADDF _0360_ (
+    .A(\dds_inst.n186 [25]),
+    .B(\dds_inst.accumulator [25]),
+    .CI(_0057_[25]),
+    .CO(_0057_[26]),
     .S(\bram_inst.addr_a [3])
   );
-  CC_ADDF _201_ (
-    .A(\dds_inst.accumulator [26]),
-    .B(\dds_inst.n147 [26]),
-    .CI(_013_[26]),
-    .CO(_013_[27]),
+  CC_ADDF _0361_ (
+    .A(\dds_inst.n186 [26]),
+    .B(\dds_inst.accumulator [26]),
+    .CI(_0057_[26]),
+    .CO(_0057_[27]),
     .S(\bram_inst.addr_a [4])
   );
-  CC_ADDF _202_ (
-    .A(\dds_inst.accumulator [27]),
-    .B(\dds_inst.n147 [27]),
-    .CI(_013_[27]),
-    .CO(_013_[28]),
+  CC_ADDF _0362_ (
+    .A(\dds_inst.n186 [27]),
+    .B(\dds_inst.accumulator [27]),
+    .CI(_0057_[27]),
+    .CO(_0057_[28]),
     .S(\bram_inst.addr_a [5])
   );
-  CC_ADDF _203_ (
-    .A(\dds_inst.accumulator [28]),
-    .B(\dds_inst.n147 [28]),
-    .CI(_013_[28]),
-    .CO(_013_[29]),
+  CC_ADDF _0363_ (
+    .A(\dds_inst.n186 [28]),
+    .B(\dds_inst.accumulator [28]),
+    .CI(_0057_[28]),
+    .CO(_0057_[29]),
     .S(\bram_inst.addr_a [6])
   );
-  CC_ADDF _204_ (
-    .A(\dds_inst.accumulator [29]),
-    .B(\dds_inst.n147 [29]),
-    .CI(_013_[29]),
-    .CO(_013_[30]),
+  CC_ADDF _0364_ (
+    .A(\dds_inst.n186 [29]),
+    .B(\dds_inst.accumulator [29]),
+    .CI(_0057_[29]),
+    .CO(_0057_[30]),
     .S(\bram_inst.addr_a [7])
   );
-  CC_ADDF _205_ (
-    .A(\dds_inst.accumulator [2]),
-    .B(\dds_inst.n147 [2]),
-    .CI(_013_[2]),
-    .CO(_013_[3]),
-    .S(\dds_inst.n55 [2])
+  CC_ADDF _0365_ (
+    .A(\dds_inst.n186 [2]),
+    .B(\dds_inst.accumulator [2]),
+    .CI(_0057_[2]),
+    .CO(_0057_[3]),
+    .S(\dds_inst.n94 [2])
   );
-  CC_ADDF _206_ (
-    .A(\dds_inst.accumulator [30]),
-    .B(\dds_inst.n147 [30]),
-    .CI(_013_[30]),
-    .CO(_013_[31]),
+  CC_ADDF _0366_ (
+    .A(\dds_inst.n186 [30]),
+    .B(\dds_inst.accumulator [30]),
+    .CI(_0057_[30]),
+    .CO(_0057_[31]),
     .S(\bram_inst.addr_a [8])
   );
-  CC_ADDF _207_ (
-    .A(\dds_inst.accumulator [31]),
-    .B(\dds_inst.n147 [31]),
-    .CI(_013_[31]),
-    .CO(_014_[31]),
+  CC_ADDF _0367_ (
+    .A(\dds_inst.n186 [31]),
+    .B(\dds_inst.accumulator [31]),
+    .CI(_0057_[31]),
+    .CO(_0058_[31]),
     .S(\bram_inst.addr_a [9])
   );
-  CC_ADDF _208_ (
-    .A(\dds_inst.accumulator [3]),
-    .B(\dds_inst.n147 [3]),
-    .CI(_013_[3]),
-    .CO(_013_[4]),
-    .S(\dds_inst.n55 [3])
-  );
-  CC_ADDF _209_ (
-    .A(\dds_inst.accumulator [4]),
-    .B(\dds_inst.n147 [4]),
-    .CI(_013_[4]),
-    .CO(_013_[5]),
-    .S(\dds_inst.n55 [4])
-  );
-  CC_ADDF _210_ (
-    .A(\dds_inst.accumulator [5]),
-    .B(\dds_inst.n147 [5]),
-    .CI(_013_[5]),
-    .CO(_013_[6]),
-    .S(\dds_inst.n55 [5])
-  );
-  CC_ADDF _211_ (
-    .A(\dds_inst.accumulator [6]),
-    .B(\dds_inst.n147 [6]),
-    .CI(_013_[6]),
-    .CO(_013_[7]),
-    .S(\dds_inst.n55 [6])
-  );
-  CC_ADDF _212_ (
-    .A(\dds_inst.accumulator [7]),
-    .B(\dds_inst.n147 [7]),
-    .CI(_013_[7]),
-    .CO(_013_[8]),
-    .S(\dds_inst.n55 [7])
-  );
-  CC_ADDF _213_ (
-    .A(\dds_inst.accumulator [8]),
-    .B(\dds_inst.n147 [8]),
-    .CI(_013_[8]),
-    .CO(_013_[9]),
-    .S(\dds_inst.n55 [8])
-  );
-  CC_ADDF _214_ (
-    .A(\dds_inst.accumulator [9]),
-    .B(\dds_inst.n147 [9]),
-    .CI(_013_[9]),
-    .CO(_013_[10]),
-    .S(\dds_inst.n55 [9])
-  );
-  CC_DFF #(
-    .CLK_INV(1'h0),
-    .EN_INV(1'h0),
-    .INIT(1'hx),
-    .SR_INV(1'h0),
-    .SR_VAL(1'h0)
-  ) _215_ (
-    .CLK(\bram_inst.clk_a ),
-    .D(data_reg_1[0]),
-    .EN(1'h1),
-    .Q(\dds_inst.n147 [0]),
+  CC_ADDF _0368_ (
+    .A(\dds_inst.n186 [3]),
+    .B(\dds_inst.accumulator [3]),
+    .CI(_0057_[3]),
+    .CO(_0057_[4]),
+    .S(\dds_inst.n94 [3])
+  );
+  CC_ADDF _0369_ (
+    .A(\dds_inst.n186 [4]),
+    .B(\dds_inst.accumulator [4]),
+    .CI(_0057_[4]),
+    .CO(_0057_[5]),
+    .S(\dds_inst.n94 [4])
+  );
+  CC_ADDF _0370_ (
+    .A(\dds_inst.n186 [5]),
+    .B(\dds_inst.accumulator [5]),
+    .CI(_0057_[5]),
+    .CO(_0057_[6]),
+    .S(\dds_inst.n94 [5])
+  );
+  CC_ADDF _0371_ (
+    .A(\dds_inst.n186 [6]),
+    .B(\dds_inst.accumulator [6]),
+    .CI(_0057_[6]),
+    .CO(_0057_[7]),
+    .S(\dds_inst.n94 [6])
+  );
+  CC_ADDF _0372_ (
+    .A(\dds_inst.n186 [7]),
+    .B(\dds_inst.accumulator [7]),
+    .CI(_0057_[7]),
+    .CO(_0057_[8]),
+    .S(\dds_inst.n94 [7])
+  );
+  CC_ADDF _0373_ (
+    .A(\dds_inst.n186 [8]),
+    .B(\dds_inst.accumulator [8]),
+    .CI(_0057_[8]),
+    .CO(_0057_[9]),
+    .S(\dds_inst.n94 [8])
+  );
+  CC_ADDF _0374_ (
+    .A(\dds_inst.n186 [9]),
+    .B(\dds_inst.accumulator [9]),
+    .CI(_0057_[9]),
+    .CO(_0057_[10]),
+    .S(\dds_inst.n94 [9])
+  );
+  CC_DFF #(
+    .CLK_INV(1'h1),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0375_ (
+    .CLK(\spi_slave.i_spi_clk ),
+    .D(_0018_),
+    .EN(\spi_slave.n415 ),
+    .Q(\spi_slave.n386 [1]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h1),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0376_ (
+    .CLK(\spi_slave.i_spi_clk ),
+    .D(\spi_slave.n390 [2]),
+    .EN(\spi_slave.n415 ),
+    .Q(\spi_slave.n386 [2]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h1),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0377_ (
+    .CLK(\spi_slave.i_spi_clk ),
+    .D(\spi_slave.n390 [3]),
+    .EN(\spi_slave.n415 ),
+    .Q(\spi_slave.n386 [3]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h1),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0378_ (
+    .CLK(\spi_slave.i_spi_clk ),
+    .D(\spi_slave.n390 [4]),
+    .EN(\spi_slave.n415 ),
+    .Q(\spi_slave.n386 [4]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h1),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0379_ (
+    .CLK(\spi_slave.i_spi_clk ),
+    .D(\spi_slave.n390 [5]),
+    .EN(\spi_slave.n415 ),
+    .Q(\spi_slave.n386 [5]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h1),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0380_ (
+    .CLK(\spi_slave.i_spi_clk ),
+    .D(\spi_slave.n390 [6]),
+    .EN(\spi_slave.n415 ),
+    .Q(\spi_slave.n386 [6]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h1),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0381_ (
+    .CLK(\spi_slave.i_spi_clk ),
+    .D(\spi_slave.n390 [7]),
+    .EN(\spi_slave.n415 ),
+    .Q(\spi_slave.n386 [7]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h1),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0382_ (
+    .CLK(\spi_slave.i_spi_clk ),
+    .D(\spi_slave.n390 [8]),
+    .EN(\spi_slave.n415 ),
+    .Q(\spi_slave.n386 [8]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h1),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0383_ (
+    .CLK(\spi_slave.i_spi_clk ),
+    .D(\spi_slave.n390 [9]),
+    .EN(\spi_slave.n415 ),
+    .Q(\spi_slave.n386 [9]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h1),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0384_ (
+    .CLK(\spi_slave.i_spi_clk ),
+    .D(\spi_slave.n390 [10]),
+    .EN(\spi_slave.n415 ),
+    .Q(\spi_slave.n386 [10]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h1),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0385_ (
+    .CLK(\spi_slave.i_spi_clk ),
+    .D(\spi_slave.n390 [11]),
+    .EN(\spi_slave.n415 ),
+    .Q(\spi_slave.n386 [11]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h1),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0386_ (
+    .CLK(\spi_slave.i_spi_clk ),
+    .D(\spi_slave.n390 [12]),
+    .EN(\spi_slave.n415 ),
+    .Q(\spi_slave.n386 [12]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h1),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0387_ (
+    .CLK(\spi_slave.i_spi_clk ),
+    .D(\spi_slave.n390 [13]),
+    .EN(\spi_slave.n415 ),
+    .Q(\spi_slave.n386 [13]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h1),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0388_ (
+    .CLK(\spi_slave.i_spi_clk ),
+    .D(\spi_slave.n390 [14]),
+    .EN(\spi_slave.n415 ),
+    .Q(\spi_slave.n386 [14]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h1),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0389_ (
+    .CLK(\spi_slave.i_spi_clk ),
+    .D(\spi_slave.n390 [15]),
+    .EN(\spi_slave.n415 ),
+    .Q(\spi_slave.n386 [15]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h1),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0390_ (
+    .CLK(\spi_slave.i_spi_clk ),
+    .D(\spi_slave.n390 [16]),
+    .EN(\spi_slave.n415 ),
+    .Q(\spi_slave.n386 [16]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h1),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0391_ (
+    .CLK(\spi_slave.i_spi_clk ),
+    .D(\spi_slave.n390 [17]),
+    .EN(\spi_slave.n415 ),
+    .Q(\spi_slave.n386 [17]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h1),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0392_ (
+    .CLK(\spi_slave.i_spi_clk ),
+    .D(\spi_slave.n390 [18]),
+    .EN(\spi_slave.n415 ),
+    .Q(\spi_slave.n386 [18]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h1),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0393_ (
+    .CLK(\spi_slave.i_spi_clk ),
+    .D(\spi_slave.n390 [19]),
+    .EN(\spi_slave.n415 ),
+    .Q(\spi_slave.n386 [19]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h1),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0394_ (
+    .CLK(\spi_slave.i_spi_clk ),
+    .D(\spi_slave.n390 [20]),
+    .EN(\spi_slave.n415 ),
+    .Q(\spi_slave.n386 [20]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h1),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0395_ (
+    .CLK(\spi_slave.i_spi_clk ),
+    .D(\spi_slave.n390 [21]),
+    .EN(\spi_slave.n415 ),
+    .Q(\spi_slave.n386 [21]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h1),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0396_ (
+    .CLK(\spi_slave.i_spi_clk ),
+    .D(\spi_slave.n390 [22]),
+    .EN(\spi_slave.n415 ),
+    .Q(\spi_slave.n386 [22]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h1),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0397_ (
+    .CLK(\spi_slave.i_spi_clk ),
+    .D(\spi_slave.n390 [23]),
+    .EN(\spi_slave.n415 ),
+    .Q(\spi_slave.n386 [23]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h1),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0398_ (
+    .CLK(\spi_slave.i_spi_clk ),
+    .D(\spi_slave.n390 [24]),
+    .EN(\spi_slave.n415 ),
+    .Q(\spi_slave.n386 [24]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h1),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0399_ (
+    .CLK(\spi_slave.i_spi_clk ),
+    .D(\spi_slave.n390 [25]),
+    .EN(\spi_slave.n415 ),
+    .Q(\spi_slave.n386 [25]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h1),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0400_ (
+    .CLK(\spi_slave.i_spi_clk ),
+    .D(\spi_slave.n390 [26]),
+    .EN(\spi_slave.n415 ),
+    .Q(\spi_slave.n386 [26]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h1),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0401_ (
+    .CLK(\spi_slave.i_spi_clk ),
+    .D(\spi_slave.n390 [27]),
+    .EN(\spi_slave.n415 ),
+    .Q(\spi_slave.n386 [27]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h1),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0402_ (
+    .CLK(\spi_slave.i_spi_clk ),
+    .D(\spi_slave.n390 [28]),
+    .EN(\spi_slave.n415 ),
+    .Q(\spi_slave.n386 [28]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h1),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0403_ (
+    .CLK(\spi_slave.i_spi_clk ),
+    .D(\spi_slave.n390 [29]),
+    .EN(\spi_slave.n415 ),
+    .Q(\spi_slave.n386 [29]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h1),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0404_ (
+    .CLK(\spi_slave.i_spi_clk ),
+    .D(\spi_slave.n390 [30]),
+    .EN(\spi_slave.n415 ),
+    .Q(\spi_slave.n386 [30]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h1),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0405_ (
+    .CLK(\spi_slave.i_spi_clk ),
+    .D(\spi_slave.n390 [31]),
+    .EN(\spi_slave.n415 ),
+    .Q(\spi_slave.n385 ),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h1)
+  ) _0406_ (
+    .CLK(\spi_slave.i_spi_clk ),
+    .D(1'h0),
+    .EN(\spi_slave.n276 ),
+    .Q(\spi_slave.n277 ),
+    .SR(\spi_slave.i_ncs )
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0407_ (
+    .CLK(\spi_slave.i_spi_clk ),
+    .D(\spi_slave.n277 ),
+    .EN(\spi_slave.n276 ),
+    .Q(\spi_slave.addr_count [1]),
+    .SR(\spi_slave.i_ncs )
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0408_ (
+    .CLK(\spi_slave.i_spi_clk ),
+    .D(\spi_slave.addr_count [1]),
+    .EN(\spi_slave.n276 ),
+    .Q(\spi_slave.addr_count [2]),
+    .SR(\spi_slave.i_ncs )
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0409_ (
+    .CLK(\spi_slave.i_spi_clk ),
+    .D(\spi_slave.addr_count [2]),
+    .EN(\spi_slave.n276 ),
+    .Q(\spi_slave.addr_count [3]),
+    .SR(\spi_slave.i_ncs )
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0410_ (
+    .CLK(\spi_slave.i_spi_clk ),
+    .D(\spi_slave.addr_count [3]),
+    .EN(\spi_slave.n276 ),
+    .Q(\spi_slave.addr_count [4]),
+    .SR(\spi_slave.i_ncs )
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0411_ (
+    .CLK(\spi_slave.i_spi_clk ),
+    .D(\spi_slave.addr_count [4]),
+    .EN(\spi_slave.n276 ),
+    .Q(\spi_slave.addr_count [5]),
+    .SR(\spi_slave.i_ncs )
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0412_ (
+    .CLK(\spi_slave.i_spi_clk ),
+    .D(\spi_slave.addr_count [5]),
+    .EN(\spi_slave.n276 ),
+    .Q(\spi_slave.addr_count [6]),
+    .SR(\spi_slave.i_ncs )
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0413_ (
+    .CLK(\spi_slave.i_spi_clk ),
+    .D(\spi_slave.addr_count [6]),
+    .EN(\spi_slave.n276 ),
+    .Q(\spi_slave.n282 ),
+    .SR(\spi_slave.i_ncs )
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0414_ (
+    .CLK(\spi_slave.i_spi_clk ),
+    .D(\spi_slave.i_mosi ),
+    .EN(\spi_slave.n436 ),
+    .Q(\cfg_bram.di_a [0]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0415_ (
+    .CLK(\spi_slave.i_spi_clk ),
+    .D(\spi_slave.n336 [0]),
+    .EN(\spi_slave.n436 ),
+    .Q(\cfg_bram.di_a [1]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0416_ (
+    .CLK(\spi_slave.i_spi_clk ),
+    .D(\spi_slave.n336 [1]),
+    .EN(\spi_slave.n436 ),
+    .Q(\cfg_bram.di_a [2]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0417_ (
+    .CLK(\spi_slave.i_spi_clk ),
+    .D(\spi_slave.n336 [2]),
+    .EN(\spi_slave.n436 ),
+    .Q(\cfg_bram.di_a [3]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0418_ (
+    .CLK(\spi_slave.i_spi_clk ),
+    .D(\spi_slave.n336 [3]),
+    .EN(\spi_slave.n436 ),
+    .Q(\cfg_bram.di_a [4]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0419_ (
+    .CLK(\spi_slave.i_spi_clk ),
+    .D(\spi_slave.n336 [4]),
+    .EN(\spi_slave.n436 ),
+    .Q(\cfg_bram.di_a [5]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0420_ (
+    .CLK(\spi_slave.i_spi_clk ),
+    .D(\spi_slave.n336 [5]),
+    .EN(\spi_slave.n436 ),
+    .Q(\cfg_bram.di_a [6]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0421_ (
+    .CLK(\spi_slave.i_spi_clk ),
+    .D(\spi_slave.n336 [6]),
+    .EN(\spi_slave.n436 ),
+    .Q(\cfg_bram.di_a [7]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0422_ (
+    .CLK(\spi_slave.i_spi_clk ),
+    .D(\spi_slave.n336 [7]),
+    .EN(\spi_slave.n436 ),
+    .Q(\cfg_bram.di_a [8]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0423_ (
+    .CLK(\spi_slave.i_spi_clk ),
+    .D(\spi_slave.n336 [8]),
+    .EN(\spi_slave.n436 ),
+    .Q(\cfg_bram.di_a [9]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0424_ (
+    .CLK(\spi_slave.i_spi_clk ),
+    .D(\spi_slave.n336 [9]),
+    .EN(\spi_slave.n436 ),
+    .Q(\cfg_bram.di_a [10]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0425_ (
+    .CLK(\spi_slave.i_spi_clk ),
+    .D(\spi_slave.n336 [10]),
+    .EN(\spi_slave.n436 ),
+    .Q(\cfg_bram.di_a [11]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0426_ (
+    .CLK(\spi_slave.i_spi_clk ),
+    .D(\spi_slave.n336 [11]),
+    .EN(\spi_slave.n436 ),
+    .Q(\cfg_bram.di_a [12]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0427_ (
+    .CLK(\spi_slave.i_spi_clk ),
+    .D(\spi_slave.n336 [12]),
+    .EN(\spi_slave.n436 ),
+    .Q(\cfg_bram.di_a [13]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0428_ (
+    .CLK(\spi_slave.i_spi_clk ),
+    .D(\spi_slave.n336 [13]),
+    .EN(\spi_slave.n436 ),
+    .Q(\cfg_bram.di_a [14]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0429_ (
+    .CLK(\spi_slave.i_spi_clk ),
+    .D(\spi_slave.n336 [14]),
+    .EN(\spi_slave.n436 ),
+    .Q(\cfg_bram.di_a [15]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0430_ (
+    .CLK(\spi_slave.i_spi_clk ),
+    .D(\spi_slave.n336 [15]),
+    .EN(\spi_slave.n436 ),
+    .Q(\cfg_bram.di_a [16]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0431_ (
+    .CLK(\spi_slave.i_spi_clk ),
+    .D(\spi_slave.n336 [16]),
+    .EN(\spi_slave.n436 ),
+    .Q(\cfg_bram.di_a [17]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0432_ (
+    .CLK(\spi_slave.i_spi_clk ),
+    .D(\spi_slave.n336 [17]),
+    .EN(\spi_slave.n436 ),
+    .Q(\cfg_bram.di_a [18]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0433_ (
+    .CLK(\spi_slave.i_spi_clk ),
+    .D(\spi_slave.n336 [18]),
+    .EN(\spi_slave.n436 ),
+    .Q(\cfg_bram.di_a [19]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0434_ (
+    .CLK(\spi_slave.i_spi_clk ),
+    .D(\spi_slave.n336 [19]),
+    .EN(\spi_slave.n436 ),
+    .Q(\cfg_bram.di_a [20]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0435_ (
+    .CLK(\spi_slave.i_spi_clk ),
+    .D(\spi_slave.n336 [20]),
+    .EN(\spi_slave.n436 ),
+    .Q(\cfg_bram.di_a [21]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0436_ (
+    .CLK(\spi_slave.i_spi_clk ),
+    .D(\spi_slave.n336 [21]),
+    .EN(\spi_slave.n436 ),
+    .Q(\cfg_bram.di_a [22]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0437_ (
+    .CLK(\spi_slave.i_spi_clk ),
+    .D(\spi_slave.n336 [22]),
+    .EN(\spi_slave.n436 ),
+    .Q(\cfg_bram.di_a [23]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0438_ (
+    .CLK(\spi_slave.i_spi_clk ),
+    .D(\spi_slave.n336 [23]),
+    .EN(\spi_slave.n436 ),
+    .Q(\cfg_bram.di_a [24]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0439_ (
+    .CLK(\spi_slave.i_spi_clk ),
+    .D(\spi_slave.n336 [24]),
+    .EN(\spi_slave.n436 ),
+    .Q(\cfg_bram.di_a [25]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0440_ (
+    .CLK(\spi_slave.i_spi_clk ),
+    .D(\spi_slave.n336 [25]),
+    .EN(\spi_slave.n436 ),
+    .Q(\cfg_bram.di_a [26]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0441_ (
+    .CLK(\spi_slave.i_spi_clk ),
+    .D(\spi_slave.n336 [26]),
+    .EN(\spi_slave.n436 ),
+    .Q(\cfg_bram.di_a [27]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0442_ (
+    .CLK(\spi_slave.i_spi_clk ),
+    .D(\spi_slave.n336 [27]),
+    .EN(\spi_slave.n436 ),
+    .Q(\cfg_bram.di_a [28]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0443_ (
+    .CLK(\spi_slave.i_spi_clk ),
+    .D(\spi_slave.n336 [28]),
+    .EN(\spi_slave.n436 ),
+    .Q(\cfg_bram.di_a [29]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0444_ (
+    .CLK(\spi_slave.i_spi_clk ),
+    .D(\spi_slave.n336 [29]),
+    .EN(\spi_slave.n436 ),
+    .Q(\cfg_bram.di_a [30]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0445_ (
+    .CLK(\spi_slave.i_spi_clk ),
+    .D(\spi_slave.n336 [30]),
+    .EN(\spi_slave.n436 ),
+    .Q(\cfg_bram.di_a [31]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h1)
+  ) _0446_ (
+    .CLK(\spi_slave.i_spi_clk ),
+    .D(1'h0),
+    .EN(\spi_slave.n335 ),
+    .Q(\spi_slave.n346 [0]),
+    .SR(\spi_slave.i_ncs )
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0447_ (
+    .CLK(\spi_slave.i_spi_clk ),
+    .D(\spi_slave.n346 [0]),
+    .EN(\spi_slave.n335 ),
+    .Q(\spi_slave.n346 [1]),
+    .SR(\spi_slave.i_ncs )
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0448_ (
+    .CLK(\spi_slave.i_spi_clk ),
+    .D(\spi_slave.n346 [1]),
+    .EN(\spi_slave.n335 ),
+    .Q(\spi_slave.n346 [2]),
+    .SR(\spi_slave.i_ncs )
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0449_ (
+    .CLK(\spi_slave.i_spi_clk ),
+    .D(\spi_slave.n346 [2]),
+    .EN(\spi_slave.n335 ),
+    .Q(\spi_slave.n346 [3]),
+    .SR(\spi_slave.i_ncs )
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0450_ (
+    .CLK(\spi_slave.i_spi_clk ),
+    .D(\spi_slave.n346 [3]),
+    .EN(\spi_slave.n335 ),
+    .Q(\spi_slave.n346 [4]),
+    .SR(\spi_slave.i_ncs )
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0451_ (
+    .CLK(\spi_slave.i_spi_clk ),
+    .D(\spi_slave.n346 [4]),
+    .EN(\spi_slave.n335 ),
+    .Q(\spi_slave.n346 [5]),
+    .SR(\spi_slave.i_ncs )
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0452_ (
+    .CLK(\spi_slave.i_spi_clk ),
+    .D(\spi_slave.n346 [5]),
+    .EN(\spi_slave.n335 ),
+    .Q(\spi_slave.n346 [6]),
+    .SR(\spi_slave.i_ncs )
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0453_ (
+    .CLK(\spi_slave.i_spi_clk ),
+    .D(\spi_slave.n346 [6]),
+    .EN(\spi_slave.n335 ),
+    .Q(\spi_slave.n346 [7]),
+    .SR(\spi_slave.i_ncs )
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0454_ (
+    .CLK(\spi_slave.i_spi_clk ),
+    .D(\spi_slave.n346 [7]),
+    .EN(\spi_slave.n335 ),
+    .Q(\spi_slave.n346 [8]),
+    .SR(\spi_slave.i_ncs )
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0455_ (
+    .CLK(\spi_slave.i_spi_clk ),
+    .D(\spi_slave.n346 [8]),
+    .EN(\spi_slave.n335 ),
+    .Q(\spi_slave.n346 [9]),
+    .SR(\spi_slave.i_ncs )
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0456_ (
+    .CLK(\spi_slave.i_spi_clk ),
+    .D(\spi_slave.n346 [9]),
+    .EN(\spi_slave.n335 ),
+    .Q(\spi_slave.n346 [10]),
+    .SR(\spi_slave.i_ncs )
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0457_ (
+    .CLK(\spi_slave.i_spi_clk ),
+    .D(\spi_slave.n346 [10]),
+    .EN(\spi_slave.n335 ),
+    .Q(\spi_slave.n346 [11]),
+    .SR(\spi_slave.i_ncs )
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0458_ (
+    .CLK(\spi_slave.i_spi_clk ),
+    .D(\spi_slave.n346 [11]),
+    .EN(\spi_slave.n335 ),
+    .Q(\spi_slave.n346 [12]),
+    .SR(\spi_slave.i_ncs )
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0459_ (
+    .CLK(\spi_slave.i_spi_clk ),
+    .D(\spi_slave.n346 [12]),
+    .EN(\spi_slave.n335 ),
+    .Q(\spi_slave.n346 [13]),
+    .SR(\spi_slave.i_ncs )
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0460_ (
+    .CLK(\spi_slave.i_spi_clk ),
+    .D(\spi_slave.n346 [13]),
+    .EN(\spi_slave.n335 ),
+    .Q(\spi_slave.n346 [14]),
+    .SR(\spi_slave.i_ncs )
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0461_ (
+    .CLK(\spi_slave.i_spi_clk ),
+    .D(\spi_slave.n346 [14]),
+    .EN(\spi_slave.n335 ),
+    .Q(\spi_slave.n346 [15]),
+    .SR(\spi_slave.i_ncs )
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0462_ (
+    .CLK(\spi_slave.i_spi_clk ),
+    .D(\spi_slave.n346 [15]),
+    .EN(\spi_slave.n335 ),
+    .Q(\spi_slave.n346 [16]),
+    .SR(\spi_slave.i_ncs )
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0463_ (
+    .CLK(\spi_slave.i_spi_clk ),
+    .D(\spi_slave.n346 [16]),
+    .EN(\spi_slave.n335 ),
+    .Q(\spi_slave.n346 [17]),
+    .SR(\spi_slave.i_ncs )
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0464_ (
+    .CLK(\spi_slave.i_spi_clk ),
+    .D(\spi_slave.n346 [17]),
+    .EN(\spi_slave.n335 ),
+    .Q(\spi_slave.n346 [18]),
+    .SR(\spi_slave.i_ncs )
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0465_ (
+    .CLK(\spi_slave.i_spi_clk ),
+    .D(\spi_slave.n346 [18]),
+    .EN(\spi_slave.n335 ),
+    .Q(\spi_slave.n346 [19]),
+    .SR(\spi_slave.i_ncs )
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0466_ (
+    .CLK(\spi_slave.i_spi_clk ),
+    .D(\spi_slave.n346 [19]),
+    .EN(\spi_slave.n335 ),
+    .Q(\spi_slave.n346 [20]),
+    .SR(\spi_slave.i_ncs )
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0467_ (
+    .CLK(\spi_slave.i_spi_clk ),
+    .D(\spi_slave.n346 [20]),
+    .EN(\spi_slave.n335 ),
+    .Q(\spi_slave.n346 [21]),
+    .SR(\spi_slave.i_ncs )
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0468_ (
+    .CLK(\spi_slave.i_spi_clk ),
+    .D(\spi_slave.n346 [21]),
+    .EN(\spi_slave.n335 ),
+    .Q(\spi_slave.n346 [22]),
+    .SR(\spi_slave.i_ncs )
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0469_ (
+    .CLK(\spi_slave.i_spi_clk ),
+    .D(\spi_slave.n346 [22]),
+    .EN(\spi_slave.n335 ),
+    .Q(\spi_slave.n346 [23]),
+    .SR(\spi_slave.i_ncs )
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0470_ (
+    .CLK(\spi_slave.i_spi_clk ),
+    .D(\spi_slave.n346 [23]),
+    .EN(\spi_slave.n335 ),
+    .Q(\spi_slave.n346 [24]),
+    .SR(\spi_slave.i_ncs )
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0471_ (
+    .CLK(\spi_slave.i_spi_clk ),
+    .D(\spi_slave.n346 [24]),
+    .EN(\spi_slave.n335 ),
+    .Q(\spi_slave.n346 [25]),
+    .SR(\spi_slave.i_ncs )
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0472_ (
+    .CLK(\spi_slave.i_spi_clk ),
+    .D(\spi_slave.n346 [25]),
+    .EN(\spi_slave.n335 ),
+    .Q(\spi_slave.n346 [26]),
+    .SR(\spi_slave.i_ncs )
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0473_ (
+    .CLK(\spi_slave.i_spi_clk ),
+    .D(\spi_slave.n346 [26]),
+    .EN(\spi_slave.n335 ),
+    .Q(\spi_slave.n346 [27]),
+    .SR(\spi_slave.i_ncs )
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0474_ (
+    .CLK(\spi_slave.i_spi_clk ),
+    .D(\spi_slave.n346 [27]),
+    .EN(\spi_slave.n335 ),
+    .Q(\spi_slave.n346 [28]),
+    .SR(\spi_slave.i_ncs )
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0475_ (
+    .CLK(\spi_slave.i_spi_clk ),
+    .D(\spi_slave.n346 [28]),
+    .EN(\spi_slave.n335 ),
+    .Q(\spi_slave.n346 [29]),
+    .SR(\spi_slave.i_ncs )
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0476_ (
+    .CLK(\spi_slave.i_spi_clk ),
+    .D(\spi_slave.n346 [29]),
+    .EN(\spi_slave.n335 ),
+    .Q(\spi_slave.n346 [30]),
+    .SR(\spi_slave.i_ncs )
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0477_ (
+    .CLK(\spi_slave.i_spi_clk ),
+    .D(\spi_slave.n346 [30]),
+    .EN(\spi_slave.n335 ),
+    .Q(\spi_slave.n338 ),
+    .SR(\spi_slave.i_ncs )
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0478_ (
+    .CLK(\spi_slave.i_spi_clk ),
+    .D(\spi_slave.i_mosi ),
+    .EN(\spi_slave.n432 ),
+    .Q(\cfg_bram.addr_a [0]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0479_ (
+    .CLK(\spi_slave.i_spi_clk ),
+    .D(\spi_slave.addr_shift [0]),
+    .EN(\spi_slave.n432 ),
+    .Q(\cfg_bram.addr_a [1]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0480_ (
+    .CLK(\spi_slave.i_spi_clk ),
+    .D(\spi_slave.addr_shift [1]),
+    .EN(\spi_slave.n432 ),
+    .Q(\cfg_bram.addr_a [2]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0481_ (
+    .CLK(\spi_slave.i_spi_clk ),
+    .D(\spi_slave.addr_shift [2]),
+    .EN(\spi_slave.n432 ),
+    .Q(\cfg_bram.addr_a [3]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0482_ (
+    .CLK(\spi_slave.i_spi_clk ),
+    .D(\spi_slave.addr_shift [3]),
+    .EN(\spi_slave.n432 ),
+    .Q(\cfg_bram.addr_a [4]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0483_ (
+    .CLK(\spi_slave.i_spi_clk ),
+    .D(\spi_slave.addr_shift [4]),
+    .EN(\spi_slave.n432 ),
+    .Q(\cfg_bram.addr_a [5]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0484_ (
+    .CLK(\spi_slave.i_spi_clk ),
+    .D(\spi_slave.addr_shift [5]),
+    .EN(\spi_slave.n432 ),
+    .Q(\cfg_bram.addr_a [6]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h1),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h1)
+  ) _0485_ (
+    .CLK(\spi_slave.i_spi_clk ),
+    .D(1'h0),
+    .EN(\spi_slave.n379 ),
+    .Q(\spi_slave.n380 ),
+    .SR(\spi_slave.i_ncs )
+  );
+  CC_DFF #(
+    .CLK_INV(1'h1),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0486_ (
+    .CLK(\spi_slave.i_spi_clk ),
+    .D(\spi_slave.n380 ),
+    .EN(\spi_slave.n379 ),
+    .Q(\spi_slave.n394 [1]),
+    .SR(\spi_slave.i_ncs )
+  );
+  CC_DFF #(
+    .CLK_INV(1'h1),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0487_ (
+    .CLK(\spi_slave.i_spi_clk ),
+    .D(\spi_slave.n394 [1]),
+    .EN(\spi_slave.n379 ),
+    .Q(\spi_slave.n394 [2]),
+    .SR(\spi_slave.i_ncs )
+  );
+  CC_DFF #(
+    .CLK_INV(1'h1),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0488_ (
+    .CLK(\spi_slave.i_spi_clk ),
+    .D(\spi_slave.n394 [2]),
+    .EN(\spi_slave.n379 ),
+    .Q(\spi_slave.n394 [3]),
+    .SR(\spi_slave.i_ncs )
+  );
+  CC_DFF #(
+    .CLK_INV(1'h1),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0489_ (
+    .CLK(\spi_slave.i_spi_clk ),
+    .D(\spi_slave.n394 [3]),
+    .EN(\spi_slave.n379 ),
+    .Q(\spi_slave.n394 [4]),
+    .SR(\spi_slave.i_ncs )
+  );
+  CC_DFF #(
+    .CLK_INV(1'h1),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0490_ (
+    .CLK(\spi_slave.i_spi_clk ),
+    .D(\spi_slave.n394 [4]),
+    .EN(\spi_slave.n379 ),
+    .Q(\spi_slave.n394 [5]),
+    .SR(\spi_slave.i_ncs )
+  );
+  CC_DFF #(
+    .CLK_INV(1'h1),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0491_ (
+    .CLK(\spi_slave.i_spi_clk ),
+    .D(\spi_slave.n394 [5]),
+    .EN(\spi_slave.n379 ),
+    .Q(\spi_slave.n394 [6]),
+    .SR(\spi_slave.i_ncs )
+  );
+  CC_DFF #(
+    .CLK_INV(1'h1),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0492_ (
+    .CLK(\spi_slave.i_spi_clk ),
+    .D(\spi_slave.n394 [6]),
+    .EN(\spi_slave.n379 ),
+    .Q(\spi_slave.n394 [7]),
+    .SR(\spi_slave.i_ncs )
+  );
+  CC_DFF #(
+    .CLK_INV(1'h1),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0493_ (
+    .CLK(\spi_slave.i_spi_clk ),
+    .D(\spi_slave.n394 [7]),
+    .EN(\spi_slave.n379 ),
+    .Q(\spi_slave.n394 [8]),
+    .SR(\spi_slave.i_ncs )
+  );
+  CC_DFF #(
+    .CLK_INV(1'h1),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0494_ (
+    .CLK(\spi_slave.i_spi_clk ),
+    .D(\spi_slave.n394 [8]),
+    .EN(\spi_slave.n379 ),
+    .Q(\spi_slave.n394 [9]),
+    .SR(\spi_slave.i_ncs )
+  );
+  CC_DFF #(
+    .CLK_INV(1'h1),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0495_ (
+    .CLK(\spi_slave.i_spi_clk ),
+    .D(\spi_slave.n394 [9]),
+    .EN(\spi_slave.n379 ),
+    .Q(\spi_slave.n394 [10]),
+    .SR(\spi_slave.i_ncs )
+  );
+  CC_DFF #(
+    .CLK_INV(1'h1),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0496_ (
+    .CLK(\spi_slave.i_spi_clk ),
+    .D(\spi_slave.n394 [10]),
+    .EN(\spi_slave.n379 ),
+    .Q(\spi_slave.n394 [11]),
+    .SR(\spi_slave.i_ncs )
+  );
+  CC_DFF #(
+    .CLK_INV(1'h1),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0497_ (
+    .CLK(\spi_slave.i_spi_clk ),
+    .D(\spi_slave.n394 [11]),
+    .EN(\spi_slave.n379 ),
+    .Q(\spi_slave.n394 [12]),
+    .SR(\spi_slave.i_ncs )
+  );
+  CC_DFF #(
+    .CLK_INV(1'h1),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0498_ (
+    .CLK(\spi_slave.i_spi_clk ),
+    .D(\spi_slave.n394 [12]),
+    .EN(\spi_slave.n379 ),
+    .Q(\spi_slave.n394 [13]),
+    .SR(\spi_slave.i_ncs )
+  );
+  CC_DFF #(
+    .CLK_INV(1'h1),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0499_ (
+    .CLK(\spi_slave.i_spi_clk ),
+    .D(\spi_slave.n394 [13]),
+    .EN(\spi_slave.n379 ),
+    .Q(\spi_slave.n394 [14]),
+    .SR(\spi_slave.i_ncs )
+  );
+  CC_DFF #(
+    .CLK_INV(1'h1),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0500_ (
+    .CLK(\spi_slave.i_spi_clk ),
+    .D(\spi_slave.n394 [14]),
+    .EN(\spi_slave.n379 ),
+    .Q(\spi_slave.n394 [15]),
+    .SR(\spi_slave.i_ncs )
+  );
+  CC_DFF #(
+    .CLK_INV(1'h1),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0501_ (
+    .CLK(\spi_slave.i_spi_clk ),
+    .D(\spi_slave.n394 [15]),
+    .EN(\spi_slave.n379 ),
+    .Q(\spi_slave.n394 [16]),
+    .SR(\spi_slave.i_ncs )
+  );
+  CC_DFF #(
+    .CLK_INV(1'h1),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0502_ (
+    .CLK(\spi_slave.i_spi_clk ),
+    .D(\spi_slave.n394 [16]),
+    .EN(\spi_slave.n379 ),
+    .Q(\spi_slave.n394 [17]),
+    .SR(\spi_slave.i_ncs )
+  );
+  CC_DFF #(
+    .CLK_INV(1'h1),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0503_ (
+    .CLK(\spi_slave.i_spi_clk ),
+    .D(\spi_slave.n394 [17]),
+    .EN(\spi_slave.n379 ),
+    .Q(\spi_slave.n394 [18]),
+    .SR(\spi_slave.i_ncs )
+  );
+  CC_DFF #(
+    .CLK_INV(1'h1),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0504_ (
+    .CLK(\spi_slave.i_spi_clk ),
+    .D(\spi_slave.n394 [18]),
+    .EN(\spi_slave.n379 ),
+    .Q(\spi_slave.n394 [19]),
+    .SR(\spi_slave.i_ncs )
+  );
+  CC_DFF #(
+    .CLK_INV(1'h1),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0505_ (
+    .CLK(\spi_slave.i_spi_clk ),
+    .D(\spi_slave.n394 [19]),
+    .EN(\spi_slave.n379 ),
+    .Q(\spi_slave.n394 [20]),
+    .SR(\spi_slave.i_ncs )
+  );
+  CC_DFF #(
+    .CLK_INV(1'h1),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0506_ (
+    .CLK(\spi_slave.i_spi_clk ),
+    .D(\spi_slave.n394 [20]),
+    .EN(\spi_slave.n379 ),
+    .Q(\spi_slave.n394 [21]),
+    .SR(\spi_slave.i_ncs )
+  );
+  CC_DFF #(
+    .CLK_INV(1'h1),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0507_ (
+    .CLK(\spi_slave.i_spi_clk ),
+    .D(\spi_slave.n394 [21]),
+    .EN(\spi_slave.n379 ),
+    .Q(\spi_slave.n394 [22]),
+    .SR(\spi_slave.i_ncs )
+  );
+  CC_DFF #(
+    .CLK_INV(1'h1),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0508_ (
+    .CLK(\spi_slave.i_spi_clk ),
+    .D(\spi_slave.n394 [22]),
+    .EN(\spi_slave.n379 ),
+    .Q(\spi_slave.n394 [23]),
+    .SR(\spi_slave.i_ncs )
+  );
+  CC_DFF #(
+    .CLK_INV(1'h1),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0509_ (
+    .CLK(\spi_slave.i_spi_clk ),
+    .D(\spi_slave.n394 [23]),
+    .EN(\spi_slave.n379 ),
+    .Q(\spi_slave.n394 [24]),
+    .SR(\spi_slave.i_ncs )
+  );
+  CC_DFF #(
+    .CLK_INV(1'h1),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0510_ (
+    .CLK(\spi_slave.i_spi_clk ),
+    .D(\spi_slave.n394 [24]),
+    .EN(\spi_slave.n379 ),
+    .Q(\spi_slave.n394 [25]),
+    .SR(\spi_slave.i_ncs )
+  );
+  CC_DFF #(
+    .CLK_INV(1'h1),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0511_ (
+    .CLK(\spi_slave.i_spi_clk ),
+    .D(\spi_slave.n394 [25]),
+    .EN(\spi_slave.n379 ),
+    .Q(\spi_slave.n394 [26]),
+    .SR(\spi_slave.i_ncs )
+  );
+  CC_DFF #(
+    .CLK_INV(1'h1),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0512_ (
+    .CLK(\spi_slave.i_spi_clk ),
+    .D(\spi_slave.n394 [26]),
+    .EN(\spi_slave.n379 ),
+    .Q(\spi_slave.n394 [27]),
+    .SR(\spi_slave.i_ncs )
+  );
+  CC_DFF #(
+    .CLK_INV(1'h1),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0513_ (
+    .CLK(\spi_slave.i_spi_clk ),
+    .D(\spi_slave.n394 [27]),
+    .EN(\spi_slave.n379 ),
+    .Q(\spi_slave.n394 [28]),
+    .SR(\spi_slave.i_ncs )
+  );
+  CC_DFF #(
+    .CLK_INV(1'h1),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0514_ (
+    .CLK(\spi_slave.i_spi_clk ),
+    .D(\spi_slave.n394 [28]),
+    .EN(\spi_slave.n379 ),
+    .Q(\spi_slave.n394 [29]),
+    .SR(\spi_slave.i_ncs )
+  );
+  CC_DFF #(
+    .CLK_INV(1'h1),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0515_ (
+    .CLK(\spi_slave.i_spi_clk ),
+    .D(\spi_slave.n394 [29]),
+    .EN(\spi_slave.n379 ),
+    .Q(\spi_slave.n394 [30]),
+    .SR(\spi_slave.i_ncs )
+  );
+  CC_DFF #(
+    .CLK_INV(1'h1),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0516_ (
+    .CLK(\spi_slave.i_spi_clk ),
+    .D(\spi_slave.n394 [30]),
+    .EN(\spi_slave.n379 ),
+    .Q(\spi_slave.n391 ),
+    .SR(\spi_slave.i_ncs )
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0517_ (
+    .CLK(\spi_slave.i_spi_clk ),
+    .D(1'h1),
+    .EN(_0022_),
+    .Q(\spi_slave.n446 ),
+    .SR(\spi_slave.i_ncs )
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0518_ (
+    .CLK(\spi_slave.i_spi_clk ),
+    .D(\spi_slave.i_mosi ),
+    .EN(\spi_slave.n424 ),
+    .Q(\spi_slave.n336 [0]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0519_ (
+    .CLK(\spi_slave.i_spi_clk ),
+    .D(\spi_slave.n336 [0]),
+    .EN(\spi_slave.n424 ),
+    .Q(\spi_slave.n336 [1]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0520_ (
+    .CLK(\spi_slave.i_spi_clk ),
+    .D(\spi_slave.n336 [1]),
+    .EN(\spi_slave.n424 ),
+    .Q(\spi_slave.n336 [2]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0521_ (
+    .CLK(\spi_slave.i_spi_clk ),
+    .D(\spi_slave.n336 [2]),
+    .EN(\spi_slave.n424 ),
+    .Q(\spi_slave.n336 [3]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0522_ (
+    .CLK(\spi_slave.i_spi_clk ),
+    .D(\spi_slave.n336 [3]),
+    .EN(\spi_slave.n424 ),
+    .Q(\spi_slave.n336 [4]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0523_ (
+    .CLK(\spi_slave.i_spi_clk ),
+    .D(\spi_slave.n336 [4]),
+    .EN(\spi_slave.n424 ),
+    .Q(\spi_slave.n336 [5]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0524_ (
+    .CLK(\spi_slave.i_spi_clk ),
+    .D(\spi_slave.n336 [5]),
+    .EN(\spi_slave.n424 ),
+    .Q(\spi_slave.n336 [6]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0525_ (
+    .CLK(\spi_slave.i_spi_clk ),
+    .D(\spi_slave.n336 [6]),
+    .EN(\spi_slave.n424 ),
+    .Q(\spi_slave.n336 [7]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0526_ (
+    .CLK(\spi_slave.i_spi_clk ),
+    .D(\spi_slave.n336 [7]),
+    .EN(\spi_slave.n424 ),
+    .Q(\spi_slave.n336 [8]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0527_ (
+    .CLK(\spi_slave.i_spi_clk ),
+    .D(\spi_slave.n336 [8]),
+    .EN(\spi_slave.n424 ),
+    .Q(\spi_slave.n336 [9]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0528_ (
+    .CLK(\spi_slave.i_spi_clk ),
+    .D(\spi_slave.n336 [9]),
+    .EN(\spi_slave.n424 ),
+    .Q(\spi_slave.n336 [10]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0529_ (
+    .CLK(\spi_slave.i_spi_clk ),
+    .D(\spi_slave.n336 [10]),
+    .EN(\spi_slave.n424 ),
+    .Q(\spi_slave.n336 [11]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0530_ (
+    .CLK(\spi_slave.i_spi_clk ),
+    .D(\spi_slave.n336 [11]),
+    .EN(\spi_slave.n424 ),
+    .Q(\spi_slave.n336 [12]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0531_ (
+    .CLK(\spi_slave.i_spi_clk ),
+    .D(\spi_slave.n336 [12]),
+    .EN(\spi_slave.n424 ),
+    .Q(\spi_slave.n336 [13]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0532_ (
+    .CLK(\spi_slave.i_spi_clk ),
+    .D(\spi_slave.n336 [13]),
+    .EN(\spi_slave.n424 ),
+    .Q(\spi_slave.n336 [14]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0533_ (
+    .CLK(\spi_slave.i_spi_clk ),
+    .D(\spi_slave.n336 [14]),
+    .EN(\spi_slave.n424 ),
+    .Q(\spi_slave.n336 [15]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0534_ (
+    .CLK(\spi_slave.i_spi_clk ),
+    .D(\spi_slave.n336 [15]),
+    .EN(\spi_slave.n424 ),
+    .Q(\spi_slave.n336 [16]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0535_ (
+    .CLK(\spi_slave.i_spi_clk ),
+    .D(\spi_slave.n336 [16]),
+    .EN(\spi_slave.n424 ),
+    .Q(\spi_slave.n336 [17]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0536_ (
+    .CLK(\spi_slave.i_spi_clk ),
+    .D(\spi_slave.n336 [17]),
+    .EN(\spi_slave.n424 ),
+    .Q(\spi_slave.n336 [18]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0537_ (
+    .CLK(\spi_slave.i_spi_clk ),
+    .D(\spi_slave.n336 [18]),
+    .EN(\spi_slave.n424 ),
+    .Q(\spi_slave.n336 [19]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0538_ (
+    .CLK(\spi_slave.i_spi_clk ),
+    .D(\spi_slave.n336 [19]),
+    .EN(\spi_slave.n424 ),
+    .Q(\spi_slave.n336 [20]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0539_ (
+    .CLK(\spi_slave.i_spi_clk ),
+    .D(\spi_slave.n336 [20]),
+    .EN(\spi_slave.n424 ),
+    .Q(\spi_slave.n336 [21]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0540_ (
+    .CLK(\spi_slave.i_spi_clk ),
+    .D(\spi_slave.n336 [21]),
+    .EN(\spi_slave.n424 ),
+    .Q(\spi_slave.n336 [22]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0541_ (
+    .CLK(\spi_slave.i_spi_clk ),
+    .D(\spi_slave.n336 [22]),
+    .EN(\spi_slave.n424 ),
+    .Q(\spi_slave.n336 [23]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0542_ (
+    .CLK(\spi_slave.i_spi_clk ),
+    .D(\spi_slave.n336 [23]),
+    .EN(\spi_slave.n424 ),
+    .Q(\spi_slave.n336 [24]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0543_ (
+    .CLK(\spi_slave.i_spi_clk ),
+    .D(\spi_slave.n336 [24]),
+    .EN(\spi_slave.n424 ),
+    .Q(\spi_slave.n336 [25]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0544_ (
+    .CLK(\spi_slave.i_spi_clk ),
+    .D(\spi_slave.n336 [25]),
+    .EN(\spi_slave.n424 ),
+    .Q(\spi_slave.n336 [26]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0545_ (
+    .CLK(\spi_slave.i_spi_clk ),
+    .D(\spi_slave.n336 [26]),
+    .EN(\spi_slave.n424 ),
+    .Q(\spi_slave.n336 [27]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0546_ (
+    .CLK(\spi_slave.i_spi_clk ),
+    .D(\spi_slave.n336 [27]),
+    .EN(\spi_slave.n424 ),
+    .Q(\spi_slave.n336 [28]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0547_ (
+    .CLK(\spi_slave.i_spi_clk ),
+    .D(\spi_slave.n336 [28]),
+    .EN(\spi_slave.n424 ),
+    .Q(\spi_slave.n336 [29]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0548_ (
+    .CLK(\spi_slave.i_spi_clk ),
+    .D(\spi_slave.n336 [29]),
+    .EN(\spi_slave.n424 ),
+    .Q(\spi_slave.n336 [30]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0549_ (
+    .CLK(\spi_slave.i_spi_clk ),
+    .D(1'h1),
+    .EN(\spi_slave.n302 ),
+    .Q(\spi_slave.n448 ),
+    .SR(\spi_slave.i_ncs )
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0550_ (
+    .CLK(\spi_slave.i_spi_clk ),
+    .D(\spi_slave.i_mosi ),
+    .EN(_0023_),
+    .Q(\spi_slave.addr_shift [0]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0551_ (
+    .CLK(\spi_slave.i_spi_clk ),
+    .D(\spi_slave.addr_shift [0]),
+    .EN(_0023_),
+    .Q(\spi_slave.addr_shift [1]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0552_ (
+    .CLK(\spi_slave.i_spi_clk ),
+    .D(\spi_slave.addr_shift [1]),
+    .EN(_0023_),
+    .Q(\spi_slave.addr_shift [2]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0553_ (
+    .CLK(\spi_slave.i_spi_clk ),
+    .D(\spi_slave.addr_shift [2]),
+    .EN(_0023_),
+    .Q(\spi_slave.addr_shift [3]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0554_ (
+    .CLK(\spi_slave.i_spi_clk ),
+    .D(\spi_slave.addr_shift [3]),
+    .EN(_0023_),
+    .Q(\spi_slave.addr_shift [4]),
     .SR(1'h0)
   );
   CC_DFF #(
@@ -1455,11 +4949,11 @@ module spi_slave_top(clk_10_MHz, spi_clk, spi_mosi, spi_ncs, spi_miso, dac_out);
     .INIT(1'hx),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _216_ (
-    .CLK(\bram_inst.clk_a ),
-    .D(data_reg_1[1]),
-    .EN(1'h1),
-    .Q(\dds_inst.n147 [1]),
+  ) _0555_ (
+    .CLK(\spi_slave.i_spi_clk ),
+    .D(\spi_slave.addr_shift [4]),
+    .EN(_0023_),
+    .Q(\spi_slave.addr_shift [5]),
     .SR(1'h0)
   );
   CC_DFF #(
@@ -1468,2663 +4962,2819 @@ module spi_slave_top(clk_10_MHz, spi_clk, spi_mosi, spi_ncs, spi_miso, dac_out);
     .INIT(1'hx),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _217_ (
-    .CLK(\bram_inst.clk_a ),
-    .D(data_reg_1[2]),
-    .EN(1'h1),
-    .Q(\dds_inst.n147 [2]),
+  ) _0556_ (
+    .CLK(\spi_slave.i_spi_clk ),
+    .D(1'h1),
+    .EN(\spi_slave.n350 ),
+    .Q(\spi_slave.n450 ),
+    .SR(\spi_slave.i_ncs )
+  );
+  CC_DFF #(
+    .CLK_INV(1'h1),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0557_ (
+    .CLK(\spi_slave.i_spi_clk ),
+    .D(1'h1),
+    .EN(\spi_slave.n400 ),
+    .Q(\spi_slave.n452 ),
+    .SR(\spi_slave.i_ncs )
+  );
+  CC_DFF #(
+    .CLK_INV(1'h1),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0558_ (
+    .CLK(\spi_slave.i_spi_clk ),
+    .D(\spi_slave.n389 ),
+    .EN(\spi_slave.n415 ),
+    .Q(\spi_slave.n417 ),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'h0),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0559_ (
+    .CLK(\spi_slave.i_spi_clk ),
+    .D(\spi_slave.i_mosi ),
+    .EN(\spi_slave.n454 ),
+    .Q(\spi_slave.n456 ),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'h0),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0560_ (
+    .CLK(\spi_slave.i_spi_clk ),
+    .D(\spi_slave.n341 ),
+    .EN(\spi_slave.n436 ),
+    .Q(\spi_slave.n460 ),
     .SR(1'h0)
   );
   CC_DFF #(
     .CLK_INV(1'h0),
     .EN_INV(1'h0),
+    .INIT(1'h0),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0561_ (
+    .CLK(\spi_slave.i_spi_clk ),
+    .D(\spi_slave.n285 ),
+    .EN(\spi_slave.n465 ),
+    .Q(\spi_slave.addr_valid_tgl ),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h1),
     .INIT(1'hx),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _218_ (
+  ) _0562_ (
     .CLK(\bram_inst.clk_a ),
-    .D(data_reg_1[3]),
-    .EN(1'h1),
-    .Q(\dds_inst.n147 [3]),
+    .D(bram_rfs_data[0]),
+    .EN(_0001_),
+    .Q(\rfs_sch.bram_read_data [0]),
     .SR(1'h0)
   );
   CC_DFF #(
     .CLK_INV(1'h0),
-    .EN_INV(1'h0),
+    .EN_INV(1'h1),
     .INIT(1'hx),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _219_ (
+  ) _0563_ (
     .CLK(\bram_inst.clk_a ),
-    .D(data_reg_1[4]),
-    .EN(1'h1),
-    .Q(\dds_inst.n147 [4]),
+    .D(bram_rfs_data[1]),
+    .EN(_0001_),
+    .Q(\rfs_sch.bram_read_data [1]),
     .SR(1'h0)
   );
   CC_DFF #(
     .CLK_INV(1'h0),
-    .EN_INV(1'h0),
+    .EN_INV(1'h1),
     .INIT(1'hx),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _220_ (
+  ) _0564_ (
     .CLK(\bram_inst.clk_a ),
-    .D(data_reg_1[5]),
-    .EN(1'h1),
-    .Q(\dds_inst.n147 [5]),
+    .D(bram_rfs_data[2]),
+    .EN(_0001_),
+    .Q(\rfs_sch.bram_read_data [2]),
     .SR(1'h0)
   );
   CC_DFF #(
     .CLK_INV(1'h0),
-    .EN_INV(1'h0),
+    .EN_INV(1'h1),
     .INIT(1'hx),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _221_ (
+  ) _0565_ (
     .CLK(\bram_inst.clk_a ),
-    .D(data_reg_1[6]),
-    .EN(1'h1),
-    .Q(\dds_inst.n147 [6]),
+    .D(bram_rfs_data[3]),
+    .EN(_0001_),
+    .Q(\rfs_sch.bram_read_data [3]),
     .SR(1'h0)
   );
   CC_DFF #(
     .CLK_INV(1'h0),
-    .EN_INV(1'h0),
+    .EN_INV(1'h1),
     .INIT(1'hx),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _222_ (
+  ) _0566_ (
     .CLK(\bram_inst.clk_a ),
-    .D(data_reg_1[7]),
-    .EN(1'h1),
-    .Q(\dds_inst.n147 [7]),
+    .D(bram_rfs_data[4]),
+    .EN(_0001_),
+    .Q(\rfs_sch.bram_read_data [4]),
     .SR(1'h0)
   );
   CC_DFF #(
     .CLK_INV(1'h0),
-    .EN_INV(1'h0),
+    .EN_INV(1'h1),
     .INIT(1'hx),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _223_ (
+  ) _0567_ (
     .CLK(\bram_inst.clk_a ),
-    .D(data_reg_1[8]),
-    .EN(1'h1),
-    .Q(\dds_inst.n147 [8]),
+    .D(bram_rfs_data[5]),
+    .EN(_0001_),
+    .Q(\rfs_sch.bram_read_data [5]),
     .SR(1'h0)
   );
   CC_DFF #(
     .CLK_INV(1'h0),
-    .EN_INV(1'h0),
+    .EN_INV(1'h1),
     .INIT(1'hx),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _224_ (
+  ) _0568_ (
     .CLK(\bram_inst.clk_a ),
-    .D(data_reg_1[9]),
-    .EN(1'h1),
-    .Q(\dds_inst.n147 [9]),
+    .D(bram_rfs_data[6]),
+    .EN(_0001_),
+    .Q(\rfs_sch.bram_read_data [6]),
     .SR(1'h0)
   );
   CC_DFF #(
     .CLK_INV(1'h0),
-    .EN_INV(1'h0),
+    .EN_INV(1'h1),
     .INIT(1'hx),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _225_ (
+  ) _0569_ (
     .CLK(\bram_inst.clk_a ),
-    .D(data_reg_1[10]),
-    .EN(1'h1),
-    .Q(\dds_inst.n147 [10]),
+    .D(bram_rfs_data[7]),
+    .EN(_0001_),
+    .Q(\rfs_sch.bram_read_data [7]),
     .SR(1'h0)
   );
   CC_DFF #(
     .CLK_INV(1'h0),
-    .EN_INV(1'h0),
+    .EN_INV(1'h1),
     .INIT(1'hx),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _226_ (
+  ) _0570_ (
     .CLK(\bram_inst.clk_a ),
-    .D(data_reg_1[11]),
-    .EN(1'h1),
-    .Q(\dds_inst.n147 [11]),
+    .D(bram_rfs_data[8]),
+    .EN(_0001_),
+    .Q(\rfs_sch.bram_read_data [8]),
     .SR(1'h0)
   );
   CC_DFF #(
     .CLK_INV(1'h0),
-    .EN_INV(1'h0),
+    .EN_INV(1'h1),
     .INIT(1'hx),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _227_ (
+  ) _0571_ (
     .CLK(\bram_inst.clk_a ),
-    .D(data_reg_1[12]),
-    .EN(1'h1),
-    .Q(\dds_inst.n147 [12]),
+    .D(bram_rfs_data[9]),
+    .EN(_0001_),
+    .Q(\rfs_sch.bram_read_data [9]),
     .SR(1'h0)
   );
   CC_DFF #(
     .CLK_INV(1'h0),
-    .EN_INV(1'h0),
+    .EN_INV(1'h1),
     .INIT(1'hx),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _228_ (
+  ) _0572_ (
     .CLK(\bram_inst.clk_a ),
-    .D(data_reg_1[13]),
-    .EN(1'h1),
-    .Q(\dds_inst.n147 [13]),
+    .D(bram_rfs_data[10]),
+    .EN(_0001_),
+    .Q(\rfs_sch.bram_read_data [10]),
     .SR(1'h0)
   );
   CC_DFF #(
     .CLK_INV(1'h0),
-    .EN_INV(1'h0),
+    .EN_INV(1'h1),
     .INIT(1'hx),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _229_ (
+  ) _0573_ (
     .CLK(\bram_inst.clk_a ),
-    .D(data_reg_1[14]),
-    .EN(1'h1),
-    .Q(\dds_inst.n147 [14]),
+    .D(bram_rfs_data[11]),
+    .EN(_0001_),
+    .Q(\rfs_sch.bram_read_data [11]),
     .SR(1'h0)
   );
   CC_DFF #(
     .CLK_INV(1'h0),
-    .EN_INV(1'h0),
+    .EN_INV(1'h1),
     .INIT(1'hx),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _230_ (
+  ) _0574_ (
     .CLK(\bram_inst.clk_a ),
-    .D(data_reg_1[15]),
-    .EN(1'h1),
-    .Q(\dds_inst.n147 [15]),
+    .D(bram_rfs_data[12]),
+    .EN(_0001_),
+    .Q(\rfs_sch.bram_read_data [12]),
     .SR(1'h0)
   );
   CC_DFF #(
     .CLK_INV(1'h0),
-    .EN_INV(1'h0),
+    .EN_INV(1'h1),
     .INIT(1'hx),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _231_ (
+  ) _0575_ (
     .CLK(\bram_inst.clk_a ),
-    .D(data_reg_1[16]),
-    .EN(1'h1),
-    .Q(\dds_inst.n147 [16]),
+    .D(bram_rfs_data[13]),
+    .EN(_0001_),
+    .Q(\rfs_sch.bram_read_data [13]),
     .SR(1'h0)
   );
   CC_DFF #(
     .CLK_INV(1'h0),
-    .EN_INV(1'h0),
+    .EN_INV(1'h1),
     .INIT(1'hx),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _232_ (
+  ) _0576_ (
     .CLK(\bram_inst.clk_a ),
-    .D(data_reg_1[17]),
-    .EN(1'h1),
-    .Q(\dds_inst.n147 [17]),
+    .D(bram_rfs_data[14]),
+    .EN(_0001_),
+    .Q(\rfs_sch.bram_read_data [14]),
     .SR(1'h0)
   );
   CC_DFF #(
     .CLK_INV(1'h0),
-    .EN_INV(1'h0),
+    .EN_INV(1'h1),
     .INIT(1'hx),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _233_ (
+  ) _0577_ (
     .CLK(\bram_inst.clk_a ),
-    .D(data_reg_1[18]),
-    .EN(1'h1),
-    .Q(\dds_inst.n147 [18]),
+    .D(bram_rfs_data[15]),
+    .EN(_0001_),
+    .Q(\rfs_sch.bram_read_data [15]),
     .SR(1'h0)
   );
   CC_DFF #(
     .CLK_INV(1'h0),
-    .EN_INV(1'h0),
+    .EN_INV(1'h1),
     .INIT(1'hx),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _234_ (
+  ) _0578_ (
     .CLK(\bram_inst.clk_a ),
-    .D(data_reg_1[19]),
-    .EN(1'h1),
-    .Q(\dds_inst.n147 [19]),
+    .D(bram_rfs_data[16]),
+    .EN(_0001_),
+    .Q(\rfs_sch.bram_read_data [16]),
     .SR(1'h0)
   );
   CC_DFF #(
     .CLK_INV(1'h0),
-    .EN_INV(1'h0),
+    .EN_INV(1'h1),
     .INIT(1'hx),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _235_ (
+  ) _0579_ (
     .CLK(\bram_inst.clk_a ),
-    .D(data_reg_1[20]),
-    .EN(1'h1),
-    .Q(\dds_inst.n147 [20]),
+    .D(bram_rfs_data[17]),
+    .EN(_0001_),
+    .Q(\rfs_sch.bram_read_data [17]),
     .SR(1'h0)
   );
   CC_DFF #(
     .CLK_INV(1'h0),
-    .EN_INV(1'h0),
+    .EN_INV(1'h1),
     .INIT(1'hx),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _236_ (
+  ) _0580_ (
     .CLK(\bram_inst.clk_a ),
-    .D(data_reg_1[21]),
-    .EN(1'h1),
-    .Q(\dds_inst.n147 [21]),
+    .D(bram_rfs_data[18]),
+    .EN(_0001_),
+    .Q(\rfs_sch.bram_read_data [18]),
     .SR(1'h0)
   );
   CC_DFF #(
     .CLK_INV(1'h0),
-    .EN_INV(1'h0),
+    .EN_INV(1'h1),
     .INIT(1'hx),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _237_ (
+  ) _0581_ (
     .CLK(\bram_inst.clk_a ),
-    .D(data_reg_1[22]),
-    .EN(1'h1),
-    .Q(\dds_inst.n147 [22]),
+    .D(bram_rfs_data[19]),
+    .EN(_0001_),
+    .Q(\rfs_sch.bram_read_data [19]),
     .SR(1'h0)
   );
   CC_DFF #(
     .CLK_INV(1'h0),
-    .EN_INV(1'h0),
+    .EN_INV(1'h1),
     .INIT(1'hx),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _238_ (
+  ) _0582_ (
     .CLK(\bram_inst.clk_a ),
-    .D(data_reg_1[23]),
-    .EN(1'h1),
-    .Q(\dds_inst.n147 [23]),
+    .D(bram_rfs_data[20]),
+    .EN(_0001_),
+    .Q(\rfs_sch.bram_read_data [20]),
     .SR(1'h0)
   );
   CC_DFF #(
     .CLK_INV(1'h0),
-    .EN_INV(1'h0),
+    .EN_INV(1'h1),
     .INIT(1'hx),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _239_ (
+  ) _0583_ (
     .CLK(\bram_inst.clk_a ),
-    .D(data_reg_1[24]),
-    .EN(1'h1),
-    .Q(\dds_inst.n147 [24]),
+    .D(bram_rfs_data[21]),
+    .EN(_0001_),
+    .Q(\rfs_sch.bram_read_data [21]),
     .SR(1'h0)
   );
   CC_DFF #(
     .CLK_INV(1'h0),
-    .EN_INV(1'h0),
+    .EN_INV(1'h1),
     .INIT(1'hx),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _240_ (
+  ) _0584_ (
     .CLK(\bram_inst.clk_a ),
-    .D(data_reg_1[25]),
-    .EN(1'h1),
-    .Q(\dds_inst.n147 [25]),
+    .D(bram_rfs_data[22]),
+    .EN(_0001_),
+    .Q(\rfs_sch.bram_read_data [22]),
     .SR(1'h0)
   );
   CC_DFF #(
     .CLK_INV(1'h0),
-    .EN_INV(1'h0),
+    .EN_INV(1'h1),
     .INIT(1'hx),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _241_ (
+  ) _0585_ (
     .CLK(\bram_inst.clk_a ),
-    .D(data_reg_1[26]),
-    .EN(1'h1),
-    .Q(\dds_inst.n147 [26]),
+    .D(bram_rfs_data[23]),
+    .EN(_0001_),
+    .Q(\rfs_sch.bram_read_data [23]),
     .SR(1'h0)
   );
   CC_DFF #(
     .CLK_INV(1'h0),
-    .EN_INV(1'h0),
+    .EN_INV(1'h1),
     .INIT(1'hx),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _242_ (
+  ) _0586_ (
     .CLK(\bram_inst.clk_a ),
-    .D(data_reg_1[27]),
-    .EN(1'h1),
-    .Q(\dds_inst.n147 [27]),
+    .D(bram_rfs_data[24]),
+    .EN(_0001_),
+    .Q(\rfs_sch.bram_read_data [24]),
     .SR(1'h0)
   );
   CC_DFF #(
     .CLK_INV(1'h0),
-    .EN_INV(1'h0),
+    .EN_INV(1'h1),
     .INIT(1'hx),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _243_ (
+  ) _0587_ (
     .CLK(\bram_inst.clk_a ),
-    .D(data_reg_1[28]),
-    .EN(1'h1),
-    .Q(\dds_inst.n147 [28]),
+    .D(bram_rfs_data[25]),
+    .EN(_0001_),
+    .Q(\rfs_sch.bram_read_data [25]),
     .SR(1'h0)
   );
   CC_DFF #(
     .CLK_INV(1'h0),
-    .EN_INV(1'h0),
+    .EN_INV(1'h1),
     .INIT(1'hx),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _244_ (
+  ) _0588_ (
     .CLK(\bram_inst.clk_a ),
-    .D(data_reg_1[29]),
-    .EN(1'h1),
-    .Q(\dds_inst.n147 [29]),
+    .D(bram_rfs_data[26]),
+    .EN(_0001_),
+    .Q(\rfs_sch.bram_read_data [26]),
     .SR(1'h0)
   );
   CC_DFF #(
     .CLK_INV(1'h0),
-    .EN_INV(1'h0),
+    .EN_INV(1'h1),
     .INIT(1'hx),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _245_ (
+  ) _0589_ (
     .CLK(\bram_inst.clk_a ),
-    .D(data_reg_1[30]),
-    .EN(1'h1),
-    .Q(\dds_inst.n147 [30]),
+    .D(bram_rfs_data[27]),
+    .EN(_0001_),
+    .Q(\rfs_sch.bram_read_data [27]),
     .SR(1'h0)
   );
   CC_DFF #(
     .CLK_INV(1'h0),
-    .EN_INV(1'h0),
+    .EN_INV(1'h1),
     .INIT(1'hx),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _246_ (
+  ) _0590_ (
     .CLK(\bram_inst.clk_a ),
-    .D(data_reg_1[31]),
-    .EN(1'h1),
-    .Q(\dds_inst.n147 [31]),
+    .D(bram_rfs_data[28]),
+    .EN(_0001_),
+    .Q(\rfs_sch.bram_read_data [28]),
     .SR(1'h0)
   );
   CC_DFF #(
     .CLK_INV(1'h0),
-    .EN_INV(1'h0),
+    .EN_INV(1'h1),
     .INIT(1'hx),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _247_ (
+  ) _0591_ (
     .CLK(\bram_inst.clk_a ),
-    .D(data_reg_0[0]),
-    .EN(1'h1),
-    .Q(\dds_inst.m_reg [0]),
+    .D(bram_rfs_data[29]),
+    .EN(_0001_),
+    .Q(\rfs_sch.bram_read_data [29]),
     .SR(1'h0)
   );
   CC_DFF #(
     .CLK_INV(1'h0),
-    .EN_INV(1'h0),
+    .EN_INV(1'h1),
     .INIT(1'hx),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _248_ (
+  ) _0592_ (
     .CLK(\bram_inst.clk_a ),
-    .D(data_reg_0[1]),
-    .EN(1'h1),
-    .Q(\dds_inst.m_reg [1]),
+    .D(bram_rfs_data[30]),
+    .EN(_0001_),
+    .Q(\rfs_sch.bram_read_data [30]),
     .SR(1'h0)
   );
   CC_DFF #(
     .CLK_INV(1'h0),
-    .EN_INV(1'h0),
+    .EN_INV(1'h1),
     .INIT(1'hx),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _249_ (
+  ) _0593_ (
     .CLK(\bram_inst.clk_a ),
-    .D(data_reg_0[2]),
-    .EN(1'h1),
-    .Q(\dds_inst.m_reg [2]),
+    .D(bram_rfs_data[31]),
+    .EN(_0001_),
+    .Q(\rfs_sch.bram_read_data [31]),
     .SR(1'h0)
   );
   CC_DFF #(
     .CLK_INV(1'h0),
     .EN_INV(1'h0),
-    .INIT(1'hx),
+    .INIT(1'h0),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _250_ (
+  ) _0594_ (
     .CLK(\bram_inst.clk_a ),
-    .D(data_reg_0[3]),
-    .EN(1'h1),
-    .Q(\dds_inst.m_reg [3]),
+    .D(\rfs_sch.n604 [0]),
+    .EN(_0024_),
+    .Q(\cfg_bank.n794 ),
     .SR(1'h0)
   );
   CC_DFF #(
     .CLK_INV(1'h0),
     .EN_INV(1'h0),
-    .INIT(1'hx),
+    .INIT(1'h0),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _251_ (
+  ) _0595_ (
     .CLK(\bram_inst.clk_a ),
-    .D(data_reg_0[4]),
-    .EN(1'h1),
-    .Q(\dds_inst.m_reg [4]),
+    .D(\rfs_sch.n604 [1]),
+    .EN(_0024_),
+    .Q(\cfg_bank.n788 ),
     .SR(1'h0)
   );
   CC_DFF #(
     .CLK_INV(1'h0),
     .EN_INV(1'h0),
-    .INIT(1'hx),
+    .INIT(1'h0),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _252_ (
+  ) _0596_ (
     .CLK(\bram_inst.clk_a ),
-    .D(data_reg_0[5]),
-    .EN(1'h1),
-    .Q(\dds_inst.m_reg [5]),
+    .D(\rfs_sch.n604 [2]),
+    .EN(_0024_),
+    .Q(\cfg_bank.n786 ),
     .SR(1'h0)
   );
   CC_DFF #(
     .CLK_INV(1'h0),
     .EN_INV(1'h0),
-    .INIT(1'hx),
+    .INIT(1'h0),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _253_ (
+  ) _0597_ (
     .CLK(\bram_inst.clk_a ),
-    .D(data_reg_0[6]),
-    .EN(1'h1),
-    .Q(\dds_inst.m_reg [6]),
+    .D(\rfs_sch.n604 [3]),
+    .EN(_0024_),
+    .Q(\cfg_bram.addr_b [3]),
     .SR(1'h0)
   );
   CC_DFF #(
     .CLK_INV(1'h0),
     .EN_INV(1'h0),
-    .INIT(1'hx),
+    .INIT(1'h0),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _254_ (
+  ) _0598_ (
     .CLK(\bram_inst.clk_a ),
-    .D(data_reg_0[7]),
-    .EN(1'h1),
-    .Q(\dds_inst.m_reg [7]),
+    .D(\rfs_sch.n604 [4]),
+    .EN(_0024_),
+    .Q(\cfg_bram.addr_b [4]),
     .SR(1'h0)
   );
   CC_DFF #(
     .CLK_INV(1'h0),
     .EN_INV(1'h0),
-    .INIT(1'hx),
+    .INIT(1'h0),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _255_ (
+  ) _0599_ (
     .CLK(\bram_inst.clk_a ),
-    .D(data_reg_0[8]),
-    .EN(1'h1),
-    .Q(\dds_inst.m_reg [8]),
+    .D(\rfs_sch.n604 [5]),
+    .EN(_0024_),
+    .Q(\rfs_sch.n563 ),
     .SR(1'h0)
   );
   CC_DFF #(
     .CLK_INV(1'h0),
     .EN_INV(1'h0),
-    .INIT(1'hx),
+    .INIT(1'h0),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _256_ (
+  ) _0600_ (
     .CLK(\bram_inst.clk_a ),
-    .D(data_reg_0[9]),
-    .EN(1'h1),
-    .Q(\dds_inst.m_reg [9]),
+    .D(\cfg_bank.n782 [160]),
+    .EN(\cfg_bank.i_en_bank ),
+    .Q(bank_0_reg_2[0]),
     .SR(1'h0)
   );
   CC_DFF #(
     .CLK_INV(1'h0),
     .EN_INV(1'h0),
-    .INIT(1'hx),
+    .INIT(1'h0),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _257_ (
+  ) _0601_ (
     .CLK(\bram_inst.clk_a ),
-    .D(data_reg_0[10]),
-    .EN(1'h1),
-    .Q(\dds_inst.m_reg [10]),
+    .D(\cfg_bank.n782 [161]),
+    .EN(\cfg_bank.i_en_bank ),
+    .Q(bank_0_reg_2[1]),
     .SR(1'h0)
   );
   CC_DFF #(
     .CLK_INV(1'h0),
     .EN_INV(1'h0),
-    .INIT(1'hx),
+    .INIT(1'h0),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _258_ (
+  ) _0602_ (
     .CLK(\bram_inst.clk_a ),
-    .D(data_reg_0[11]),
-    .EN(1'h1),
-    .Q(\dds_inst.m_reg [11]),
+    .D(\cfg_bank.n782 [162]),
+    .EN(\cfg_bank.i_en_bank ),
+    .Q(bank_0_reg_2[2]),
     .SR(1'h0)
   );
   CC_DFF #(
     .CLK_INV(1'h0),
     .EN_INV(1'h0),
-    .INIT(1'hx),
+    .INIT(1'h0),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _259_ (
+  ) _0603_ (
     .CLK(\bram_inst.clk_a ),
-    .D(data_reg_0[12]),
-    .EN(1'h1),
-    .Q(\dds_inst.m_reg [12]),
+    .D(\cfg_bank.n782 [163]),
+    .EN(\cfg_bank.i_en_bank ),
+    .Q(bank_0_reg_2[3]),
     .SR(1'h0)
   );
   CC_DFF #(
     .CLK_INV(1'h0),
     .EN_INV(1'h0),
-    .INIT(1'hx),
+    .INIT(1'h0),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _260_ (
+  ) _0604_ (
     .CLK(\bram_inst.clk_a ),
-    .D(data_reg_0[13]),
-    .EN(1'h1),
-    .Q(\dds_inst.m_reg [13]),
+    .D(\cfg_bank.n782 [164]),
+    .EN(\cfg_bank.i_en_bank ),
+    .Q(bank_0_reg_2[4]),
     .SR(1'h0)
   );
   CC_DFF #(
     .CLK_INV(1'h0),
     .EN_INV(1'h0),
-    .INIT(1'hx),
+    .INIT(1'h0),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _261_ (
+  ) _0605_ (
     .CLK(\bram_inst.clk_a ),
-    .D(data_reg_0[14]),
-    .EN(1'h1),
-    .Q(\dds_inst.m_reg [14]),
+    .D(\cfg_bank.n782 [165]),
+    .EN(\cfg_bank.i_en_bank ),
+    .Q(bank_0_reg_2[5]),
     .SR(1'h0)
   );
   CC_DFF #(
     .CLK_INV(1'h0),
     .EN_INV(1'h0),
-    .INIT(1'hx),
+    .INIT(1'h0),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _262_ (
+  ) _0606_ (
     .CLK(\bram_inst.clk_a ),
-    .D(data_reg_0[15]),
-    .EN(1'h1),
-    .Q(\dds_inst.m_reg [15]),
+    .D(\cfg_bank.n782 [166]),
+    .EN(\cfg_bank.i_en_bank ),
+    .Q(bank_0_reg_2[6]),
     .SR(1'h0)
   );
   CC_DFF #(
     .CLK_INV(1'h0),
     .EN_INV(1'h0),
-    .INIT(1'hx),
+    .INIT(1'h0),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _263_ (
+  ) _0607_ (
     .CLK(\bram_inst.clk_a ),
-    .D(data_reg_0[16]),
-    .EN(1'h1),
-    .Q(\dds_inst.m_reg [16]),
+    .D(\cfg_bank.n782 [167]),
+    .EN(\cfg_bank.i_en_bank ),
+    .Q(bank_0_reg_2[7]),
     .SR(1'h0)
   );
   CC_DFF #(
     .CLK_INV(1'h0),
     .EN_INV(1'h0),
-    .INIT(1'hx),
+    .INIT(1'h0),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _264_ (
+  ) _0608_ (
     .CLK(\bram_inst.clk_a ),
-    .D(data_reg_0[17]),
-    .EN(1'h1),
-    .Q(\dds_inst.m_reg [17]),
+    .D(\cfg_bank.n782 [168]),
+    .EN(\cfg_bank.i_en_bank ),
+    .Q(bank_0_reg_2[8]),
     .SR(1'h0)
   );
   CC_DFF #(
     .CLK_INV(1'h0),
     .EN_INV(1'h0),
-    .INIT(1'hx),
+    .INIT(1'h0),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _265_ (
+  ) _0609_ (
     .CLK(\bram_inst.clk_a ),
-    .D(data_reg_0[18]),
-    .EN(1'h1),
-    .Q(\dds_inst.m_reg [18]),
+    .D(\cfg_bank.n782 [169]),
+    .EN(\cfg_bank.i_en_bank ),
+    .Q(bank_0_reg_2[9]),
     .SR(1'h0)
   );
   CC_DFF #(
     .CLK_INV(1'h0),
     .EN_INV(1'h0),
-    .INIT(1'hx),
+    .INIT(1'h0),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _266_ (
+  ) _0610_ (
     .CLK(\bram_inst.clk_a ),
-    .D(data_reg_0[19]),
-    .EN(1'h1),
-    .Q(\dds_inst.m_reg [19]),
+    .D(\cfg_bank.n782 [170]),
+    .EN(\cfg_bank.i_en_bank ),
+    .Q(bank_0_reg_2[10]),
     .SR(1'h0)
   );
   CC_DFF #(
     .CLK_INV(1'h0),
     .EN_INV(1'h0),
-    .INIT(1'hx),
+    .INIT(1'h0),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _267_ (
+  ) _0611_ (
     .CLK(\bram_inst.clk_a ),
-    .D(data_reg_0[20]),
-    .EN(1'h1),
-    .Q(\dds_inst.m_reg [20]),
+    .D(\cfg_bank.n782 [171]),
+    .EN(\cfg_bank.i_en_bank ),
+    .Q(bank_0_reg_2[11]),
     .SR(1'h0)
   );
   CC_DFF #(
     .CLK_INV(1'h0),
     .EN_INV(1'h0),
-    .INIT(1'hx),
+    .INIT(1'h0),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _268_ (
+  ) _0612_ (
     .CLK(\bram_inst.clk_a ),
-    .D(data_reg_0[21]),
-    .EN(1'h1),
-    .Q(\dds_inst.m_reg [21]),
+    .D(\cfg_bank.n782 [172]),
+    .EN(\cfg_bank.i_en_bank ),
+    .Q(bank_0_reg_2[12]),
     .SR(1'h0)
   );
   CC_DFF #(
     .CLK_INV(1'h0),
     .EN_INV(1'h0),
-    .INIT(1'hx),
+    .INIT(1'h0),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _269_ (
+  ) _0613_ (
     .CLK(\bram_inst.clk_a ),
-    .D(data_reg_0[22]),
-    .EN(1'h1),
-    .Q(\dds_inst.m_reg [22]),
+    .D(\cfg_bank.n782 [173]),
+    .EN(\cfg_bank.i_en_bank ),
+    .Q(bank_0_reg_2[13]),
     .SR(1'h0)
   );
   CC_DFF #(
     .CLK_INV(1'h0),
     .EN_INV(1'h0),
-    .INIT(1'hx),
+    .INIT(1'h0),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _270_ (
+  ) _0614_ (
     .CLK(\bram_inst.clk_a ),
-    .D(data_reg_0[23]),
-    .EN(1'h1),
-    .Q(\dds_inst.m_reg [23]),
+    .D(\cfg_bank.n782 [174]),
+    .EN(\cfg_bank.i_en_bank ),
+    .Q(bank_0_reg_2[14]),
     .SR(1'h0)
   );
   CC_DFF #(
     .CLK_INV(1'h0),
     .EN_INV(1'h0),
-    .INIT(1'hx),
+    .INIT(1'h0),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _271_ (
+  ) _0615_ (
     .CLK(\bram_inst.clk_a ),
-    .D(data_reg_0[24]),
-    .EN(1'h1),
-    .Q(\dds_inst.m_reg [24]),
+    .D(\cfg_bank.n782 [175]),
+    .EN(\cfg_bank.i_en_bank ),
+    .Q(bank_0_reg_2[15]),
     .SR(1'h0)
   );
   CC_DFF #(
     .CLK_INV(1'h0),
     .EN_INV(1'h0),
-    .INIT(1'hx),
+    .INIT(1'h0),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _272_ (
+  ) _0616_ (
     .CLK(\bram_inst.clk_a ),
-    .D(data_reg_0[25]),
-    .EN(1'h1),
-    .Q(\dds_inst.m_reg [25]),
+    .D(\cfg_bank.n782 [192]),
+    .EN(\cfg_bank.i_en_bank ),
+    .Q(bank_0_reg_1[0]),
     .SR(1'h0)
   );
   CC_DFF #(
     .CLK_INV(1'h0),
     .EN_INV(1'h0),
-    .INIT(1'hx),
+    .INIT(1'h0),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _273_ (
+  ) _0617_ (
     .CLK(\bram_inst.clk_a ),
-    .D(data_reg_0[26]),
-    .EN(1'h1),
-    .Q(\dds_inst.m_reg [26]),
+    .D(\cfg_bank.n782 [193]),
+    .EN(\cfg_bank.i_en_bank ),
+    .Q(bank_0_reg_1[1]),
     .SR(1'h0)
   );
   CC_DFF #(
     .CLK_INV(1'h0),
     .EN_INV(1'h0),
-    .INIT(1'hx),
+    .INIT(1'h0),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _274_ (
+  ) _0618_ (
     .CLK(\bram_inst.clk_a ),
-    .D(data_reg_0[27]),
-    .EN(1'h1),
-    .Q(\dds_inst.m_reg [27]),
+    .D(\cfg_bank.n782 [194]),
+    .EN(\cfg_bank.i_en_bank ),
+    .Q(bank_0_reg_1[2]),
     .SR(1'h0)
   );
   CC_DFF #(
     .CLK_INV(1'h0),
     .EN_INV(1'h0),
-    .INIT(1'hx),
+    .INIT(1'h0),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _275_ (
+  ) _0619_ (
     .CLK(\bram_inst.clk_a ),
-    .D(data_reg_0[28]),
-    .EN(1'h1),
-    .Q(\dds_inst.m_reg [28]),
+    .D(\cfg_bank.n782 [195]),
+    .EN(\cfg_bank.i_en_bank ),
+    .Q(bank_0_reg_1[3]),
     .SR(1'h0)
   );
   CC_DFF #(
     .CLK_INV(1'h0),
     .EN_INV(1'h0),
-    .INIT(1'hx),
+    .INIT(1'h0),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _276_ (
+  ) _0620_ (
     .CLK(\bram_inst.clk_a ),
-    .D(data_reg_0[29]),
-    .EN(1'h1),
-    .Q(\dds_inst.m_reg [29]),
+    .D(\cfg_bank.n782 [196]),
+    .EN(\cfg_bank.i_en_bank ),
+    .Q(bank_0_reg_1[4]),
     .SR(1'h0)
   );
   CC_DFF #(
     .CLK_INV(1'h0),
     .EN_INV(1'h0),
-    .INIT(1'hx),
+    .INIT(1'h0),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _277_ (
+  ) _0621_ (
     .CLK(\bram_inst.clk_a ),
-    .D(data_reg_0[30]),
-    .EN(1'h1),
-    .Q(\dds_inst.m_reg [30]),
+    .D(\cfg_bank.n782 [197]),
+    .EN(\cfg_bank.i_en_bank ),
+    .Q(bank_0_reg_1[5]),
     .SR(1'h0)
   );
   CC_DFF #(
     .CLK_INV(1'h0),
     .EN_INV(1'h0),
-    .INIT(1'hx),
+    .INIT(1'h0),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _278_ (
+  ) _0622_ (
     .CLK(\bram_inst.clk_a ),
-    .D(data_reg_0[31]),
-    .EN(1'h1),
-    .Q(\dds_inst.m_reg [31]),
+    .D(\cfg_bank.n782 [198]),
+    .EN(\cfg_bank.i_en_bank ),
+    .Q(bank_0_reg_1[6]),
     .SR(1'h0)
   );
   CC_DFF #(
     .CLK_INV(1'h0),
     .EN_INV(1'h0),
-    .INIT(1'hx),
+    .INIT(1'h0),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _279_ (
+  ) _0623_ (
     .CLK(\bram_inst.clk_a ),
-    .D(data_reg_2[0]),
-    .EN(1'h1),
-    .Q(\dds_inst.n101 [0]),
+    .D(\cfg_bank.n782 [199]),
+    .EN(\cfg_bank.i_en_bank ),
+    .Q(bank_0_reg_1[7]),
     .SR(1'h0)
   );
   CC_DFF #(
     .CLK_INV(1'h0),
     .EN_INV(1'h0),
-    .INIT(1'hx),
+    .INIT(1'h0),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _280_ (
+  ) _0624_ (
     .CLK(\bram_inst.clk_a ),
-    .D(data_reg_2[1]),
-    .EN(1'h1),
-    .Q(\dds_inst.n101 [1]),
+    .D(\cfg_bank.n782 [200]),
+    .EN(\cfg_bank.i_en_bank ),
+    .Q(bank_0_reg_1[8]),
     .SR(1'h0)
   );
   CC_DFF #(
     .CLK_INV(1'h0),
     .EN_INV(1'h0),
-    .INIT(1'hx),
+    .INIT(1'h0),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _281_ (
+  ) _0625_ (
     .CLK(\bram_inst.clk_a ),
-    .D(data_reg_2[2]),
-    .EN(1'h1),
-    .Q(\dds_inst.n101 [2]),
+    .D(\cfg_bank.n782 [201]),
+    .EN(\cfg_bank.i_en_bank ),
+    .Q(bank_0_reg_1[9]),
     .SR(1'h0)
   );
   CC_DFF #(
     .CLK_INV(1'h0),
     .EN_INV(1'h0),
-    .INIT(1'hx),
+    .INIT(1'h0),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _282_ (
+  ) _0626_ (
     .CLK(\bram_inst.clk_a ),
-    .D(data_reg_2[3]),
-    .EN(1'h1),
-    .Q(\dds_inst.n101 [3]),
+    .D(\cfg_bank.n782 [202]),
+    .EN(\cfg_bank.i_en_bank ),
+    .Q(bank_0_reg_1[10]),
     .SR(1'h0)
   );
   CC_DFF #(
     .CLK_INV(1'h0),
     .EN_INV(1'h0),
-    .INIT(1'hx),
+    .INIT(1'h0),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _283_ (
+  ) _0627_ (
     .CLK(\bram_inst.clk_a ),
-    .D(data_reg_2[4]),
-    .EN(1'h1),
-    .Q(\dds_inst.n101 [4]),
+    .D(\cfg_bank.n782 [203]),
+    .EN(\cfg_bank.i_en_bank ),
+    .Q(bank_0_reg_1[11]),
     .SR(1'h0)
   );
   CC_DFF #(
     .CLK_INV(1'h0),
     .EN_INV(1'h0),
-    .INIT(1'hx),
+    .INIT(1'h0),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _284_ (
+  ) _0628_ (
     .CLK(\bram_inst.clk_a ),
-    .D(data_reg_2[5]),
-    .EN(1'h1),
-    .Q(\dds_inst.n101 [5]),
+    .D(\cfg_bank.n782 [204]),
+    .EN(\cfg_bank.i_en_bank ),
+    .Q(bank_0_reg_1[12]),
     .SR(1'h0)
   );
   CC_DFF #(
     .CLK_INV(1'h0),
     .EN_INV(1'h0),
-    .INIT(1'hx),
+    .INIT(1'h0),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _285_ (
+  ) _0629_ (
     .CLK(\bram_inst.clk_a ),
-    .D(data_reg_2[6]),
-    .EN(1'h1),
-    .Q(\dds_inst.n101 [6]),
+    .D(\cfg_bank.n782 [205]),
+    .EN(\cfg_bank.i_en_bank ),
+    .Q(bank_0_reg_1[13]),
     .SR(1'h0)
   );
   CC_DFF #(
     .CLK_INV(1'h0),
     .EN_INV(1'h0),
-    .INIT(1'hx),
+    .INIT(1'h0),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _286_ (
+  ) _0630_ (
     .CLK(\bram_inst.clk_a ),
-    .D(data_reg_2[7]),
-    .EN(1'h1),
-    .Q(\dds_inst.n101 [7]),
+    .D(\cfg_bank.n782 [206]),
+    .EN(\cfg_bank.i_en_bank ),
+    .Q(bank_0_reg_1[14]),
     .SR(1'h0)
   );
   CC_DFF #(
     .CLK_INV(1'h0),
     .EN_INV(1'h0),
-    .INIT(1'hx),
+    .INIT(1'h0),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _287_ (
+  ) _0631_ (
     .CLK(\bram_inst.clk_a ),
-    .D(data_reg_2[8]),
-    .EN(1'h1),
-    .Q(\dds_inst.n103 [0]),
+    .D(\cfg_bank.n782 [207]),
+    .EN(\cfg_bank.i_en_bank ),
+    .Q(bank_0_reg_1[15]),
     .SR(1'h0)
   );
   CC_DFF #(
     .CLK_INV(1'h0),
     .EN_INV(1'h0),
-    .INIT(1'hx),
+    .INIT(1'h0),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _288_ (
+  ) _0632_ (
     .CLK(\bram_inst.clk_a ),
-    .D(data_reg_2[9]),
-    .EN(1'h1),
-    .Q(\dds_inst.n103 [1]),
+    .D(\cfg_bank.n782 [208]),
+    .EN(\cfg_bank.i_en_bank ),
+    .Q(bank_0_reg_1[16]),
     .SR(1'h0)
   );
   CC_DFF #(
     .CLK_INV(1'h0),
     .EN_INV(1'h0),
-    .INIT(1'hx),
+    .INIT(1'h0),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _289_ (
+  ) _0633_ (
     .CLK(\bram_inst.clk_a ),
-    .D(data_reg_2[10]),
-    .EN(1'h1),
-    .Q(\dds_inst.n103 [2]),
+    .D(\cfg_bank.n782 [209]),
+    .EN(\cfg_bank.i_en_bank ),
+    .Q(bank_0_reg_1[17]),
     .SR(1'h0)
   );
   CC_DFF #(
     .CLK_INV(1'h0),
     .EN_INV(1'h0),
-    .INIT(1'hx),
+    .INIT(1'h0),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _290_ (
+  ) _0634_ (
     .CLK(\bram_inst.clk_a ),
-    .D(data_reg_2[11]),
-    .EN(1'h1),
-    .Q(\dds_inst.n103 [3]),
+    .D(\cfg_bank.n782 [210]),
+    .EN(\cfg_bank.i_en_bank ),
+    .Q(bank_0_reg_1[18]),
     .SR(1'h0)
   );
   CC_DFF #(
     .CLK_INV(1'h0),
     .EN_INV(1'h0),
-    .INIT(1'hx),
+    .INIT(1'h0),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _291_ (
+  ) _0635_ (
     .CLK(\bram_inst.clk_a ),
-    .D(data_reg_2[12]),
-    .EN(1'h1),
-    .Q(\dds_inst.n103 [4]),
+    .D(\cfg_bank.n782 [211]),
+    .EN(\cfg_bank.i_en_bank ),
+    .Q(bank_0_reg_1[19]),
     .SR(1'h0)
   );
   CC_DFF #(
     .CLK_INV(1'h0),
     .EN_INV(1'h0),
-    .INIT(1'hx),
+    .INIT(1'h0),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _292_ (
+  ) _0636_ (
     .CLK(\bram_inst.clk_a ),
-    .D(data_reg_2[13]),
-    .EN(1'h1),
-    .Q(\dds_inst.n103 [5]),
+    .D(\cfg_bank.n782 [212]),
+    .EN(\cfg_bank.i_en_bank ),
+    .Q(bank_0_reg_1[20]),
     .SR(1'h0)
   );
   CC_DFF #(
     .CLK_INV(1'h0),
     .EN_INV(1'h0),
-    .INIT(1'hx),
+    .INIT(1'h0),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _293_ (
+  ) _0637_ (
     .CLK(\bram_inst.clk_a ),
-    .D(data_reg_2[14]),
-    .EN(1'h1),
-    .Q(\dds_inst.n103 [6]),
+    .D(\cfg_bank.n782 [213]),
+    .EN(\cfg_bank.i_en_bank ),
+    .Q(bank_0_reg_1[21]),
     .SR(1'h0)
   );
   CC_DFF #(
     .CLK_INV(1'h0),
     .EN_INV(1'h0),
-    .INIT(1'hx),
+    .INIT(1'h0),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _294_ (
+  ) _0638_ (
     .CLK(\bram_inst.clk_a ),
-    .D(data_reg_2[15]),
-    .EN(1'h1),
-    .Q(\dds_inst.n103 [7]),
+    .D(\cfg_bank.n782 [214]),
+    .EN(\cfg_bank.i_en_bank ),
+    .Q(bank_0_reg_1[22]),
     .SR(1'h0)
   );
   CC_DFF #(
     .CLK_INV(1'h0),
     .EN_INV(1'h0),
-    .INIT(1'hx),
+    .INIT(1'h0),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _295_ (
+  ) _0639_ (
     .CLK(\bram_inst.clk_a ),
-    .D(\dds_inst.n106 [0]),
-    .EN(1'h1),
-    .Q(\dds_inst.n144 [0]),
+    .D(\cfg_bank.n782 [215]),
+    .EN(\cfg_bank.i_en_bank ),
+    .Q(bank_0_reg_1[23]),
     .SR(1'h0)
   );
   CC_DFF #(
     .CLK_INV(1'h0),
     .EN_INV(1'h0),
-    .INIT(1'hx),
+    .INIT(1'h0),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _296_ (
+  ) _0640_ (
     .CLK(\bram_inst.clk_a ),
-    .D(\dds_inst.n106 [1]),
-    .EN(1'h1),
-    .Q(\dds_inst.n144 [1]),
+    .D(\cfg_bank.n782 [216]),
+    .EN(\cfg_bank.i_en_bank ),
+    .Q(bank_0_reg_1[24]),
     .SR(1'h0)
   );
   CC_DFF #(
     .CLK_INV(1'h0),
     .EN_INV(1'h0),
-    .INIT(1'hx),
+    .INIT(1'h0),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _297_ (
+  ) _0641_ (
     .CLK(\bram_inst.clk_a ),
-    .D(\dds_inst.n106 [2]),
-    .EN(1'h1),
-    .Q(\dds_inst.n144 [2]),
+    .D(\cfg_bank.n782 [217]),
+    .EN(\cfg_bank.i_en_bank ),
+    .Q(bank_0_reg_1[25]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'h0),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0642_ (
+    .CLK(\bram_inst.clk_a ),
+    .D(\cfg_bank.n782 [218]),
+    .EN(\cfg_bank.i_en_bank ),
+    .Q(bank_0_reg_1[26]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'h0),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0643_ (
+    .CLK(\bram_inst.clk_a ),
+    .D(\cfg_bank.n782 [219]),
+    .EN(\cfg_bank.i_en_bank ),
+    .Q(bank_0_reg_1[27]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'h0),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0644_ (
+    .CLK(\bram_inst.clk_a ),
+    .D(\cfg_bank.n782 [220]),
+    .EN(\cfg_bank.i_en_bank ),
+    .Q(bank_0_reg_1[28]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'h0),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0645_ (
+    .CLK(\bram_inst.clk_a ),
+    .D(\cfg_bank.n782 [221]),
+    .EN(\cfg_bank.i_en_bank ),
+    .Q(bank_0_reg_1[29]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'h0),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0646_ (
+    .CLK(\bram_inst.clk_a ),
+    .D(\cfg_bank.n782 [222]),
+    .EN(\cfg_bank.i_en_bank ),
+    .Q(bank_0_reg_1[30]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'h0),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0647_ (
+    .CLK(\bram_inst.clk_a ),
+    .D(\cfg_bank.n782 [223]),
+    .EN(\cfg_bank.i_en_bank ),
+    .Q(bank_0_reg_1[31]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'h0),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0648_ (
+    .CLK(\bram_inst.clk_a ),
+    .D(\cfg_bank.n782 [224]),
+    .EN(\cfg_bank.i_en_bank ),
+    .Q(bank_0_reg_0[0]),
     .SR(1'h0)
   );
   CC_DFF #(
     .CLK_INV(1'h0),
     .EN_INV(1'h0),
-    .INIT(1'hx),
+    .INIT(1'h0),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _298_ (
+  ) _0649_ (
     .CLK(\bram_inst.clk_a ),
-    .D(\dds_inst.n106 [3]),
-    .EN(1'h1),
-    .Q(\dds_inst.n144 [3]),
+    .D(\cfg_bank.n782 [225]),
+    .EN(\cfg_bank.i_en_bank ),
+    .Q(bank_0_reg_0[1]),
     .SR(1'h0)
   );
   CC_DFF #(
     .CLK_INV(1'h0),
     .EN_INV(1'h0),
-    .INIT(1'hx),
+    .INIT(1'h0),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _299_ (
+  ) _0650_ (
     .CLK(\bram_inst.clk_a ),
-    .D(\dds_inst.n106 [4]),
-    .EN(1'h1),
-    .Q(\dds_inst.n144 [4]),
+    .D(\cfg_bank.n782 [226]),
+    .EN(\cfg_bank.i_en_bank ),
+    .Q(bank_0_reg_0[2]),
     .SR(1'h0)
   );
   CC_DFF #(
     .CLK_INV(1'h0),
     .EN_INV(1'h0),
-    .INIT(1'hx),
+    .INIT(1'h0),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _300_ (
+  ) _0651_ (
     .CLK(\bram_inst.clk_a ),
-    .D(\dds_inst.n106 [5]),
-    .EN(1'h1),
-    .Q(\dds_inst.n144 [5]),
+    .D(\cfg_bank.n782 [227]),
+    .EN(\cfg_bank.i_en_bank ),
+    .Q(bank_0_reg_0[3]),
     .SR(1'h0)
   );
   CC_DFF #(
     .CLK_INV(1'h0),
     .EN_INV(1'h0),
-    .INIT(1'hx),
+    .INIT(1'h0),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _301_ (
+  ) _0652_ (
     .CLK(\bram_inst.clk_a ),
-    .D(\dds_inst.n106 [6]),
-    .EN(1'h1),
-    .Q(\dds_inst.n144 [6]),
+    .D(\cfg_bank.n782 [228]),
+    .EN(\cfg_bank.i_en_bank ),
+    .Q(bank_0_reg_0[4]),
     .SR(1'h0)
   );
   CC_DFF #(
     .CLK_INV(1'h0),
     .EN_INV(1'h0),
-    .INIT(1'hx),
+    .INIT(1'h0),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _302_ (
+  ) _0653_ (
     .CLK(\bram_inst.clk_a ),
-    .D(\dds_inst.n106 [7]),
-    .EN(1'h1),
-    .Q(\dds_inst.n144 [7]),
+    .D(\cfg_bank.n782 [229]),
+    .EN(\cfg_bank.i_en_bank ),
+    .Q(bank_0_reg_0[5]),
     .SR(1'h0)
   );
   CC_DFF #(
     .CLK_INV(1'h0),
     .EN_INV(1'h0),
-    .INIT(1'hx),
+    .INIT(1'h0),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _303_ (
+  ) _0654_ (
     .CLK(\bram_inst.clk_a ),
-    .D(\dds_inst.n106 [8]),
-    .EN(1'h1),
-    .Q(\dds_inst.n144 [8]),
+    .D(\cfg_bank.n782 [230]),
+    .EN(\cfg_bank.i_en_bank ),
+    .Q(bank_0_reg_0[6]),
     .SR(1'h0)
   );
   CC_DFF #(
     .CLK_INV(1'h0),
     .EN_INV(1'h0),
-    .INIT(1'hx),
+    .INIT(1'h0),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _304_ (
+  ) _0655_ (
     .CLK(\bram_inst.clk_a ),
-    .D(\dds_inst.n106 [9]),
-    .EN(1'h1),
-    .Q(\dds_inst.n144 [9]),
+    .D(\cfg_bank.n782 [231]),
+    .EN(\cfg_bank.i_en_bank ),
+    .Q(bank_0_reg_0[7]),
     .SR(1'h0)
   );
   CC_DFF #(
     .CLK_INV(1'h0),
     .EN_INV(1'h0),
-    .INIT(1'hx),
+    .INIT(1'h0),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _305_ (
+  ) _0656_ (
     .CLK(\bram_inst.clk_a ),
-    .D(\dds_inst.n106 [10]),
-    .EN(1'h1),
-    .Q(\dds_inst.n144 [10]),
+    .D(\cfg_bank.n782 [232]),
+    .EN(\cfg_bank.i_en_bank ),
+    .Q(bank_0_reg_0[8]),
     .SR(1'h0)
   );
   CC_DFF #(
     .CLK_INV(1'h0),
     .EN_INV(1'h0),
-    .INIT(1'hx),
+    .INIT(1'h0),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _306_ (
+  ) _0657_ (
     .CLK(\bram_inst.clk_a ),
-    .D(\dds_inst.n106 [11]),
-    .EN(1'h1),
-    .Q(\dds_inst.n144 [11]),
+    .D(\cfg_bank.n782 [233]),
+    .EN(\cfg_bank.i_en_bank ),
+    .Q(bank_0_reg_0[9]),
     .SR(1'h0)
   );
   CC_DFF #(
     .CLK_INV(1'h0),
     .EN_INV(1'h0),
-    .INIT(1'hx),
+    .INIT(1'h0),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _307_ (
+  ) _0658_ (
     .CLK(\bram_inst.clk_a ),
-    .D(\dds_inst.n106 [12]),
-    .EN(1'h1),
-    .Q(\dds_inst.n144 [12]),
+    .D(\cfg_bank.n782 [234]),
+    .EN(\cfg_bank.i_en_bank ),
+    .Q(bank_0_reg_0[10]),
     .SR(1'h0)
   );
   CC_DFF #(
     .CLK_INV(1'h0),
     .EN_INV(1'h0),
-    .INIT(1'hx),
+    .INIT(1'h0),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _308_ (
+  ) _0659_ (
     .CLK(\bram_inst.clk_a ),
-    .D(\dds_inst.n106 [13]),
-    .EN(1'h1),
-    .Q(\dds_inst.n144 [13]),
+    .D(\cfg_bank.n782 [235]),
+    .EN(\cfg_bank.i_en_bank ),
+    .Q(bank_0_reg_0[11]),
     .SR(1'h0)
   );
   CC_DFF #(
     .CLK_INV(1'h0),
     .EN_INV(1'h0),
-    .INIT(1'hx),
+    .INIT(1'h0),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _309_ (
+  ) _0660_ (
     .CLK(\bram_inst.clk_a ),
-    .D(\dds_inst.n106 [14]),
-    .EN(1'h1),
-    .Q(\dds_inst.n144 [14]),
+    .D(\cfg_bank.n782 [236]),
+    .EN(\cfg_bank.i_en_bank ),
+    .Q(bank_0_reg_0[12]),
     .SR(1'h0)
   );
   CC_DFF #(
     .CLK_INV(1'h0),
     .EN_INV(1'h0),
-    .INIT(1'hx),
+    .INIT(1'h0),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _310_ (
+  ) _0661_ (
     .CLK(\bram_inst.clk_a ),
-    .D(\dds_inst.n106 [15]),
-    .EN(1'h1),
-    .Q(\dds_inst.n144 [15]),
+    .D(\cfg_bank.n782 [237]),
+    .EN(\cfg_bank.i_en_bank ),
+    .Q(bank_0_reg_0[13]),
     .SR(1'h0)
   );
   CC_DFF #(
     .CLK_INV(1'h0),
     .EN_INV(1'h0),
-    .INIT(1'hx),
+    .INIT(1'h0),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _311_ (
+  ) _0662_ (
     .CLK(\bram_inst.clk_a ),
-    .D(\dds_inst.n106 [16]),
-    .EN(1'h1),
-    .Q(\dds_inst.n144 [16]),
+    .D(\cfg_bank.n782 [238]),
+    .EN(\cfg_bank.i_en_bank ),
+    .Q(bank_0_reg_0[14]),
     .SR(1'h0)
   );
   CC_DFF #(
     .CLK_INV(1'h0),
     .EN_INV(1'h0),
-    .INIT(1'hx),
+    .INIT(1'h0),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _312_ (
+  ) _0663_ (
     .CLK(\bram_inst.clk_a ),
-    .D(\dds_inst.n106 [17]),
-    .EN(1'h1),
-    .Q(\dds_inst.n144 [17]),
+    .D(\cfg_bank.n782 [239]),
+    .EN(\cfg_bank.i_en_bank ),
+    .Q(bank_0_reg_0[15]),
     .SR(1'h0)
   );
   CC_DFF #(
     .CLK_INV(1'h0),
     .EN_INV(1'h0),
-    .INIT(1'hx),
+    .INIT(1'h0),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _313_ (
+  ) _0664_ (
     .CLK(\bram_inst.clk_a ),
-    .D(\dds_inst.n106 [18]),
-    .EN(1'h1),
-    .Q(\dds_inst.n144 [18]),
+    .D(\cfg_bank.n782 [240]),
+    .EN(\cfg_bank.i_en_bank ),
+    .Q(bank_0_reg_0[16]),
     .SR(1'h0)
   );
   CC_DFF #(
     .CLK_INV(1'h0),
     .EN_INV(1'h0),
-    .INIT(1'hx),
+    .INIT(1'h0),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _314_ (
+  ) _0665_ (
     .CLK(\bram_inst.clk_a ),
-    .D(\dds_inst.n106 [19]),
-    .EN(1'h1),
-    .Q(\dds_inst.n144 [19]),
+    .D(\cfg_bank.n782 [241]),
+    .EN(\cfg_bank.i_en_bank ),
+    .Q(bank_0_reg_0[17]),
     .SR(1'h0)
   );
   CC_DFF #(
     .CLK_INV(1'h0),
     .EN_INV(1'h0),
-    .INIT(1'hx),
+    .INIT(1'h0),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _315_ (
+  ) _0666_ (
     .CLK(\bram_inst.clk_a ),
-    .D(\dds_inst.n106 [20]),
-    .EN(1'h1),
-    .Q(\dds_inst.n144 [20]),
+    .D(\cfg_bank.n782 [242]),
+    .EN(\cfg_bank.i_en_bank ),
+    .Q(bank_0_reg_0[18]),
     .SR(1'h0)
   );
   CC_DFF #(
     .CLK_INV(1'h0),
     .EN_INV(1'h0),
-    .INIT(1'hx),
+    .INIT(1'h0),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _316_ (
+  ) _0667_ (
     .CLK(\bram_inst.clk_a ),
-    .D(\dds_inst.n106 [21]),
-    .EN(1'h1),
-    .Q(\dds_inst.n144 [21]),
+    .D(\cfg_bank.n782 [243]),
+    .EN(\cfg_bank.i_en_bank ),
+    .Q(bank_0_reg_0[19]),
     .SR(1'h0)
   );
   CC_DFF #(
     .CLK_INV(1'h0),
     .EN_INV(1'h0),
-    .INIT(1'hx),
+    .INIT(1'h0),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _317_ (
+  ) _0668_ (
     .CLK(\bram_inst.clk_a ),
-    .D(\dds_inst.n106 [22]),
-    .EN(1'h1),
-    .Q(\dds_inst.n144 [22]),
+    .D(\cfg_bank.n782 [244]),
+    .EN(\cfg_bank.i_en_bank ),
+    .Q(bank_0_reg_0[20]),
     .SR(1'h0)
   );
   CC_DFF #(
     .CLK_INV(1'h0),
     .EN_INV(1'h0),
-    .INIT(1'hx),
+    .INIT(1'h0),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _318_ (
+  ) _0669_ (
     .CLK(\bram_inst.clk_a ),
-    .D(\dds_inst.n106 [23]),
-    .EN(1'h1),
-    .Q(\dds_inst.n144 [23]),
+    .D(\cfg_bank.n782 [245]),
+    .EN(\cfg_bank.i_en_bank ),
+    .Q(bank_0_reg_0[21]),
     .SR(1'h0)
   );
   CC_DFF #(
     .CLK_INV(1'h0),
     .EN_INV(1'h0),
-    .INIT(1'hx),
+    .INIT(1'h0),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _319_ (
+  ) _0670_ (
     .CLK(\bram_inst.clk_a ),
-    .D(\dds_inst.n106 [24]),
-    .EN(1'h1),
-    .Q(\dds_inst.n144 [24]),
+    .D(\cfg_bank.n782 [246]),
+    .EN(\cfg_bank.i_en_bank ),
+    .Q(bank_0_reg_0[22]),
     .SR(1'h0)
   );
   CC_DFF #(
     .CLK_INV(1'h0),
     .EN_INV(1'h0),
-    .INIT(1'hx),
+    .INIT(1'h0),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _320_ (
+  ) _0671_ (
     .CLK(\bram_inst.clk_a ),
-    .D(\dds_inst.n106 [25]),
-    .EN(1'h1),
-    .Q(\dds_inst.n144 [25]),
+    .D(\cfg_bank.n782 [247]),
+    .EN(\cfg_bank.i_en_bank ),
+    .Q(bank_0_reg_0[23]),
     .SR(1'h0)
   );
   CC_DFF #(
     .CLK_INV(1'h0),
     .EN_INV(1'h0),
-    .INIT(1'hx),
+    .INIT(1'h0),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _321_ (
+  ) _0672_ (
     .CLK(\bram_inst.clk_a ),
-    .D(\dds_inst.n106 [26]),
-    .EN(1'h1),
-    .Q(\dds_inst.n144 [26]),
+    .D(\cfg_bank.n782 [248]),
+    .EN(\cfg_bank.i_en_bank ),
+    .Q(bank_0_reg_0[24]),
     .SR(1'h0)
   );
   CC_DFF #(
     .CLK_INV(1'h0),
     .EN_INV(1'h0),
-    .INIT(1'hx),
+    .INIT(1'h0),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _322_ (
+  ) _0673_ (
     .CLK(\bram_inst.clk_a ),
-    .D(\dds_inst.n102 [8]),
-    .EN(1'h1),
-    .Q(\dds_inst.n143 [8]),
+    .D(\cfg_bank.n782 [249]),
+    .EN(\cfg_bank.i_en_bank ),
+    .Q(bank_0_reg_0[25]),
     .SR(1'h0)
   );
   CC_DFF #(
     .CLK_INV(1'h0),
     .EN_INV(1'h0),
-    .INIT(1'hx),
+    .INIT(1'h0),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _323_ (
+  ) _0674_ (
     .CLK(\bram_inst.clk_a ),
-    .D(\dds_inst.n102 [9]),
-    .EN(1'h1),
-    .Q(\dds_inst.n143 [9]),
+    .D(\cfg_bank.n782 [250]),
+    .EN(\cfg_bank.i_en_bank ),
+    .Q(bank_0_reg_0[26]),
     .SR(1'h0)
   );
   CC_DFF #(
     .CLK_INV(1'h0),
     .EN_INV(1'h0),
-    .INIT(1'hx),
+    .INIT(1'h0),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _324_ (
+  ) _0675_ (
     .CLK(\bram_inst.clk_a ),
-    .D(\dds_inst.n102 [10]),
-    .EN(1'h1),
-    .Q(\dds_inst.n143 [10]),
+    .D(\cfg_bank.n782 [251]),
+    .EN(\cfg_bank.i_en_bank ),
+    .Q(bank_0_reg_0[27]),
     .SR(1'h0)
   );
   CC_DFF #(
     .CLK_INV(1'h0),
     .EN_INV(1'h0),
-    .INIT(1'hx),
+    .INIT(1'h0),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _325_ (
+  ) _0676_ (
     .CLK(\bram_inst.clk_a ),
-    .D(\dds_inst.n102 [11]),
-    .EN(1'h1),
-    .Q(\dds_inst.n143 [11]),
+    .D(\cfg_bank.n782 [252]),
+    .EN(\cfg_bank.i_en_bank ),
+    .Q(bank_0_reg_0[28]),
     .SR(1'h0)
   );
   CC_DFF #(
     .CLK_INV(1'h0),
     .EN_INV(1'h0),
-    .INIT(1'hx),
+    .INIT(1'h0),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _326_ (
+  ) _0677_ (
     .CLK(\bram_inst.clk_a ),
-    .D(\dds_inst.n102 [12]),
-    .EN(1'h1),
-    .Q(\dds_inst.n143 [12]),
+    .D(\cfg_bank.n782 [253]),
+    .EN(\cfg_bank.i_en_bank ),
+    .Q(bank_0_reg_0[29]),
     .SR(1'h0)
   );
   CC_DFF #(
     .CLK_INV(1'h0),
     .EN_INV(1'h0),
-    .INIT(1'hx),
+    .INIT(1'h0),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _327_ (
+  ) _0678_ (
     .CLK(\bram_inst.clk_a ),
-    .D(\dds_inst.n102 [13]),
-    .EN(1'h1),
-    .Q(\dds_inst.n143 [13]),
+    .D(\cfg_bank.n782 [254]),
+    .EN(\cfg_bank.i_en_bank ),
+    .Q(bank_0_reg_0[30]),
     .SR(1'h0)
   );
   CC_DFF #(
     .CLK_INV(1'h0),
     .EN_INV(1'h0),
-    .INIT(1'hx),
+    .INIT(1'h0),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _328_ (
+  ) _0679_ (
     .CLK(\bram_inst.clk_a ),
-    .D(\dds_inst.n102 [14]),
-    .EN(1'h1),
-    .Q(\dds_inst.n143 [14]),
+    .D(\cfg_bank.n782 [255]),
+    .EN(\cfg_bank.i_en_bank ),
+    .Q(bank_0_reg_0[31]),
     .SR(1'h0)
   );
   CC_DFF #(
     .CLK_INV(1'h0),
     .EN_INV(1'h0),
-    .INIT(1'hx),
+    .INIT(1'h0),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _329_ (
+  ) _0680_ (
     .CLK(\bram_inst.clk_a ),
-    .D(\dds_inst.n102 [15]),
-    .EN(1'h1),
-    .Q(\dds_inst.n143 [15]),
+    .D(\cfg_bank.i_data [0]),
+    .EN(\cfg_bank.n825 ),
+    .Q(\cfg_bank.n782 [224]),
     .SR(1'h0)
   );
   CC_DFF #(
     .CLK_INV(1'h0),
     .EN_INV(1'h0),
-    .INIT(1'hx),
+    .INIT(1'h0),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _330_ (
+  ) _0681_ (
     .CLK(\bram_inst.clk_a ),
-    .D(\dds_inst.n102 [16]),
-    .EN(1'h1),
-    .Q(\dds_inst.n143 [16]),
+    .D(\cfg_bank.i_data [1]),
+    .EN(\cfg_bank.n825 ),
+    .Q(\cfg_bank.n782 [225]),
     .SR(1'h0)
   );
   CC_DFF #(
     .CLK_INV(1'h0),
     .EN_INV(1'h0),
-    .INIT(1'hx),
+    .INIT(1'h0),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _331_ (
+  ) _0682_ (
     .CLK(\bram_inst.clk_a ),
-    .D(\dds_inst.n102 [17]),
-    .EN(1'h1),
-    .Q(\dds_inst.n143 [17]),
+    .D(\cfg_bank.i_data [2]),
+    .EN(\cfg_bank.n825 ),
+    .Q(\cfg_bank.n782 [226]),
     .SR(1'h0)
   );
   CC_DFF #(
     .CLK_INV(1'h0),
     .EN_INV(1'h0),
-    .INIT(1'hx),
+    .INIT(1'h0),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _332_ (
+  ) _0683_ (
     .CLK(\bram_inst.clk_a ),
-    .D(\dds_inst.n102 [18]),
-    .EN(1'h1),
-    .Q(\dds_inst.n143 [18]),
+    .D(\cfg_bank.i_data [3]),
+    .EN(\cfg_bank.n825 ),
+    .Q(\cfg_bank.n782 [227]),
     .SR(1'h0)
   );
   CC_DFF #(
     .CLK_INV(1'h0),
     .EN_INV(1'h0),
-    .INIT(1'hx),
+    .INIT(1'h0),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _333_ (
+  ) _0684_ (
     .CLK(\bram_inst.clk_a ),
-    .D(\dds_inst.n102 [19]),
-    .EN(1'h1),
-    .Q(\dds_inst.n143 [19]),
+    .D(\cfg_bank.i_data [4]),
+    .EN(\cfg_bank.n825 ),
+    .Q(\cfg_bank.n782 [228]),
     .SR(1'h0)
   );
   CC_DFF #(
     .CLK_INV(1'h0),
     .EN_INV(1'h0),
-    .INIT(1'hx),
+    .INIT(1'h0),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _334_ (
+  ) _0685_ (
     .CLK(\bram_inst.clk_a ),
-    .D(\dds_inst.n102 [20]),
-    .EN(1'h1),
-    .Q(\dds_inst.n143 [20]),
+    .D(\cfg_bank.i_data [5]),
+    .EN(\cfg_bank.n825 ),
+    .Q(\cfg_bank.n782 [229]),
     .SR(1'h0)
   );
   CC_DFF #(
     .CLK_INV(1'h0),
     .EN_INV(1'h0),
-    .INIT(1'hx),
+    .INIT(1'h0),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _335_ (
+  ) _0686_ (
     .CLK(\bram_inst.clk_a ),
-    .D(\dds_inst.n102 [21]),
-    .EN(1'h1),
-    .Q(\dds_inst.n143 [21]),
+    .D(\cfg_bank.i_data [6]),
+    .EN(\cfg_bank.n825 ),
+    .Q(\cfg_bank.n782 [230]),
     .SR(1'h0)
   );
   CC_DFF #(
     .CLK_INV(1'h0),
     .EN_INV(1'h0),
-    .INIT(1'hx),
+    .INIT(1'h0),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _336_ (
+  ) _0687_ (
     .CLK(\bram_inst.clk_a ),
-    .D(\dds_inst.n102 [22]),
-    .EN(1'h1),
-    .Q(\dds_inst.n143 [22]),
+    .D(\cfg_bank.i_data [7]),
+    .EN(\cfg_bank.n825 ),
+    .Q(\cfg_bank.n782 [231]),
     .SR(1'h0)
   );
   CC_DFF #(
     .CLK_INV(1'h0),
     .EN_INV(1'h0),
-    .INIT(1'hx),
+    .INIT(1'h0),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _337_ (
+  ) _0688_ (
     .CLK(\bram_inst.clk_a ),
-    .D(\dds_inst.n102 [23]),
-    .EN(1'h1),
-    .Q(\dds_inst.n143 [23]),
+    .D(\cfg_bank.i_data [8]),
+    .EN(\cfg_bank.n825 ),
+    .Q(\cfg_bank.n782 [232]),
     .SR(1'h0)
   );
   CC_DFF #(
     .CLK_INV(1'h0),
     .EN_INV(1'h0),
-    .INIT(1'hx),
+    .INIT(1'h0),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _338_ (
+  ) _0689_ (
     .CLK(\bram_inst.clk_a ),
-    .D(\dds_inst.n102 [24]),
-    .EN(1'h1),
-    .Q(\dds_inst.n143 [24]),
+    .D(\cfg_bank.i_data [9]),
+    .EN(\cfg_bank.n825 ),
+    .Q(\cfg_bank.n782 [233]),
     .SR(1'h0)
   );
   CC_DFF #(
     .CLK_INV(1'h0),
     .EN_INV(1'h0),
-    .INIT(1'hx),
+    .INIT(1'h0),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _339_ (
+  ) _0690_ (
     .CLK(\bram_inst.clk_a ),
-    .D(\dds_inst.n102 [25]),
-    .EN(1'h1),
-    .Q(\dds_inst.n143 [25]),
+    .D(\cfg_bank.i_data [10]),
+    .EN(\cfg_bank.n825 ),
+    .Q(\cfg_bank.n782 [234]),
     .SR(1'h0)
   );
   CC_DFF #(
     .CLK_INV(1'h0),
     .EN_INV(1'h0),
-    .INIT(1'hx),
+    .INIT(1'h0),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _340_ (
+  ) _0691_ (
     .CLK(\bram_inst.clk_a ),
-    .D(\dds_inst.n102 [26]),
-    .EN(1'h1),
-    .Q(\dds_inst.n143 [26]),
+    .D(\cfg_bank.i_data [11]),
+    .EN(\cfg_bank.n825 ),
+    .Q(\cfg_bank.n782 [235]),
     .SR(1'h0)
   );
   CC_DFF #(
     .CLK_INV(1'h0),
     .EN_INV(1'h0),
-    .INIT(1'hx),
+    .INIT(1'h0),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _341_ (
+  ) _0692_ (
     .CLK(\bram_inst.clk_a ),
-    .D(\dds_inst.n102 [27]),
-    .EN(1'h1),
-    .Q(\dds_inst.n143 [27]),
+    .D(\cfg_bank.i_data [12]),
+    .EN(\cfg_bank.n825 ),
+    .Q(\cfg_bank.n782 [236]),
     .SR(1'h0)
   );
   CC_DFF #(
     .CLK_INV(1'h0),
     .EN_INV(1'h0),
-    .INIT(1'hx),
+    .INIT(1'h0),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _342_ (
+  ) _0693_ (
     .CLK(\bram_inst.clk_a ),
-    .D(\dds_inst.n102 [28]),
-    .EN(1'h1),
-    .Q(\dds_inst.n143 [28]),
+    .D(\cfg_bank.i_data [13]),
+    .EN(\cfg_bank.n825 ),
+    .Q(\cfg_bank.n782 [237]),
     .SR(1'h0)
   );
   CC_DFF #(
     .CLK_INV(1'h0),
     .EN_INV(1'h0),
-    .INIT(1'hx),
+    .INIT(1'h0),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _343_ (
+  ) _0694_ (
     .CLK(\bram_inst.clk_a ),
-    .D(\dds_inst.n102 [29]),
-    .EN(1'h1),
-    .Q(\dds_inst.n143 [29]),
+    .D(\cfg_bank.i_data [14]),
+    .EN(\cfg_bank.n825 ),
+    .Q(\cfg_bank.n782 [238]),
     .SR(1'h0)
   );
   CC_DFF #(
     .CLK_INV(1'h0),
     .EN_INV(1'h0),
-    .INIT(1'hx),
+    .INIT(1'h0),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _344_ (
+  ) _0695_ (
     .CLK(\bram_inst.clk_a ),
-    .D(\dds_inst.n90 [0]),
-    .EN(1'h1),
-    .Q(\dds_inst.interp_hi_prod [0]),
+    .D(\cfg_bank.i_data [15]),
+    .EN(\cfg_bank.n825 ),
+    .Q(\cfg_bank.n782 [239]),
     .SR(1'h0)
   );
   CC_DFF #(
     .CLK_INV(1'h0),
     .EN_INV(1'h0),
-    .INIT(1'hx),
+    .INIT(1'h0),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _345_ (
+  ) _0696_ (
     .CLK(\bram_inst.clk_a ),
-    .D(\dds_inst.n90 [1]),
-    .EN(1'h1),
-    .Q(\dds_inst.interp_hi_prod [1]),
+    .D(\cfg_bank.i_data [16]),
+    .EN(\cfg_bank.n825 ),
+    .Q(\cfg_bank.n782 [240]),
     .SR(1'h0)
   );
   CC_DFF #(
     .CLK_INV(1'h0),
     .EN_INV(1'h0),
-    .INIT(1'hx),
+    .INIT(1'h0),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _346_ (
+  ) _0697_ (
     .CLK(\bram_inst.clk_a ),
-    .D(\dds_inst.n90 [2]),
-    .EN(1'h1),
-    .Q(\dds_inst.interp_hi_prod [2]),
+    .D(\cfg_bank.i_data [17]),
+    .EN(\cfg_bank.n825 ),
+    .Q(\cfg_bank.n782 [241]),
     .SR(1'h0)
   );
   CC_DFF #(
     .CLK_INV(1'h0),
     .EN_INV(1'h0),
-    .INIT(1'hx),
+    .INIT(1'h0),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _347_ (
+  ) _0698_ (
     .CLK(\bram_inst.clk_a ),
-    .D(\dds_inst.n90 [3]),
-    .EN(1'h1),
-    .Q(\dds_inst.interp_hi_prod [3]),
+    .D(\cfg_bank.i_data [18]),
+    .EN(\cfg_bank.n825 ),
+    .Q(\cfg_bank.n782 [242]),
     .SR(1'h0)
   );
   CC_DFF #(
     .CLK_INV(1'h0),
     .EN_INV(1'h0),
-    .INIT(1'hx),
+    .INIT(1'h0),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _348_ (
+  ) _0699_ (
     .CLK(\bram_inst.clk_a ),
-    .D(\dds_inst.n90 [4]),
-    .EN(1'h1),
-    .Q(\dds_inst.interp_hi_prod [4]),
+    .D(\cfg_bank.i_data [19]),
+    .EN(\cfg_bank.n825 ),
+    .Q(\cfg_bank.n782 [243]),
     .SR(1'h0)
   );
   CC_DFF #(
     .CLK_INV(1'h0),
     .EN_INV(1'h0),
-    .INIT(1'hx),
+    .INIT(1'h0),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _349_ (
+  ) _0700_ (
     .CLK(\bram_inst.clk_a ),
-    .D(\dds_inst.n90 [5]),
-    .EN(1'h1),
-    .Q(\dds_inst.interp_hi_prod [5]),
+    .D(\cfg_bank.i_data [20]),
+    .EN(\cfg_bank.n825 ),
+    .Q(\cfg_bank.n782 [244]),
     .SR(1'h0)
   );
   CC_DFF #(
     .CLK_INV(1'h0),
     .EN_INV(1'h0),
-    .INIT(1'hx),
+    .INIT(1'h0),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _350_ (
+  ) _0701_ (
     .CLK(\bram_inst.clk_a ),
-    .D(\dds_inst.n90 [6]),
-    .EN(1'h1),
-    .Q(\dds_inst.interp_hi_prod [6]),
+    .D(\cfg_bank.i_data [21]),
+    .EN(\cfg_bank.n825 ),
+    .Q(\cfg_bank.n782 [245]),
     .SR(1'h0)
   );
   CC_DFF #(
     .CLK_INV(1'h0),
     .EN_INV(1'h0),
-    .INIT(1'hx),
+    .INIT(1'h0),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _351_ (
+  ) _0702_ (
     .CLK(\bram_inst.clk_a ),
-    .D(\dds_inst.n90 [7]),
-    .EN(1'h1),
-    .Q(\dds_inst.interp_hi_prod [7]),
+    .D(\cfg_bank.i_data [22]),
+    .EN(\cfg_bank.n825 ),
+    .Q(\cfg_bank.n782 [246]),
     .SR(1'h0)
   );
   CC_DFF #(
     .CLK_INV(1'h0),
     .EN_INV(1'h0),
-    .INIT(1'hx),
+    .INIT(1'h0),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _352_ (
+  ) _0703_ (
     .CLK(\bram_inst.clk_a ),
-    .D(\dds_inst.n90 [8]),
-    .EN(1'h1),
-    .Q(\dds_inst.interp_hi_prod [8]),
+    .D(\cfg_bank.i_data [23]),
+    .EN(\cfg_bank.n825 ),
+    .Q(\cfg_bank.n782 [247]),
     .SR(1'h0)
   );
   CC_DFF #(
     .CLK_INV(1'h0),
     .EN_INV(1'h0),
-    .INIT(1'hx),
+    .INIT(1'h0),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _353_ (
+  ) _0704_ (
     .CLK(\bram_inst.clk_a ),
-    .D(\dds_inst.n90 [9]),
-    .EN(1'h1),
-    .Q(\dds_inst.interp_hi_prod [9]),
+    .D(\cfg_bank.i_data [24]),
+    .EN(\cfg_bank.n825 ),
+    .Q(\cfg_bank.n782 [248]),
     .SR(1'h0)
   );
   CC_DFF #(
     .CLK_INV(1'h0),
     .EN_INV(1'h0),
-    .INIT(1'hx),
+    .INIT(1'h0),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _354_ (
+  ) _0705_ (
     .CLK(\bram_inst.clk_a ),
-    .D(\dds_inst.n90 [10]),
-    .EN(1'h1),
-    .Q(\dds_inst.interp_hi_prod [10]),
+    .D(\cfg_bank.i_data [25]),
+    .EN(\cfg_bank.n825 ),
+    .Q(\cfg_bank.n782 [249]),
     .SR(1'h0)
   );
   CC_DFF #(
     .CLK_INV(1'h0),
     .EN_INV(1'h0),
-    .INIT(1'hx),
+    .INIT(1'h0),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _355_ (
+  ) _0706_ (
     .CLK(\bram_inst.clk_a ),
-    .D(\dds_inst.n90 [11]),
-    .EN(1'h1),
-    .Q(\dds_inst.interp_hi_prod [11]),
+    .D(\cfg_bank.i_data [26]),
+    .EN(\cfg_bank.n825 ),
+    .Q(\cfg_bank.n782 [250]),
     .SR(1'h0)
   );
   CC_DFF #(
     .CLK_INV(1'h0),
     .EN_INV(1'h0),
-    .INIT(1'hx),
+    .INIT(1'h0),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _356_ (
+  ) _0707_ (
     .CLK(\bram_inst.clk_a ),
-    .D(\dds_inst.n90 [12]),
-    .EN(1'h1),
-    .Q(\dds_inst.interp_hi_prod [12]),
+    .D(\cfg_bank.i_data [27]),
+    .EN(\cfg_bank.n825 ),
+    .Q(\cfg_bank.n782 [251]),
     .SR(1'h0)
   );
   CC_DFF #(
     .CLK_INV(1'h0),
     .EN_INV(1'h0),
-    .INIT(1'hx),
+    .INIT(1'h0),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _357_ (
+  ) _0708_ (
     .CLK(\bram_inst.clk_a ),
-    .D(\dds_inst.n90 [13]),
-    .EN(1'h1),
-    .Q(\dds_inst.interp_hi_prod [13]),
+    .D(\cfg_bank.i_data [28]),
+    .EN(\cfg_bank.n825 ),
+    .Q(\cfg_bank.n782 [252]),
     .SR(1'h0)
   );
   CC_DFF #(
     .CLK_INV(1'h0),
     .EN_INV(1'h0),
-    .INIT(1'hx),
+    .INIT(1'h0),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _358_ (
+  ) _0709_ (
     .CLK(\bram_inst.clk_a ),
-    .D(\dds_inst.n90 [14]),
-    .EN(1'h1),
-    .Q(\dds_inst.interp_hi_prod [14]),
+    .D(\cfg_bank.i_data [29]),
+    .EN(\cfg_bank.n825 ),
+    .Q(\cfg_bank.n782 [253]),
     .SR(1'h0)
   );
   CC_DFF #(
     .CLK_INV(1'h0),
     .EN_INV(1'h0),
-    .INIT(1'hx),
+    .INIT(1'h0),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _359_ (
+  ) _0710_ (
     .CLK(\bram_inst.clk_a ),
-    .D(\dds_inst.n90 [15]),
-    .EN(1'h1),
-    .Q(\dds_inst.interp_hi_prod [15]),
+    .D(\cfg_bank.i_data [30]),
+    .EN(\cfg_bank.n825 ),
+    .Q(\cfg_bank.n782 [254]),
     .SR(1'h0)
   );
   CC_DFF #(
     .CLK_INV(1'h0),
     .EN_INV(1'h0),
-    .INIT(1'hx),
+    .INIT(1'h0),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _360_ (
+  ) _0711_ (
     .CLK(\bram_inst.clk_a ),
-    .D(\dds_inst.n90 [16]),
-    .EN(1'h1),
-    .Q(\dds_inst.interp_hi_prod [16]),
+    .D(\cfg_bank.i_data [31]),
+    .EN(\cfg_bank.n825 ),
+    .Q(\cfg_bank.n782 [255]),
     .SR(1'h0)
   );
   CC_DFF #(
     .CLK_INV(1'h0),
     .EN_INV(1'h0),
-    .INIT(1'hx),
+    .INIT(1'h0),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _361_ (
+  ) _0712_ (
     .CLK(\bram_inst.clk_a ),
-    .D(\dds_inst.n90 [17]),
-    .EN(1'h1),
-    .Q(\dds_inst.interp_hi_prod [17]),
+    .D(\cfg_bank.i_data [0]),
+    .EN(\cfg_bank.n822 ),
+    .Q(\cfg_bank.n782 [192]),
     .SR(1'h0)
   );
   CC_DFF #(
     .CLK_INV(1'h0),
     .EN_INV(1'h0),
-    .INIT(1'hx),
+    .INIT(1'h0),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _362_ (
+  ) _0713_ (
     .CLK(\bram_inst.clk_a ),
-    .D(\dds_inst.n90 [18]),
-    .EN(1'h1),
-    .Q(\dds_inst.interp_hi_prod [18]),
+    .D(\cfg_bank.i_data [1]),
+    .EN(\cfg_bank.n822 ),
+    .Q(\cfg_bank.n782 [193]),
     .SR(1'h0)
   );
   CC_DFF #(
     .CLK_INV(1'h0),
     .EN_INV(1'h0),
-    .INIT(1'hx),
+    .INIT(1'h0),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _363_ (
+  ) _0714_ (
     .CLK(\bram_inst.clk_a ),
-    .D(\dds_inst.n84 [8]),
-    .EN(1'h1),
-    .Q(\dds_inst.interp_lo_prod [8]),
+    .D(\cfg_bank.i_data [2]),
+    .EN(\cfg_bank.n822 ),
+    .Q(\cfg_bank.n782 [194]),
     .SR(1'h0)
   );
   CC_DFF #(
     .CLK_INV(1'h0),
     .EN_INV(1'h0),
-    .INIT(1'hx),
+    .INIT(1'h0),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _364_ (
+  ) _0715_ (
     .CLK(\bram_inst.clk_a ),
-    .D(\dds_inst.n84 [9]),
-    .EN(1'h1),
-    .Q(\dds_inst.interp_lo_prod [9]),
+    .D(\cfg_bank.i_data [3]),
+    .EN(\cfg_bank.n822 ),
+    .Q(\cfg_bank.n782 [195]),
     .SR(1'h0)
   );
   CC_DFF #(
     .CLK_INV(1'h0),
     .EN_INV(1'h0),
-    .INIT(1'hx),
+    .INIT(1'h0),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _365_ (
+  ) _0716_ (
     .CLK(\bram_inst.clk_a ),
-    .D(\dds_inst.n84 [10]),
-    .EN(1'h1),
-    .Q(\dds_inst.interp_lo_prod [10]),
+    .D(\cfg_bank.i_data [4]),
+    .EN(\cfg_bank.n822 ),
+    .Q(\cfg_bank.n782 [196]),
     .SR(1'h0)
   );
   CC_DFF #(
     .CLK_INV(1'h0),
     .EN_INV(1'h0),
-    .INIT(1'hx),
+    .INIT(1'h0),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _366_ (
+  ) _0717_ (
     .CLK(\bram_inst.clk_a ),
-    .D(\dds_inst.n84 [11]),
-    .EN(1'h1),
-    .Q(\dds_inst.interp_lo_prod [11]),
+    .D(\cfg_bank.i_data [5]),
+    .EN(\cfg_bank.n822 ),
+    .Q(\cfg_bank.n782 [197]),
     .SR(1'h0)
   );
   CC_DFF #(
     .CLK_INV(1'h0),
     .EN_INV(1'h0),
-    .INIT(1'hx),
+    .INIT(1'h0),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _367_ (
+  ) _0718_ (
     .CLK(\bram_inst.clk_a ),
-    .D(\dds_inst.n84 [12]),
-    .EN(1'h1),
-    .Q(\dds_inst.interp_lo_prod [12]),
+    .D(\cfg_bank.i_data [6]),
+    .EN(\cfg_bank.n822 ),
+    .Q(\cfg_bank.n782 [198]),
     .SR(1'h0)
   );
   CC_DFF #(
     .CLK_INV(1'h0),
     .EN_INV(1'h0),
-    .INIT(1'hx),
+    .INIT(1'h0),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _368_ (
+  ) _0719_ (
     .CLK(\bram_inst.clk_a ),
-    .D(\dds_inst.n84 [13]),
-    .EN(1'h1),
-    .Q(\dds_inst.interp_lo_prod [13]),
+    .D(\cfg_bank.i_data [7]),
+    .EN(\cfg_bank.n822 ),
+    .Q(\cfg_bank.n782 [199]),
     .SR(1'h0)
   );
   CC_DFF #(
     .CLK_INV(1'h0),
     .EN_INV(1'h0),
-    .INIT(1'hx),
+    .INIT(1'h0),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _369_ (
+  ) _0720_ (
     .CLK(\bram_inst.clk_a ),
-    .D(\dds_inst.n84 [14]),
-    .EN(1'h1),
-    .Q(\dds_inst.interp_lo_prod [14]),
+    .D(\cfg_bank.i_data [8]),
+    .EN(\cfg_bank.n822 ),
+    .Q(\cfg_bank.n782 [200]),
     .SR(1'h0)
   );
   CC_DFF #(
     .CLK_INV(1'h0),
     .EN_INV(1'h0),
-    .INIT(1'hx),
+    .INIT(1'h0),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _370_ (
+  ) _0721_ (
     .CLK(\bram_inst.clk_a ),
-    .D(\dds_inst.n84 [15]),
-    .EN(1'h1),
-    .Q(\dds_inst.interp_lo_prod [15]),
+    .D(\cfg_bank.i_data [9]),
+    .EN(\cfg_bank.n822 ),
+    .Q(\cfg_bank.n782 [201]),
     .SR(1'h0)
   );
   CC_DFF #(
     .CLK_INV(1'h0),
     .EN_INV(1'h0),
-    .INIT(1'hx),
+    .INIT(1'h0),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _371_ (
+  ) _0722_ (
     .CLK(\bram_inst.clk_a ),
-    .D(\dds_inst.n84 [16]),
-    .EN(1'h1),
-    .Q(\dds_inst.interp_lo_prod [16]),
+    .D(\cfg_bank.i_data [10]),
+    .EN(\cfg_bank.n822 ),
+    .Q(\cfg_bank.n782 [202]),
     .SR(1'h0)
   );
   CC_DFF #(
     .CLK_INV(1'h0),
     .EN_INV(1'h0),
-    .INIT(1'hx),
+    .INIT(1'h0),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _372_ (
+  ) _0723_ (
     .CLK(\bram_inst.clk_a ),
-    .D(\dds_inst.n84 [17]),
-    .EN(1'h1),
-    .Q(\dds_inst.interp_lo_prod [17]),
+    .D(\cfg_bank.i_data [11]),
+    .EN(\cfg_bank.n822 ),
+    .Q(\cfg_bank.n782 [203]),
     .SR(1'h0)
   );
   CC_DFF #(
     .CLK_INV(1'h0),
     .EN_INV(1'h0),
-    .INIT(1'hx),
+    .INIT(1'h0),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _373_ (
+  ) _0724_ (
     .CLK(\bram_inst.clk_a ),
-    .D(\dds_inst.n107 [0]),
-    .EN(1'h1),
-    .Q(\dds_inst.dac_reg [0]),
+    .D(\cfg_bank.i_data [12]),
+    .EN(\cfg_bank.n822 ),
+    .Q(\cfg_bank.n782 [204]),
     .SR(1'h0)
   );
   CC_DFF #(
     .CLK_INV(1'h0),
     .EN_INV(1'h0),
-    .INIT(1'hx),
+    .INIT(1'h0),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _374_ (
+  ) _0725_ (
     .CLK(\bram_inst.clk_a ),
-    .D(\dds_inst.n107 [1]),
-    .EN(1'h1),
-    .Q(\dds_inst.dac_reg [1]),
+    .D(\cfg_bank.i_data [13]),
+    .EN(\cfg_bank.n822 ),
+    .Q(\cfg_bank.n782 [205]),
     .SR(1'h0)
   );
   CC_DFF #(
     .CLK_INV(1'h0),
     .EN_INV(1'h0),
-    .INIT(1'hx),
+    .INIT(1'h0),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _375_ (
+  ) _0726_ (
     .CLK(\bram_inst.clk_a ),
-    .D(\dds_inst.n107 [2]),
-    .EN(1'h1),
-    .Q(\dds_inst.dac_reg [2]),
+    .D(\cfg_bank.i_data [14]),
+    .EN(\cfg_bank.n822 ),
+    .Q(\cfg_bank.n782 [206]),
     .SR(1'h0)
   );
   CC_DFF #(
     .CLK_INV(1'h0),
     .EN_INV(1'h0),
-    .INIT(1'hx),
+    .INIT(1'h0),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _376_ (
+  ) _0727_ (
     .CLK(\bram_inst.clk_a ),
-    .D(\dds_inst.n107 [3]),
-    .EN(1'h1),
-    .Q(\dds_inst.dac_reg [3]),
+    .D(\cfg_bank.i_data [15]),
+    .EN(\cfg_bank.n822 ),
+    .Q(\cfg_bank.n782 [207]),
     .SR(1'h0)
   );
   CC_DFF #(
     .CLK_INV(1'h0),
     .EN_INV(1'h0),
-    .INIT(1'hx),
+    .INIT(1'h0),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _377_ (
+  ) _0728_ (
     .CLK(\bram_inst.clk_a ),
-    .D(\dds_inst.n107 [4]),
-    .EN(1'h1),
-    .Q(\dds_inst.dac_reg [4]),
+    .D(\cfg_bank.i_data [16]),
+    .EN(\cfg_bank.n822 ),
+    .Q(\cfg_bank.n782 [208]),
     .SR(1'h0)
   );
   CC_DFF #(
     .CLK_INV(1'h0),
     .EN_INV(1'h0),
-    .INIT(1'hx),
+    .INIT(1'h0),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _378_ (
+  ) _0729_ (
     .CLK(\bram_inst.clk_a ),
-    .D(\dds_inst.n107 [5]),
-    .EN(1'h1),
-    .Q(\dds_inst.dac_reg [5]),
+    .D(\cfg_bank.i_data [17]),
+    .EN(\cfg_bank.n822 ),
+    .Q(\cfg_bank.n782 [209]),
     .SR(1'h0)
   );
   CC_DFF #(
     .CLK_INV(1'h0),
     .EN_INV(1'h0),
-    .INIT(1'hx),
+    .INIT(1'h0),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _379_ (
+  ) _0730_ (
     .CLK(\bram_inst.clk_a ),
-    .D(\dds_inst.n107 [6]),
-    .EN(1'h1),
-    .Q(\dds_inst.dac_reg [6]),
+    .D(\cfg_bank.i_data [18]),
+    .EN(\cfg_bank.n822 ),
+    .Q(\cfg_bank.n782 [210]),
     .SR(1'h0)
   );
   CC_DFF #(
     .CLK_INV(1'h0),
     .EN_INV(1'h0),
-    .INIT(1'hx),
+    .INIT(1'h0),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _380_ (
+  ) _0731_ (
     .CLK(\bram_inst.clk_a ),
-    .D(\dds_inst.n107 [7]),
-    .EN(1'h1),
-    .Q(\dds_inst.n108 ),
+    .D(\cfg_bank.i_data [19]),
+    .EN(\cfg_bank.n822 ),
+    .Q(\cfg_bank.n782 [211]),
     .SR(1'h0)
   );
   CC_DFF #(
     .CLK_INV(1'h0),
     .EN_INV(1'h0),
-    .INIT(1'hx),
+    .INIT(1'h0),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _381_ (
+  ) _0732_ (
     .CLK(\bram_inst.clk_a ),
-    .D(\dds_inst.interp_sum [8]),
-    .EN(1'h1),
-    .Q(\dds_inst.interp_reg [0]),
+    .D(\cfg_bank.i_data [20]),
+    .EN(\cfg_bank.n822 ),
+    .Q(\cfg_bank.n782 [212]),
     .SR(1'h0)
   );
   CC_DFF #(
     .CLK_INV(1'h0),
     .EN_INV(1'h0),
-    .INIT(1'hx),
+    .INIT(1'h0),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _382_ (
+  ) _0733_ (
     .CLK(\bram_inst.clk_a ),
-    .D(\dds_inst.interp_sum [9]),
-    .EN(1'h1),
-    .Q(\dds_inst.interp_reg [1]),
+    .D(\cfg_bank.i_data [21]),
+    .EN(\cfg_bank.n822 ),
+    .Q(\cfg_bank.n782 [213]),
     .SR(1'h0)
   );
   CC_DFF #(
     .CLK_INV(1'h0),
     .EN_INV(1'h0),
-    .INIT(1'hx),
+    .INIT(1'h0),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _383_ (
+  ) _0734_ (
     .CLK(\bram_inst.clk_a ),
-    .D(\dds_inst.interp_sum [10]),
-    .EN(1'h1),
-    .Q(\dds_inst.interp_reg [2]),
+    .D(\cfg_bank.i_data [22]),
+    .EN(\cfg_bank.n822 ),
+    .Q(\cfg_bank.n782 [214]),
     .SR(1'h0)
   );
   CC_DFF #(
     .CLK_INV(1'h0),
     .EN_INV(1'h0),
-    .INIT(1'hx),
+    .INIT(1'h0),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _384_ (
+  ) _0735_ (
     .CLK(\bram_inst.clk_a ),
-    .D(\dds_inst.interp_sum [11]),
-    .EN(1'h1),
-    .Q(\dds_inst.interp_reg [3]),
+    .D(\cfg_bank.i_data [23]),
+    .EN(\cfg_bank.n822 ),
+    .Q(\cfg_bank.n782 [215]),
     .SR(1'h0)
   );
   CC_DFF #(
     .CLK_INV(1'h0),
     .EN_INV(1'h0),
-    .INIT(1'hx),
+    .INIT(1'h0),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _385_ (
+  ) _0736_ (
     .CLK(\bram_inst.clk_a ),
-    .D(\dds_inst.interp_sum [12]),
-    .EN(1'h1),
-    .Q(\dds_inst.interp_reg [4]),
+    .D(\cfg_bank.i_data [24]),
+    .EN(\cfg_bank.n822 ),
+    .Q(\cfg_bank.n782 [216]),
     .SR(1'h0)
   );
   CC_DFF #(
     .CLK_INV(1'h0),
     .EN_INV(1'h0),
-    .INIT(1'hx),
+    .INIT(1'h0),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _386_ (
+  ) _0737_ (
     .CLK(\bram_inst.clk_a ),
-    .D(\dds_inst.interp_sum [13]),
-    .EN(1'h1),
-    .Q(\dds_inst.interp_reg [5]),
+    .D(\cfg_bank.i_data [25]),
+    .EN(\cfg_bank.n822 ),
+    .Q(\cfg_bank.n782 [217]),
     .SR(1'h0)
   );
   CC_DFF #(
     .CLK_INV(1'h0),
     .EN_INV(1'h0),
-    .INIT(1'hx),
+    .INIT(1'h0),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _387_ (
+  ) _0738_ (
     .CLK(\bram_inst.clk_a ),
-    .D(\dds_inst.interp_sum [14]),
-    .EN(1'h1),
-    .Q(\dds_inst.interp_reg [6]),
+    .D(\cfg_bank.i_data [26]),
+    .EN(\cfg_bank.n822 ),
+    .Q(\cfg_bank.n782 [218]),
     .SR(1'h0)
   );
   CC_DFF #(
     .CLK_INV(1'h0),
     .EN_INV(1'h0),
-    .INIT(1'hx),
+    .INIT(1'h0),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _388_ (
+  ) _0739_ (
     .CLK(\bram_inst.clk_a ),
-    .D(\dds_inst.interp_sum [15]),
-    .EN(1'h1),
-    .Q(\dds_inst.interp_reg [7]),
+    .D(\cfg_bank.i_data [27]),
+    .EN(\cfg_bank.n822 ),
+    .Q(\cfg_bank.n782 [219]),
     .SR(1'h0)
   );
   CC_DFF #(
     .CLK_INV(1'h0),
     .EN_INV(1'h0),
-    .INIT(1'hx),
+    .INIT(1'h0),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _389_ (
+  ) _0740_ (
     .CLK(\bram_inst.clk_a ),
-    .D(\dds_inst.interp_sum [16]),
-    .EN(1'h1),
-    .Q(\dds_inst.interp_reg [8]),
+    .D(\cfg_bank.i_data [28]),
+    .EN(\cfg_bank.n822 ),
+    .Q(\cfg_bank.n782 [220]),
     .SR(1'h0)
   );
   CC_DFF #(
     .CLK_INV(1'h0),
     .EN_INV(1'h0),
-    .INIT(1'hx),
+    .INIT(1'h0),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _390_ (
+  ) _0741_ (
     .CLK(\bram_inst.clk_a ),
-    .D(\dds_inst.interp_sum [17]),
-    .EN(1'h1),
-    .Q(\dds_inst.interp_reg [9]),
+    .D(\cfg_bank.i_data [29]),
+    .EN(\cfg_bank.n822 ),
+    .Q(\cfg_bank.n782 [221]),
     .SR(1'h0)
   );
   CC_DFF #(
     .CLK_INV(1'h0),
     .EN_INV(1'h0),
-    .INIT(1'hx),
+    .INIT(1'h0),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _391_ (
+  ) _0742_ (
     .CLK(\bram_inst.clk_a ),
-    .D(\dds_inst.interp_sum [18]),
-    .EN(1'h1),
-    .Q(\dds_inst.interp_reg [10]),
+    .D(\cfg_bank.i_data [30]),
+    .EN(\cfg_bank.n822 ),
+    .Q(\cfg_bank.n782 [222]),
     .SR(1'h0)
   );
   CC_DFF #(
     .CLK_INV(1'h0),
     .EN_INV(1'h0),
-    .INIT(1'hx),
+    .INIT(1'h0),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _392_ (
+  ) _0743_ (
     .CLK(\bram_inst.clk_a ),
-    .D(\dds_inst.interp_sum [19]),
-    .EN(1'h1),
-    .Q(\dds_inst.interp_reg [11]),
+    .D(\cfg_bank.i_data [31]),
+    .EN(\cfg_bank.n822 ),
+    .Q(\cfg_bank.n782 [223]),
     .SR(1'h0)
   );
   CC_DFF #(
     .CLK_INV(1'h0),
     .EN_INV(1'h0),
-    .INIT(1'hx),
+    .INIT(1'h0),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _393_ (
+  ) _0744_ (
     .CLK(\bram_inst.clk_a ),
-    .D(\dds_inst.interp_sum [20]),
-    .EN(1'h1),
-    .Q(\dds_inst.interp_reg [12]),
+    .D(\cfg_bank.i_data [0]),
+    .EN(\cfg_bank.n819 ),
+    .Q(\cfg_bank.n782 [160]),
     .SR(1'h0)
   );
   CC_DFF #(
     .CLK_INV(1'h0),
     .EN_INV(1'h0),
-    .INIT(1'hx),
+    .INIT(1'h0),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _394_ (
+  ) _0745_ (
     .CLK(\bram_inst.clk_a ),
-    .D(\dds_inst.interp_sum [21]),
-    .EN(1'h1),
-    .Q(\dds_inst.interp_reg [13]),
+    .D(\cfg_bank.i_data [1]),
+    .EN(\cfg_bank.n819 ),
+    .Q(\cfg_bank.n782 [161]),
     .SR(1'h0)
   );
   CC_DFF #(
     .CLK_INV(1'h0),
     .EN_INV(1'h0),
-    .INIT(1'hx),
+    .INIT(1'h0),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _395_ (
+  ) _0746_ (
     .CLK(\bram_inst.clk_a ),
-    .D(\dds_inst.interp_sum [22]),
-    .EN(1'h1),
-    .Q(\dds_inst.interp_reg [14]),
+    .D(\cfg_bank.i_data [2]),
+    .EN(\cfg_bank.n819 ),
+    .Q(\cfg_bank.n782 [162]),
     .SR(1'h0)
   );
   CC_DFF #(
     .CLK_INV(1'h0),
     .EN_INV(1'h0),
-    .INIT(1'hx),
+    .INIT(1'h0),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _396_ (
+  ) _0747_ (
     .CLK(\bram_inst.clk_a ),
-    .D(\dds_inst.interp_sum [23]),
-    .EN(1'h1),
-    .Q(\dds_inst.interp_reg [15]),
+    .D(\cfg_bank.i_data [3]),
+    .EN(\cfg_bank.n819 ),
+    .Q(\cfg_bank.n782 [163]),
     .SR(1'h0)
   );
   CC_DFF #(
     .CLK_INV(1'h0),
     .EN_INV(1'h0),
-    .INIT(1'hx),
+    .INIT(1'h0),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _397_ (
+  ) _0748_ (
     .CLK(\bram_inst.clk_a ),
-    .D(\dds_inst.interp_sum [24]),
-    .EN(1'h1),
-    .Q(\dds_inst.interp_reg [16]),
+    .D(\cfg_bank.i_data [4]),
+    .EN(\cfg_bank.n819 ),
+    .Q(\cfg_bank.n782 [164]),
     .SR(1'h0)
   );
   CC_DFF #(
     .CLK_INV(1'h0),
     .EN_INV(1'h0),
-    .INIT(1'hx),
+    .INIT(1'h0),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _398_ (
+  ) _0749_ (
     .CLK(\bram_inst.clk_a ),
-    .D(\dds_inst.interp_sum [25]),
-    .EN(1'h1),
-    .Q(\dds_inst.interp_reg [17]),
+    .D(\cfg_bank.i_data [5]),
+    .EN(\cfg_bank.n819 ),
+    .Q(\cfg_bank.n782 [165]),
     .SR(1'h0)
   );
   CC_DFF #(
     .CLK_INV(1'h0),
     .EN_INV(1'h0),
-    .INIT(1'hx),
+    .INIT(1'h0),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _399_ (
+  ) _0750_ (
     .CLK(\bram_inst.clk_a ),
-    .D(\dds_inst.interp_sum [26]),
-    .EN(1'h1),
-    .Q(\dds_inst.interp_reg [18]),
+    .D(\cfg_bank.i_data [6]),
+    .EN(\cfg_bank.n819 ),
+    .Q(\cfg_bank.n782 [166]),
     .SR(1'h0)
   );
   CC_DFF #(
     .CLK_INV(1'h0),
     .EN_INV(1'h0),
-    .INIT(1'hx),
+    .INIT(1'h0),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _400_ (
+  ) _0751_ (
     .CLK(\bram_inst.clk_a ),
-    .D(\dds_inst.interp_sum [27]),
-    .EN(1'h1),
-    .Q(\dds_inst.interp_reg [19]),
+    .D(\cfg_bank.i_data [7]),
+    .EN(\cfg_bank.n819 ),
+    .Q(\cfg_bank.n782 [167]),
     .SR(1'h0)
   );
   CC_DFF #(
     .CLK_INV(1'h0),
     .EN_INV(1'h0),
-    .INIT(1'hx),
+    .INIT(1'h0),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _401_ (
+  ) _0752_ (
     .CLK(\bram_inst.clk_a ),
-    .D(\dds_inst.interp_sum [28]),
-    .EN(1'h1),
-    .Q(\dds_inst.interp_reg [20]),
+    .D(\cfg_bank.i_data [8]),
+    .EN(\cfg_bank.n819 ),
+    .Q(\cfg_bank.n782 [168]),
     .SR(1'h0)
   );
   CC_DFF #(
     .CLK_INV(1'h0),
     .EN_INV(1'h0),
-    .INIT(1'hx),
+    .INIT(1'h0),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _402_ (
+  ) _0753_ (
     .CLK(\bram_inst.clk_a ),
-    .D(\dds_inst.n137 [0]),
-    .EN(1'h1),
-    .Q(\dds_inst.n138 [0]),
+    .D(\cfg_bank.i_data [9]),
+    .EN(\cfg_bank.n819 ),
+    .Q(\cfg_bank.n782 [169]),
     .SR(1'h0)
   );
   CC_DFF #(
     .CLK_INV(1'h0),
     .EN_INV(1'h0),
-    .INIT(1'hx),
+    .INIT(1'h0),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _403_ (
+  ) _0754_ (
     .CLK(\bram_inst.clk_a ),
-    .D(\dds_inst.n137 [1]),
-    .EN(1'h1),
-    .Q(\dds_inst.n138 [1]),
+    .D(\cfg_bank.i_data [10]),
+    .EN(\cfg_bank.n819 ),
+    .Q(\cfg_bank.n782 [170]),
     .SR(1'h0)
   );
   CC_DFF #(
     .CLK_INV(1'h0),
     .EN_INV(1'h0),
-    .INIT(1'hx),
+    .INIT(1'h0),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _404_ (
+  ) _0755_ (
     .CLK(\bram_inst.clk_a ),
-    .D(\dds_inst.n137 [2]),
-    .EN(1'h1),
-    .Q(\dds_inst.n138 [2]),
+    .D(\cfg_bank.i_data [11]),
+    .EN(\cfg_bank.n819 ),
+    .Q(\cfg_bank.n782 [171]),
     .SR(1'h0)
   );
   CC_DFF #(
     .CLK_INV(1'h0),
     .EN_INV(1'h0),
-    .INIT(1'hx),
+    .INIT(1'h0),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _405_ (
+  ) _0756_ (
     .CLK(\bram_inst.clk_a ),
-    .D(\dds_inst.n137 [3]),
-    .EN(1'h1),
-    .Q(\dds_inst.n138 [3]),
+    .D(\cfg_bank.i_data [12]),
+    .EN(\cfg_bank.n819 ),
+    .Q(\cfg_bank.n782 [172]),
     .SR(1'h0)
   );
   CC_DFF #(
     .CLK_INV(1'h0),
     .EN_INV(1'h0),
-    .INIT(1'hx),
+    .INIT(1'h0),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _406_ (
+  ) _0757_ (
     .CLK(\bram_inst.clk_a ),
-    .D(\dds_inst.n137 [4]),
-    .EN(1'h1),
-    .Q(\dds_inst.n138 [4]),
+    .D(\cfg_bank.i_data [13]),
+    .EN(\cfg_bank.n819 ),
+    .Q(\cfg_bank.n782 [173]),
     .SR(1'h0)
   );
   CC_DFF #(
     .CLK_INV(1'h0),
     .EN_INV(1'h0),
-    .INIT(1'hx),
+    .INIT(1'h0),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _407_ (
+  ) _0758_ (
     .CLK(\bram_inst.clk_a ),
-    .D(\dds_inst.n137 [5]),
-    .EN(1'h1),
-    .Q(\dds_inst.n138 [5]),
+    .D(\cfg_bank.i_data [14]),
+    .EN(\cfg_bank.n819 ),
+    .Q(\cfg_bank.n782 [174]),
     .SR(1'h0)
   );
   CC_DFF #(
     .CLK_INV(1'h0),
     .EN_INV(1'h0),
-    .INIT(1'hx),
+    .INIT(1'h0),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _408_ (
+  ) _0759_ (
     .CLK(\bram_inst.clk_a ),
-    .D(\dds_inst.n137 [6]),
-    .EN(1'h1),
-    .Q(\dds_inst.n138 [6]),
+    .D(\cfg_bank.i_data [15]),
+    .EN(\cfg_bank.n819 ),
+    .Q(\cfg_bank.n782 [175]),
     .SR(1'h0)
   );
   CC_DFF #(
     .CLK_INV(1'h0),
     .EN_INV(1'h0),
-    .INIT(1'hx),
+    .INIT(1'h0),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _409_ (
+  ) _0760_ (
     .CLK(\bram_inst.clk_a ),
-    .D(\dds_inst.n137 [7]),
+    .D(_0021_),
     .EN(1'h1),
-    .Q(\dds_inst.n138 [7]),
+    .Q(\cfg_bank.i_en_bank ),
     .SR(1'h0)
   );
   CC_DFF #(
     .CLK_INV(1'h0),
     .EN_INV(1'h0),
-    .INIT(1'hx),
+    .INIT(1'h0),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _410_ (
+  ) _0761_ (
     .CLK(\bram_inst.clk_a ),
-    .D(\dds_inst.n137 [8]),
+    .D(_0020_),
     .EN(1'h1),
-    .Q(\dds_inst.n138 [8]),
+    .Q(\cfg_bank.i_rfs_reg ),
     .SR(1'h0)
   );
   CC_DFF #(
     .CLK_INV(1'h0),
-    .EN_INV(1'h0),
-    .INIT(1'hx),
+    .EN_INV(1'h1),
+    .INIT(1'h0),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _411_ (
+  ) _0762_ (
     .CLK(\bram_inst.clk_a ),
-    .D(\dds_inst.n137 [9]),
-    .EN(1'h1),
-    .Q(\dds_inst.n138 [9]),
+    .D(\rfs_sch.n554 [0]),
+    .EN(_0000_),
+    .Q(\cfg_bram.di_b [0]),
     .SR(1'h0)
   );
   CC_DFF #(
     .CLK_INV(1'h0),
-    .EN_INV(1'h0),
-    .INIT(1'hx),
+    .EN_INV(1'h1),
+    .INIT(1'h0),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _412_ (
+  ) _0763_ (
     .CLK(\bram_inst.clk_a ),
-    .D(\dds_inst.n137 [10]),
-    .EN(1'h1),
-    .Q(\dds_inst.n138 [10]),
+    .D(_0009_),
+    .EN(_0000_),
+    .Q(\cfg_bram.di_b [3]),
     .SR(1'h0)
   );
   CC_DFF #(
     .CLK_INV(1'h0),
-    .EN_INV(1'h0),
-    .INIT(1'hx),
+    .EN_INV(1'h1),
+    .INIT(1'h0),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _413_ (
+  ) _0764_ (
     .CLK(\bram_inst.clk_a ),
-    .D(\dds_inst.n137 [11]),
-    .EN(1'h1),
-    .Q(\dds_inst.n138 [11]),
+    .D(_0008_),
+    .EN(_0000_),
+    .Q(\cfg_bram.di_b [4]),
     .SR(1'h0)
   );
   CC_DFF #(
     .CLK_INV(1'h0),
-    .EN_INV(1'h0),
-    .INIT(1'hx),
+    .EN_INV(1'h1),
+    .INIT(1'h0),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _414_ (
+  ) _0765_ (
     .CLK(\bram_inst.clk_a ),
-    .D(\dds_inst.n137 [12]),
-    .EN(1'h1),
-    .Q(\dds_inst.n138 [12]),
+    .D(_0007_),
+    .EN(_0000_),
+    .Q(\cfg_bram.di_b [5]),
     .SR(1'h0)
   );
   CC_DFF #(
     .CLK_INV(1'h0),
-    .EN_INV(1'h0),
-    .INIT(1'hx),
+    .EN_INV(1'h1),
+    .INIT(1'h0),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _415_ (
+  ) _0766_ (
     .CLK(\bram_inst.clk_a ),
-    .D(\dds_inst.n137 [13]),
-    .EN(1'h1),
-    .Q(\dds_inst.n138 [13]),
+    .D(_0006_),
+    .EN(_0000_),
+    .Q(\cfg_bram.di_b [6]),
     .SR(1'h0)
   );
   CC_DFF #(
     .CLK_INV(1'h0),
-    .EN_INV(1'h0),
-    .INIT(1'hx),
+    .EN_INV(1'h1),
+    .INIT(1'h0),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _416_ (
+  ) _0767_ (
     .CLK(\bram_inst.clk_a ),
-    .D(\dds_inst.n137 [14]),
-    .EN(1'h1),
-    .Q(\dds_inst.n138 [14]),
+    .D(_0005_),
+    .EN(_0000_),
+    .Q(\cfg_bram.di_b [7]),
     .SR(1'h0)
   );
   CC_DFF #(
     .CLK_INV(1'h0),
-    .EN_INV(1'h0),
-    .INIT(1'hx),
+    .EN_INV(1'h1),
+    .INIT(1'h0),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _417_ (
+  ) _0768_ (
     .CLK(\bram_inst.clk_a ),
-    .D(\dds_inst.n137 [15]),
-    .EN(1'h1),
-    .Q(\dds_inst.n138 [15]),
+    .D(_0004_),
+    .EN(_0000_),
+    .Q(\cfg_bram.di_b [8]),
     .SR(1'h0)
   );
   CC_DFF #(
     .CLK_INV(1'h0),
-    .EN_INV(1'h0),
-    .INIT(1'hx),
+    .EN_INV(1'h1),
+    .INIT(1'h0),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _418_ (
+  ) _0769_ (
     .CLK(\bram_inst.clk_a ),
-    .D(\dds_inst.n137 [16]),
-    .EN(1'h1),
-    .Q(\dds_inst.n138 [16]),
+    .D(_0003_),
+    .EN(_0000_),
+    .Q(\cfg_bram.di_b [10]),
     .SR(1'h0)
   );
   CC_DFF #(
     .CLK_INV(1'h0),
-    .EN_INV(1'h0),
-    .INIT(1'hx),
+    .EN_INV(1'h1),
+    .INIT(1'h0),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _419_ (
+  ) _0770_ (
     .CLK(\bram_inst.clk_a ),
-    .D(\dds_inst.n137 [17]),
-    .EN(1'h1),
-    .Q(\dds_inst.n138 [17]),
+    .D(_0002_),
+    .EN(_0000_),
+    .Q(\cfg_bram.di_b [11]),
     .SR(1'h0)
   );
   CC_DFF #(
     .CLK_INV(1'h0),
-    .EN_INV(1'h0),
-    .INIT(1'hx),
+    .EN_INV(1'h1),
+    .INIT(1'h0),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _420_ (
+  ) _0771_ (
     .CLK(\bram_inst.clk_a ),
-    .D(\dds_inst.n137 [18]),
-    .EN(1'h1),
-    .Q(\dds_inst.n138 [18]),
+    .D(_0019_),
+    .EN(_0000_),
+    .Q(\cfg_bram.di_b [12]),
     .SR(1'h0)
   );
   CC_DFF #(
     .CLK_INV(1'h0),
-    .EN_INV(1'h0),
-    .INIT(1'hx),
+    .EN_INV(1'h1),
+    .INIT(1'h0),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _421_ (
+  ) _0772_ (
     .CLK(\bram_inst.clk_a ),
-    .D(\dds_inst.n137 [19]),
-    .EN(1'h1),
-    .Q(\dds_inst.n138 [19]),
+    .D(\rfs_sch.n554 [0]),
+    .EN(_0000_),
+    .Q(\cfg_bram.di_b [13]),
     .SR(1'h0)
   );
   CC_DFF #(
@@ -4133,11 +7783,11 @@ module spi_slave_top(clk_10_MHz, spi_clk, spi_mosi, spi_ncs, spi_miso, dac_out);
     .INIT(1'hx),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _422_ (
+  ) _0773_ (
     .CLK(\bram_inst.clk_a ),
-    .D(\dds_inst.n134 [0]),
+    .D(\dds_inst.n114 [0]),
     .EN(1'h1),
-    .Q(\dds_inst.n137 [0]),
+    .Q(\dds_inst.diff_reg [0]),
     .SR(1'h0)
   );
   CC_DFF #(
@@ -4146,11 +7796,11 @@ module spi_slave_top(clk_10_MHz, spi_clk, spi_mosi, spi_ncs, spi_miso, dac_out);
     .INIT(1'hx),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _423_ (
+  ) _0774_ (
     .CLK(\bram_inst.clk_a ),
-    .D(\dds_inst.n134 [1]),
+    .D(\dds_inst.n114 [1]),
     .EN(1'h1),
-    .Q(\dds_inst.n137 [1]),
+    .Q(\dds_inst.diff_reg [1]),
     .SR(1'h0)
   );
   CC_DFF #(
@@ -4159,11 +7809,11 @@ module spi_slave_top(clk_10_MHz, spi_clk, spi_mosi, spi_ncs, spi_miso, dac_out);
     .INIT(1'hx),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _424_ (
+  ) _0775_ (
     .CLK(\bram_inst.clk_a ),
-    .D(\dds_inst.n134 [2]),
+    .D(\dds_inst.n114 [2]),
     .EN(1'h1),
-    .Q(\dds_inst.n137 [2]),
+    .Q(\dds_inst.diff_reg [2]),
     .SR(1'h0)
   );
   CC_DFF #(
@@ -4172,11 +7822,11 @@ module spi_slave_top(clk_10_MHz, spi_clk, spi_mosi, spi_ncs, spi_miso, dac_out);
     .INIT(1'hx),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _425_ (
+  ) _0776_ (
     .CLK(\bram_inst.clk_a ),
-    .D(\dds_inst.n134 [3]),
+    .D(\dds_inst.n114 [3]),
     .EN(1'h1),
-    .Q(\dds_inst.n137 [3]),
+    .Q(\dds_inst.diff_reg [3]),
     .SR(1'h0)
   );
   CC_DFF #(
@@ -4185,11 +7835,11 @@ module spi_slave_top(clk_10_MHz, spi_clk, spi_mosi, spi_ncs, spi_miso, dac_out);
     .INIT(1'hx),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _426_ (
+  ) _0777_ (
     .CLK(\bram_inst.clk_a ),
-    .D(\dds_inst.n134 [4]),
+    .D(\dds_inst.n114 [4]),
     .EN(1'h1),
-    .Q(\dds_inst.n137 [4]),
+    .Q(\dds_inst.diff_reg [4]),
     .SR(1'h0)
   );
   CC_DFF #(
@@ -4198,11 +7848,11 @@ module spi_slave_top(clk_10_MHz, spi_clk, spi_mosi, spi_ncs, spi_miso, dac_out);
     .INIT(1'hx),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _427_ (
+  ) _0778_ (
     .CLK(\bram_inst.clk_a ),
-    .D(\dds_inst.n134 [5]),
+    .D(\dds_inst.n114 [5]),
     .EN(1'h1),
-    .Q(\dds_inst.n137 [5]),
+    .Q(\dds_inst.diff_reg [5]),
     .SR(1'h0)
   );
   CC_DFF #(
@@ -4211,11 +7861,11 @@ module spi_slave_top(clk_10_MHz, spi_clk, spi_mosi, spi_ncs, spi_miso, dac_out);
     .INIT(1'hx),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _428_ (
+  ) _0779_ (
     .CLK(\bram_inst.clk_a ),
-    .D(\dds_inst.n134 [6]),
+    .D(\dds_inst.n114 [6]),
     .EN(1'h1),
-    .Q(\dds_inst.n137 [6]),
+    .Q(\dds_inst.diff_reg [6]),
     .SR(1'h0)
   );
   CC_DFF #(
@@ -4224,11 +7874,11 @@ module spi_slave_top(clk_10_MHz, spi_clk, spi_mosi, spi_ncs, spi_miso, dac_out);
     .INIT(1'hx),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _429_ (
+  ) _0780_ (
     .CLK(\bram_inst.clk_a ),
-    .D(\dds_inst.n134 [7]),
+    .D(\dds_inst.n114 [7]),
     .EN(1'h1),
-    .Q(\dds_inst.n137 [7]),
+    .Q(\dds_inst.diff_reg [7]),
     .SR(1'h0)
   );
   CC_DFF #(
@@ -4237,11 +7887,11 @@ module spi_slave_top(clk_10_MHz, spi_clk, spi_mosi, spi_ncs, spi_miso, dac_out);
     .INIT(1'hx),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _430_ (
+  ) _0781_ (
     .CLK(\bram_inst.clk_a ),
-    .D(\dds_inst.n134 [8]),
+    .D(\dds_inst.n114 [8]),
     .EN(1'h1),
-    .Q(\dds_inst.n137 [8]),
+    .Q(\dds_inst.diff_reg [8]),
     .SR(1'h0)
   );
   CC_DFF #(
@@ -4250,11 +7900,11 @@ module spi_slave_top(clk_10_MHz, spi_clk, spi_mosi, spi_ncs, spi_miso, dac_out);
     .INIT(1'hx),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _431_ (
+  ) _0782_ (
     .CLK(\bram_inst.clk_a ),
-    .D(\dds_inst.n134 [9]),
+    .D(\dds_inst.n114 [9]),
     .EN(1'h1),
-    .Q(\dds_inst.n137 [9]),
+    .Q(\dds_inst.diff_reg [9]),
     .SR(1'h0)
   );
   CC_DFF #(
@@ -4263,11 +7913,11 @@ module spi_slave_top(clk_10_MHz, spi_clk, spi_mosi, spi_ncs, spi_miso, dac_out);
     .INIT(1'hx),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _432_ (
+  ) _0783_ (
     .CLK(\bram_inst.clk_a ),
-    .D(\dds_inst.n134 [10]),
+    .D(\dds_inst.n114 [10]),
     .EN(1'h1),
-    .Q(\dds_inst.n137 [10]),
+    .Q(\dds_inst.diff_reg [10]),
     .SR(1'h0)
   );
   CC_DFF #(
@@ -4276,11 +7926,11 @@ module spi_slave_top(clk_10_MHz, spi_clk, spi_mosi, spi_ncs, spi_miso, dac_out);
     .INIT(1'hx),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _433_ (
+  ) _0784_ (
     .CLK(\bram_inst.clk_a ),
-    .D(\dds_inst.n134 [11]),
+    .D(\dds_inst.n114 [11]),
     .EN(1'h1),
-    .Q(\dds_inst.n137 [11]),
+    .Q(\dds_inst.diff_reg [11]),
     .SR(1'h0)
   );
   CC_DFF #(
@@ -4289,11 +7939,11 @@ module spi_slave_top(clk_10_MHz, spi_clk, spi_mosi, spi_ncs, spi_miso, dac_out);
     .INIT(1'hx),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _434_ (
+  ) _0785_ (
     .CLK(\bram_inst.clk_a ),
-    .D(\dds_inst.n134 [12]),
+    .D(\dds_inst.n114 [12]),
     .EN(1'h1),
-    .Q(\dds_inst.n137 [12]),
+    .Q(\dds_inst.diff_reg [12]),
     .SR(1'h0)
   );
   CC_DFF #(
@@ -4302,11 +7952,11 @@ module spi_slave_top(clk_10_MHz, spi_clk, spi_mosi, spi_ncs, spi_miso, dac_out);
     .INIT(1'hx),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _435_ (
+  ) _0786_ (
     .CLK(\bram_inst.clk_a ),
-    .D(\dds_inst.n134 [13]),
+    .D(\dds_inst.n114 [13]),
     .EN(1'h1),
-    .Q(\dds_inst.n137 [13]),
+    .Q(\dds_inst.diff_reg [13]),
     .SR(1'h0)
   );
   CC_DFF #(
@@ -4315,11 +7965,11 @@ module spi_slave_top(clk_10_MHz, spi_clk, spi_mosi, spi_ncs, spi_miso, dac_out);
     .INIT(1'hx),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _436_ (
+  ) _0787_ (
     .CLK(\bram_inst.clk_a ),
-    .D(\dds_inst.n134 [14]),
+    .D(\dds_inst.n114 [14]),
     .EN(1'h1),
-    .Q(\dds_inst.n137 [14]),
+    .Q(\dds_inst.diff_reg [14]),
     .SR(1'h0)
   );
   CC_DFF #(
@@ -4328,11 +7978,11 @@ module spi_slave_top(clk_10_MHz, spi_clk, spi_mosi, spi_ncs, spi_miso, dac_out);
     .INIT(1'hx),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _437_ (
+  ) _0788_ (
     .CLK(\bram_inst.clk_a ),
-    .D(\dds_inst.n134 [15]),
+    .D(\dds_inst.n114 [15]),
     .EN(1'h1),
-    .Q(\dds_inst.n137 [15]),
+    .Q(\dds_inst.diff_reg [15]),
     .SR(1'h0)
   );
   CC_DFF #(
@@ -4341,11 +7991,11 @@ module spi_slave_top(clk_10_MHz, spi_clk, spi_mosi, spi_ncs, spi_miso, dac_out);
     .INIT(1'hx),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _438_ (
+  ) _0789_ (
     .CLK(\bram_inst.clk_a ),
-    .D(\dds_inst.n134 [16]),
+    .D(\dds_inst.n114 [16]),
     .EN(1'h1),
-    .Q(\dds_inst.n137 [16]),
+    .Q(\dds_inst.diff_reg [16]),
     .SR(1'h0)
   );
   CC_DFF #(
@@ -4354,11 +8004,11 @@ module spi_slave_top(clk_10_MHz, spi_clk, spi_mosi, spi_ncs, spi_miso, dac_out);
     .INIT(1'hx),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _439_ (
+  ) _0790_ (
     .CLK(\bram_inst.clk_a ),
-    .D(\dds_inst.n134 [17]),
+    .D(\dds_inst.n114 [17]),
     .EN(1'h1),
-    .Q(\dds_inst.n137 [17]),
+    .Q(\dds_inst.diff_reg [17]),
     .SR(1'h0)
   );
   CC_DFF #(
@@ -4367,11 +8017,11 @@ module spi_slave_top(clk_10_MHz, spi_clk, spi_mosi, spi_ncs, spi_miso, dac_out);
     .INIT(1'hx),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _440_ (
+  ) _0791_ (
     .CLK(\bram_inst.clk_a ),
-    .D(\dds_inst.n134 [18]),
+    .D(\dds_inst.n114 [18]),
     .EN(1'h1),
-    .Q(\dds_inst.n137 [18]),
+    .Q(\dds_inst.diff_reg [18]),
     .SR(1'h0)
   );
   CC_DFF #(
@@ -4380,11 +8030,11 @@ module spi_slave_top(clk_10_MHz, spi_clk, spi_mosi, spi_ncs, spi_miso, dac_out);
     .INIT(1'hx),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _441_ (
+  ) _0792_ (
     .CLK(\bram_inst.clk_a ),
-    .D(\dds_inst.n134 [19]),
+    .D(\dds_inst.n114 [19]),
     .EN(1'h1),
-    .Q(\dds_inst.n137 [19]),
+    .Q(\dds_inst.diff_reg [19]),
     .SR(1'h0)
   );
   CC_DFF #(
@@ -4393,11 +8043,11 @@ module spi_slave_top(clk_10_MHz, spi_clk, spi_mosi, spi_ncs, spi_miso, dac_out);
     .INIT(1'hx),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _442_ (
+  ) _0793_ (
     .CLK(\bram_inst.clk_a ),
-    .D(\dds_inst.interp_lo_prod [8]),
+    .D(\dds_inst.n114 [20]),
     .EN(1'h1),
-    .Q(\dds_inst.n136 [8]),
+    .Q(\dds_inst.diff_reg [20]),
     .SR(1'h0)
   );
   CC_DFF #(
@@ -4406,11 +8056,11 @@ module spi_slave_top(clk_10_MHz, spi_clk, spi_mosi, spi_ncs, spi_miso, dac_out);
     .INIT(1'hx),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _443_ (
+  ) _0794_ (
     .CLK(\bram_inst.clk_a ),
-    .D(\dds_inst.interp_lo_prod [9]),
+    .D(\bram_inst.do_a [0]),
     .EN(1'h1),
-    .Q(\dds_inst.n136 [9]),
+    .Q(\dds_inst.n173 [0]),
     .SR(1'h0)
   );
   CC_DFF #(
@@ -4419,11 +8069,11 @@ module spi_slave_top(clk_10_MHz, spi_clk, spi_mosi, spi_ncs, spi_miso, dac_out);
     .INIT(1'hx),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _444_ (
+  ) _0795_ (
     .CLK(\bram_inst.clk_a ),
-    .D(\dds_inst.n95 [10]),
+    .D(\bram_inst.do_a [1]),
     .EN(1'h1),
-    .Q(\dds_inst.n136 [10]),
+    .Q(\dds_inst.n173 [1]),
     .SR(1'h0)
   );
   CC_DFF #(
@@ -4432,11 +8082,11 @@ module spi_slave_top(clk_10_MHz, spi_clk, spi_mosi, spi_ncs, spi_miso, dac_out);
     .INIT(1'hx),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _445_ (
+  ) _0796_ (
     .CLK(\bram_inst.clk_a ),
-    .D(\dds_inst.n95 [11]),
+    .D(\bram_inst.do_a [2]),
     .EN(1'h1),
-    .Q(\dds_inst.n136 [11]),
+    .Q(\dds_inst.n173 [2]),
     .SR(1'h0)
   );
   CC_DFF #(
@@ -4445,11 +8095,11 @@ module spi_slave_top(clk_10_MHz, spi_clk, spi_mosi, spi_ncs, spi_miso, dac_out);
     .INIT(1'hx),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _446_ (
+  ) _0797_ (
     .CLK(\bram_inst.clk_a ),
-    .D(\dds_inst.n95 [12]),
+    .D(\bram_inst.do_a [3]),
     .EN(1'h1),
-    .Q(\dds_inst.n136 [12]),
+    .Q(\dds_inst.n173 [3]),
     .SR(1'h0)
   );
   CC_DFF #(
@@ -4458,11 +8108,11 @@ module spi_slave_top(clk_10_MHz, spi_clk, spi_mosi, spi_ncs, spi_miso, dac_out);
     .INIT(1'hx),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _447_ (
+  ) _0798_ (
     .CLK(\bram_inst.clk_a ),
-    .D(\dds_inst.n95 [13]),
+    .D(\bram_inst.do_a [4]),
     .EN(1'h1),
-    .Q(\dds_inst.n136 [13]),
+    .Q(\dds_inst.n173 [4]),
     .SR(1'h0)
   );
   CC_DFF #(
@@ -4471,11 +8121,11 @@ module spi_slave_top(clk_10_MHz, spi_clk, spi_mosi, spi_ncs, spi_miso, dac_out);
     .INIT(1'hx),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _448_ (
+  ) _0799_ (
     .CLK(\bram_inst.clk_a ),
-    .D(\dds_inst.n95 [14]),
+    .D(\bram_inst.do_a [5]),
     .EN(1'h1),
-    .Q(\dds_inst.n136 [14]),
+    .Q(\dds_inst.n173 [5]),
     .SR(1'h0)
   );
   CC_DFF #(
@@ -4484,11 +8134,11 @@ module spi_slave_top(clk_10_MHz, spi_clk, spi_mosi, spi_ncs, spi_miso, dac_out);
     .INIT(1'hx),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _449_ (
+  ) _0800_ (
     .CLK(\bram_inst.clk_a ),
-    .D(\dds_inst.n95 [15]),
+    .D(\bram_inst.do_a [6]),
     .EN(1'h1),
-    .Q(\dds_inst.n136 [15]),
+    .Q(\dds_inst.n173 [6]),
     .SR(1'h0)
   );
   CC_DFF #(
@@ -4497,11 +8147,11 @@ module spi_slave_top(clk_10_MHz, spi_clk, spi_mosi, spi_ncs, spi_miso, dac_out);
     .INIT(1'hx),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _450_ (
+  ) _0801_ (
     .CLK(\bram_inst.clk_a ),
-    .D(\dds_inst.n95 [16]),
+    .D(\bram_inst.do_a [7]),
     .EN(1'h1),
-    .Q(\dds_inst.n136 [16]),
+    .Q(\dds_inst.n173 [7]),
     .SR(1'h0)
   );
   CC_DFF #(
@@ -4510,11 +8160,11 @@ module spi_slave_top(clk_10_MHz, spi_clk, spi_mosi, spi_ncs, spi_miso, dac_out);
     .INIT(1'hx),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _451_ (
+  ) _0802_ (
     .CLK(\bram_inst.clk_a ),
-    .D(\dds_inst.n95 [17]),
+    .D(\bram_inst.do_a [8]),
     .EN(1'h1),
-    .Q(\dds_inst.n136 [17]),
+    .Q(\dds_inst.n173 [8]),
     .SR(1'h0)
   );
   CC_DFF #(
@@ -4523,11 +8173,11 @@ module spi_slave_top(clk_10_MHz, spi_clk, spi_mosi, spi_ncs, spi_miso, dac_out);
     .INIT(1'hx),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _452_ (
+  ) _0803_ (
     .CLK(\bram_inst.clk_a ),
-    .D(\dds_inst.n95 [18]),
+    .D(\bram_inst.do_a [9]),
     .EN(1'h1),
-    .Q(\dds_inst.n136 [18]),
+    .Q(\dds_inst.n173 [9]),
     .SR(1'h0)
   );
   CC_DFF #(
@@ -4536,11 +8186,11 @@ module spi_slave_top(clk_10_MHz, spi_clk, spi_mosi, spi_ncs, spi_miso, dac_out);
     .INIT(1'hx),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _453_ (
+  ) _0804_ (
     .CLK(\bram_inst.clk_a ),
-    .D(\dds_inst.n95 [19]),
+    .D(\bram_inst.do_a [10]),
     .EN(1'h1),
-    .Q(\dds_inst.n136 [19]),
+    .Q(\dds_inst.n173 [10]),
     .SR(1'h0)
   );
   CC_DFF #(
@@ -4549,11 +8199,11 @@ module spi_slave_top(clk_10_MHz, spi_clk, spi_mosi, spi_ncs, spi_miso, dac_out);
     .INIT(1'hx),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _454_ (
+  ) _0805_ (
     .CLK(\bram_inst.clk_a ),
-    .D(\dds_inst.n95 [20]),
+    .D(\bram_inst.do_a [11]),
     .EN(1'h1),
-    .Q(\dds_inst.n136 [20]),
+    .Q(\dds_inst.n173 [11]),
     .SR(1'h0)
   );
   CC_DFF #(
@@ -4562,11 +8212,11 @@ module spi_slave_top(clk_10_MHz, spi_clk, spi_mosi, spi_ncs, spi_miso, dac_out);
     .INIT(1'hx),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _455_ (
+  ) _0806_ (
     .CLK(\bram_inst.clk_a ),
-    .D(\dds_inst.n95 [21]),
+    .D(\bram_inst.do_a [12]),
     .EN(1'h1),
-    .Q(\dds_inst.n136 [21]),
+    .Q(\dds_inst.n173 [12]),
     .SR(1'h0)
   );
   CC_DFF #(
@@ -4575,11 +8225,11 @@ module spi_slave_top(clk_10_MHz, spi_clk, spi_mosi, spi_ncs, spi_miso, dac_out);
     .INIT(1'hx),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _456_ (
+  ) _0807_ (
     .CLK(\bram_inst.clk_a ),
-    .D(\dds_inst.n95 [22]),
+    .D(\bram_inst.do_a [13]),
     .EN(1'h1),
-    .Q(\dds_inst.n136 [22]),
+    .Q(\dds_inst.n173 [13]),
     .SR(1'h0)
   );
   CC_DFF #(
@@ -4588,11 +8238,11 @@ module spi_slave_top(clk_10_MHz, spi_clk, spi_mosi, spi_ncs, spi_miso, dac_out);
     .INIT(1'hx),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _457_ (
+  ) _0808_ (
     .CLK(\bram_inst.clk_a ),
-    .D(\dds_inst.n95 [23]),
+    .D(\bram_inst.do_a [14]),
     .EN(1'h1),
-    .Q(\dds_inst.n136 [23]),
+    .Q(\dds_inst.n173 [14]),
     .SR(1'h0)
   );
   CC_DFF #(
@@ -4601,11 +8251,11 @@ module spi_slave_top(clk_10_MHz, spi_clk, spi_mosi, spi_ncs, spi_miso, dac_out);
     .INIT(1'hx),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _458_ (
+  ) _0809_ (
     .CLK(\bram_inst.clk_a ),
-    .D(\dds_inst.n95 [24]),
+    .D(\bram_inst.do_a [15]),
     .EN(1'h1),
-    .Q(\dds_inst.n136 [24]),
+    .Q(\dds_inst.n173 [15]),
     .SR(1'h0)
   );
   CC_DFF #(
@@ -4614,11 +8264,11 @@ module spi_slave_top(clk_10_MHz, spi_clk, spi_mosi, spi_ncs, spi_miso, dac_out);
     .INIT(1'hx),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _459_ (
+  ) _0810_ (
     .CLK(\bram_inst.clk_a ),
-    .D(\dds_inst.n95 [25]),
+    .D(\bram_inst.do_a [16]),
     .EN(1'h1),
-    .Q(\dds_inst.n136 [25]),
+    .Q(\dds_inst.n173 [16]),
     .SR(1'h0)
   );
   CC_DFF #(
@@ -4627,11 +8277,11 @@ module spi_slave_top(clk_10_MHz, spi_clk, spi_mosi, spi_ncs, spi_miso, dac_out);
     .INIT(1'hx),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _460_ (
+  ) _0811_ (
     .CLK(\bram_inst.clk_a ),
-    .D(\dds_inst.n95 [26]),
+    .D(\bram_inst.do_a [17]),
     .EN(1'h1),
-    .Q(\dds_inst.n136 [26]),
+    .Q(\dds_inst.n173 [17]),
     .SR(1'h0)
   );
   CC_DFF #(
@@ -4640,11 +8290,11 @@ module spi_slave_top(clk_10_MHz, spi_clk, spi_mosi, spi_ncs, spi_miso, dac_out);
     .INIT(1'hx),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _461_ (
+  ) _0812_ (
     .CLK(\bram_inst.clk_a ),
-    .D(\dds_inst.n95 [27]),
+    .D(\bram_inst.do_a [18]),
     .EN(1'h1),
-    .Q(\dds_inst.n136 [27]),
+    .Q(\dds_inst.n173 [18]),
     .SR(1'h0)
   );
   CC_DFF #(
@@ -4653,11 +8303,11 @@ module spi_slave_top(clk_10_MHz, spi_clk, spi_mosi, spi_ncs, spi_miso, dac_out);
     .INIT(1'hx),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _462_ (
+  ) _0813_ (
     .CLK(\bram_inst.clk_a ),
-    .D(\dds_inst.n95 [28]),
+    .D(\bram_inst.do_a [19]),
     .EN(1'h1),
-    .Q(\dds_inst.n136 [28]),
+    .Q(\dds_inst.n173 [19]),
     .SR(1'h0)
   );
   CC_DFF #(
@@ -4666,7 +8316,7 @@ module spi_slave_top(clk_10_MHz, spi_clk, spi_mosi, spi_ncs, spi_miso, dac_out);
     .INIT(1'hx),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _463_ (
+  ) _0814_ (
     .CLK(\bram_inst.clk_a ),
     .D(\dds_inst.fraction_reg [0]),
     .EN(1'h1),
@@ -4679,7 +8329,7 @@ module spi_slave_top(clk_10_MHz, spi_clk, spi_mosi, spi_ncs, spi_miso, dac_out);
     .INIT(1'hx),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _464_ (
+  ) _0815_ (
     .CLK(\bram_inst.clk_a ),
     .D(\dds_inst.fraction_reg [1]),
     .EN(1'h1),
@@ -4692,7 +8342,7 @@ module spi_slave_top(clk_10_MHz, spi_clk, spi_mosi, spi_ncs, spi_miso, dac_out);
     .INIT(1'hx),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _465_ (
+  ) _0816_ (
     .CLK(\bram_inst.clk_a ),
     .D(\dds_inst.fraction_reg [2]),
     .EN(1'h1),
@@ -4705,7 +8355,7 @@ module spi_slave_top(clk_10_MHz, spi_clk, spi_mosi, spi_ncs, spi_miso, dac_out);
     .INIT(1'hx),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _466_ (
+  ) _0817_ (
     .CLK(\bram_inst.clk_a ),
     .D(\dds_inst.fraction_reg [3]),
     .EN(1'h1),
@@ -4718,7 +8368,7 @@ module spi_slave_top(clk_10_MHz, spi_clk, spi_mosi, spi_ncs, spi_miso, dac_out);
     .INIT(1'hx),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _467_ (
+  ) _0818_ (
     .CLK(\bram_inst.clk_a ),
     .D(\dds_inst.fraction_reg [4]),
     .EN(1'h1),
@@ -4731,7 +8381,7 @@ module spi_slave_top(clk_10_MHz, spi_clk, spi_mosi, spi_ncs, spi_miso, dac_out);
     .INIT(1'hx),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _468_ (
+  ) _0819_ (
     .CLK(\bram_inst.clk_a ),
     .D(\dds_inst.fraction_reg [5]),
     .EN(1'h1),
@@ -4744,7 +8394,7 @@ module spi_slave_top(clk_10_MHz, spi_clk, spi_mosi, spi_ncs, spi_miso, dac_out);
     .INIT(1'hx),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _469_ (
+  ) _0820_ (
     .CLK(\bram_inst.clk_a ),
     .D(\dds_inst.fraction_reg [6]),
     .EN(1'h1),
@@ -4757,7 +8407,7 @@ module spi_slave_top(clk_10_MHz, spi_clk, spi_mosi, spi_ncs, spi_miso, dac_out);
     .INIT(1'hx),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _470_ (
+  ) _0821_ (
     .CLK(\bram_inst.clk_a ),
     .D(\dds_inst.fraction_reg [7]),
     .EN(1'h1),
@@ -4770,11 +8420,11 @@ module spi_slave_top(clk_10_MHz, spi_clk, spi_mosi, spi_ncs, spi_miso, dac_out);
     .INIT(1'hx),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _471_ (
+  ) _0822_ (
     .CLK(\bram_inst.clk_a ),
-    .D(\bram_inst.do_a [0]),
+    .D(\dds_inst.interp_lo_prod [8]),
     .EN(1'h1),
-    .Q(\dds_inst.n134 [0]),
+    .Q(\dds_inst.n175 [8]),
     .SR(1'h0)
   );
   CC_DFF #(
@@ -4783,11 +8433,11 @@ module spi_slave_top(clk_10_MHz, spi_clk, spi_mosi, spi_ncs, spi_miso, dac_out);
     .INIT(1'hx),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _472_ (
+  ) _0823_ (
     .CLK(\bram_inst.clk_a ),
-    .D(\bram_inst.do_a [1]),
+    .D(\dds_inst.interp_lo_prod [9]),
     .EN(1'h1),
-    .Q(\dds_inst.n134 [1]),
+    .Q(\dds_inst.n175 [9]),
     .SR(1'h0)
   );
   CC_DFF #(
@@ -4796,11 +8446,11 @@ module spi_slave_top(clk_10_MHz, spi_clk, spi_mosi, spi_ncs, spi_miso, dac_out);
     .INIT(1'hx),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _473_ (
+  ) _0824_ (
     .CLK(\bram_inst.clk_a ),
-    .D(\bram_inst.do_a [2]),
+    .D(\dds_inst.n134 [10]),
     .EN(1'h1),
-    .Q(\dds_inst.n134 [2]),
+    .Q(\dds_inst.n175 [10]),
     .SR(1'h0)
   );
   CC_DFF #(
@@ -4809,11 +8459,11 @@ module spi_slave_top(clk_10_MHz, spi_clk, spi_mosi, spi_ncs, spi_miso, dac_out);
     .INIT(1'hx),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _474_ (
+  ) _0825_ (
     .CLK(\bram_inst.clk_a ),
-    .D(\bram_inst.do_a [3]),
+    .D(\dds_inst.n134 [11]),
     .EN(1'h1),
-    .Q(\dds_inst.n134 [3]),
+    .Q(\dds_inst.n175 [11]),
     .SR(1'h0)
   );
   CC_DFF #(
@@ -4822,11 +8472,11 @@ module spi_slave_top(clk_10_MHz, spi_clk, spi_mosi, spi_ncs, spi_miso, dac_out);
     .INIT(1'hx),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _475_ (
+  ) _0826_ (
     .CLK(\bram_inst.clk_a ),
-    .D(\bram_inst.do_a [4]),
+    .D(\dds_inst.n134 [12]),
     .EN(1'h1),
-    .Q(\dds_inst.n134 [4]),
+    .Q(\dds_inst.n175 [12]),
     .SR(1'h0)
   );
   CC_DFF #(
@@ -4835,11 +8485,11 @@ module spi_slave_top(clk_10_MHz, spi_clk, spi_mosi, spi_ncs, spi_miso, dac_out);
     .INIT(1'hx),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _476_ (
+  ) _0827_ (
     .CLK(\bram_inst.clk_a ),
-    .D(\bram_inst.do_a [5]),
+    .D(\dds_inst.n134 [13]),
     .EN(1'h1),
-    .Q(\dds_inst.n134 [5]),
+    .Q(\dds_inst.n175 [13]),
     .SR(1'h0)
   );
   CC_DFF #(
@@ -4848,11 +8498,11 @@ module spi_slave_top(clk_10_MHz, spi_clk, spi_mosi, spi_ncs, spi_miso, dac_out);
     .INIT(1'hx),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _477_ (
+  ) _0828_ (
     .CLK(\bram_inst.clk_a ),
-    .D(\bram_inst.do_a [6]),
+    .D(\dds_inst.n134 [14]),
     .EN(1'h1),
-    .Q(\dds_inst.n134 [6]),
+    .Q(\dds_inst.n175 [14]),
     .SR(1'h0)
   );
   CC_DFF #(
@@ -4861,11 +8511,11 @@ module spi_slave_top(clk_10_MHz, spi_clk, spi_mosi, spi_ncs, spi_miso, dac_out);
     .INIT(1'hx),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _478_ (
+  ) _0829_ (
     .CLK(\bram_inst.clk_a ),
-    .D(\bram_inst.do_a [7]),
+    .D(\dds_inst.n134 [15]),
     .EN(1'h1),
-    .Q(\dds_inst.n134 [7]),
+    .Q(\dds_inst.n175 [15]),
     .SR(1'h0)
   );
   CC_DFF #(
@@ -4874,11 +8524,11 @@ module spi_slave_top(clk_10_MHz, spi_clk, spi_mosi, spi_ncs, spi_miso, dac_out);
     .INIT(1'hx),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _479_ (
+  ) _0830_ (
     .CLK(\bram_inst.clk_a ),
-    .D(\bram_inst.do_a [8]),
+    .D(\dds_inst.n134 [16]),
     .EN(1'h1),
-    .Q(\dds_inst.n134 [8]),
+    .Q(\dds_inst.n175 [16]),
     .SR(1'h0)
   );
   CC_DFF #(
@@ -4887,11 +8537,11 @@ module spi_slave_top(clk_10_MHz, spi_clk, spi_mosi, spi_ncs, spi_miso, dac_out);
     .INIT(1'hx),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _480_ (
+  ) _0831_ (
     .CLK(\bram_inst.clk_a ),
-    .D(\bram_inst.do_a [9]),
+    .D(\dds_inst.n134 [17]),
     .EN(1'h1),
-    .Q(\dds_inst.n134 [9]),
+    .Q(\dds_inst.n175 [17]),
     .SR(1'h0)
   );
   CC_DFF #(
@@ -4900,11 +8550,11 @@ module spi_slave_top(clk_10_MHz, spi_clk, spi_mosi, spi_ncs, spi_miso, dac_out);
     .INIT(1'hx),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _481_ (
+  ) _0832_ (
     .CLK(\bram_inst.clk_a ),
-    .D(\bram_inst.do_a [10]),
+    .D(\dds_inst.n134 [18]),
     .EN(1'h1),
-    .Q(\dds_inst.n134 [10]),
+    .Q(\dds_inst.n175 [18]),
     .SR(1'h0)
   );
   CC_DFF #(
@@ -4913,11 +8563,11 @@ module spi_slave_top(clk_10_MHz, spi_clk, spi_mosi, spi_ncs, spi_miso, dac_out);
     .INIT(1'hx),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _482_ (
+  ) _0833_ (
     .CLK(\bram_inst.clk_a ),
-    .D(\bram_inst.do_a [11]),
+    .D(\dds_inst.n134 [19]),
     .EN(1'h1),
-    .Q(\dds_inst.n134 [11]),
+    .Q(\dds_inst.n175 [19]),
     .SR(1'h0)
   );
   CC_DFF #(
@@ -4926,11 +8576,11 @@ module spi_slave_top(clk_10_MHz, spi_clk, spi_mosi, spi_ncs, spi_miso, dac_out);
     .INIT(1'hx),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _483_ (
+  ) _0834_ (
     .CLK(\bram_inst.clk_a ),
-    .D(\bram_inst.do_a [12]),
+    .D(\dds_inst.n134 [20]),
     .EN(1'h1),
-    .Q(\dds_inst.n134 [12]),
+    .Q(\dds_inst.n175 [20]),
     .SR(1'h0)
   );
   CC_DFF #(
@@ -4939,11 +8589,11 @@ module spi_slave_top(clk_10_MHz, spi_clk, spi_mosi, spi_ncs, spi_miso, dac_out);
     .INIT(1'hx),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _484_ (
+  ) _0835_ (
     .CLK(\bram_inst.clk_a ),
-    .D(\bram_inst.do_a [13]),
+    .D(\dds_inst.n134 [21]),
     .EN(1'h1),
-    .Q(\dds_inst.n134 [13]),
+    .Q(\dds_inst.n175 [21]),
     .SR(1'h0)
   );
   CC_DFF #(
@@ -4952,11 +8602,11 @@ module spi_slave_top(clk_10_MHz, spi_clk, spi_mosi, spi_ncs, spi_miso, dac_out);
     .INIT(1'hx),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _485_ (
+  ) _0836_ (
     .CLK(\bram_inst.clk_a ),
-    .D(\bram_inst.do_a [14]),
+    .D(\dds_inst.n134 [22]),
     .EN(1'h1),
-    .Q(\dds_inst.n134 [14]),
+    .Q(\dds_inst.n175 [22]),
     .SR(1'h0)
   );
   CC_DFF #(
@@ -4965,11 +8615,11 @@ module spi_slave_top(clk_10_MHz, spi_clk, spi_mosi, spi_ncs, spi_miso, dac_out);
     .INIT(1'hx),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _486_ (
+  ) _0837_ (
     .CLK(\bram_inst.clk_a ),
-    .D(\bram_inst.do_a [15]),
+    .D(\dds_inst.n134 [23]),
     .EN(1'h1),
-    .Q(\dds_inst.n134 [15]),
+    .Q(\dds_inst.n175 [23]),
     .SR(1'h0)
   );
   CC_DFF #(
@@ -4978,11 +8628,11 @@ module spi_slave_top(clk_10_MHz, spi_clk, spi_mosi, spi_ncs, spi_miso, dac_out);
     .INIT(1'hx),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _487_ (
+  ) _0838_ (
     .CLK(\bram_inst.clk_a ),
-    .D(\bram_inst.do_a [16]),
+    .D(\dds_inst.n134 [24]),
     .EN(1'h1),
-    .Q(\dds_inst.n134 [16]),
+    .Q(\dds_inst.n175 [24]),
     .SR(1'h0)
   );
   CC_DFF #(
@@ -4991,11 +8641,11 @@ module spi_slave_top(clk_10_MHz, spi_clk, spi_mosi, spi_ncs, spi_miso, dac_out);
     .INIT(1'hx),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _488_ (
+  ) _0839_ (
     .CLK(\bram_inst.clk_a ),
-    .D(\bram_inst.do_a [17]),
+    .D(\dds_inst.n134 [25]),
     .EN(1'h1),
-    .Q(\dds_inst.n134 [17]),
+    .Q(\dds_inst.n175 [25]),
     .SR(1'h0)
   );
   CC_DFF #(
@@ -5004,11 +8654,11 @@ module spi_slave_top(clk_10_MHz, spi_clk, spi_mosi, spi_ncs, spi_miso, dac_out);
     .INIT(1'hx),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _489_ (
+  ) _0840_ (
     .CLK(\bram_inst.clk_a ),
-    .D(\bram_inst.do_a [18]),
+    .D(\dds_inst.n134 [26]),
     .EN(1'h1),
-    .Q(\dds_inst.n134 [18]),
+    .Q(\dds_inst.n175 [26]),
     .SR(1'h0)
   );
   CC_DFF #(
@@ -5017,11 +8667,11 @@ module spi_slave_top(clk_10_MHz, spi_clk, spi_mosi, spi_ncs, spi_miso, dac_out);
     .INIT(1'hx),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _490_ (
+  ) _0841_ (
     .CLK(\bram_inst.clk_a ),
-    .D(\bram_inst.do_a [19]),
+    .D(\dds_inst.n134 [27]),
     .EN(1'h1),
-    .Q(\dds_inst.n134 [19]),
+    .Q(\dds_inst.n175 [27]),
     .SR(1'h0)
   );
   CC_DFF #(
@@ -5030,11 +8680,11 @@ module spi_slave_top(clk_10_MHz, spi_clk, spi_mosi, spi_ncs, spi_miso, dac_out);
     .INIT(1'hx),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _491_ (
+  ) _0842_ (
     .CLK(\bram_inst.clk_a ),
-    .D(\dds_inst.n75 [0]),
+    .D(\dds_inst.n134 [28]),
     .EN(1'h1),
-    .Q(\dds_inst.diff_reg [0]),
+    .Q(\dds_inst.n175 [28]),
     .SR(1'h0)
   );
   CC_DFF #(
@@ -5043,11 +8693,11 @@ module spi_slave_top(clk_10_MHz, spi_clk, spi_mosi, spi_ncs, spi_miso, dac_out);
     .INIT(1'hx),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _492_ (
+  ) _0843_ (
     .CLK(\bram_inst.clk_a ),
-    .D(\dds_inst.n75 [1]),
+    .D(\dds_inst.n173 [0]),
     .EN(1'h1),
-    .Q(\dds_inst.diff_reg [1]),
+    .Q(\dds_inst.n176 [0]),
     .SR(1'h0)
   );
   CC_DFF #(
@@ -5056,11 +8706,11 @@ module spi_slave_top(clk_10_MHz, spi_clk, spi_mosi, spi_ncs, spi_miso, dac_out);
     .INIT(1'hx),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _493_ (
+  ) _0844_ (
     .CLK(\bram_inst.clk_a ),
-    .D(\dds_inst.n75 [2]),
+    .D(\dds_inst.n173 [1]),
     .EN(1'h1),
-    .Q(\dds_inst.diff_reg [2]),
+    .Q(\dds_inst.n176 [1]),
     .SR(1'h0)
   );
   CC_DFF #(
@@ -5069,11 +8719,11 @@ module spi_slave_top(clk_10_MHz, spi_clk, spi_mosi, spi_ncs, spi_miso, dac_out);
     .INIT(1'hx),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _494_ (
+  ) _0845_ (
     .CLK(\bram_inst.clk_a ),
-    .D(\dds_inst.n75 [3]),
+    .D(\dds_inst.n173 [2]),
     .EN(1'h1),
-    .Q(\dds_inst.diff_reg [3]),
+    .Q(\dds_inst.n176 [2]),
     .SR(1'h0)
   );
   CC_DFF #(
@@ -5082,11 +8732,11 @@ module spi_slave_top(clk_10_MHz, spi_clk, spi_mosi, spi_ncs, spi_miso, dac_out);
     .INIT(1'hx),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _495_ (
+  ) _0846_ (
     .CLK(\bram_inst.clk_a ),
-    .D(\dds_inst.n75 [4]),
+    .D(\dds_inst.n173 [3]),
     .EN(1'h1),
-    .Q(\dds_inst.diff_reg [4]),
+    .Q(\dds_inst.n176 [3]),
     .SR(1'h0)
   );
   CC_DFF #(
@@ -5095,11 +8745,11 @@ module spi_slave_top(clk_10_MHz, spi_clk, spi_mosi, spi_ncs, spi_miso, dac_out);
     .INIT(1'hx),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _496_ (
+  ) _0847_ (
     .CLK(\bram_inst.clk_a ),
-    .D(\dds_inst.n75 [5]),
+    .D(\dds_inst.n173 [4]),
     .EN(1'h1),
-    .Q(\dds_inst.diff_reg [5]),
+    .Q(\dds_inst.n176 [4]),
     .SR(1'h0)
   );
   CC_DFF #(
@@ -5108,11 +8758,11 @@ module spi_slave_top(clk_10_MHz, spi_clk, spi_mosi, spi_ncs, spi_miso, dac_out);
     .INIT(1'hx),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _497_ (
+  ) _0848_ (
     .CLK(\bram_inst.clk_a ),
-    .D(\dds_inst.n75 [6]),
+    .D(\dds_inst.n173 [5]),
     .EN(1'h1),
-    .Q(\dds_inst.diff_reg [6]),
+    .Q(\dds_inst.n176 [5]),
     .SR(1'h0)
   );
   CC_DFF #(
@@ -5121,11 +8771,11 @@ module spi_slave_top(clk_10_MHz, spi_clk, spi_mosi, spi_ncs, spi_miso, dac_out);
     .INIT(1'hx),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _498_ (
+  ) _0849_ (
     .CLK(\bram_inst.clk_a ),
-    .D(\dds_inst.n75 [7]),
+    .D(\dds_inst.n173 [6]),
     .EN(1'h1),
-    .Q(\dds_inst.diff_reg [7]),
+    .Q(\dds_inst.n176 [6]),
     .SR(1'h0)
   );
   CC_DFF #(
@@ -5134,11 +8784,11 @@ module spi_slave_top(clk_10_MHz, spi_clk, spi_mosi, spi_ncs, spi_miso, dac_out);
     .INIT(1'hx),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _499_ (
+  ) _0850_ (
     .CLK(\bram_inst.clk_a ),
-    .D(\dds_inst.n75 [8]),
+    .D(\dds_inst.n173 [7]),
     .EN(1'h1),
-    .Q(\dds_inst.diff_reg [8]),
+    .Q(\dds_inst.n176 [7]),
     .SR(1'h0)
   );
   CC_DFF #(
@@ -5147,11 +8797,11 @@ module spi_slave_top(clk_10_MHz, spi_clk, spi_mosi, spi_ncs, spi_miso, dac_out);
     .INIT(1'hx),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _500_ (
+  ) _0851_ (
     .CLK(\bram_inst.clk_a ),
-    .D(\dds_inst.n75 [9]),
+    .D(\dds_inst.n173 [8]),
     .EN(1'h1),
-    .Q(\dds_inst.diff_reg [9]),
+    .Q(\dds_inst.n176 [8]),
     .SR(1'h0)
   );
   CC_DFF #(
@@ -5160,11 +8810,11 @@ module spi_slave_top(clk_10_MHz, spi_clk, spi_mosi, spi_ncs, spi_miso, dac_out);
     .INIT(1'hx),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _501_ (
+  ) _0852_ (
     .CLK(\bram_inst.clk_a ),
-    .D(\dds_inst.n75 [10]),
+    .D(\dds_inst.n173 [9]),
     .EN(1'h1),
-    .Q(\dds_inst.diff_reg [10]),
+    .Q(\dds_inst.n176 [9]),
     .SR(1'h0)
   );
   CC_DFF #(
@@ -5173,11 +8823,11 @@ module spi_slave_top(clk_10_MHz, spi_clk, spi_mosi, spi_ncs, spi_miso, dac_out);
     .INIT(1'hx),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _502_ (
+  ) _0853_ (
     .CLK(\bram_inst.clk_a ),
-    .D(\dds_inst.n75 [11]),
+    .D(\dds_inst.n173 [10]),
     .EN(1'h1),
-    .Q(\dds_inst.diff_reg [11]),
+    .Q(\dds_inst.n176 [10]),
     .SR(1'h0)
   );
   CC_DFF #(
@@ -5186,11 +8836,11 @@ module spi_slave_top(clk_10_MHz, spi_clk, spi_mosi, spi_ncs, spi_miso, dac_out);
     .INIT(1'hx),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _503_ (
+  ) _0854_ (
     .CLK(\bram_inst.clk_a ),
-    .D(\dds_inst.n75 [12]),
+    .D(\dds_inst.n173 [11]),
     .EN(1'h1),
-    .Q(\dds_inst.diff_reg [12]),
+    .Q(\dds_inst.n176 [11]),
     .SR(1'h0)
   );
   CC_DFF #(
@@ -5199,11 +8849,11 @@ module spi_slave_top(clk_10_MHz, spi_clk, spi_mosi, spi_ncs, spi_miso, dac_out);
     .INIT(1'hx),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _504_ (
+  ) _0855_ (
     .CLK(\bram_inst.clk_a ),
-    .D(\dds_inst.n75 [13]),
+    .D(\dds_inst.n173 [12]),
     .EN(1'h1),
-    .Q(\dds_inst.diff_reg [13]),
+    .Q(\dds_inst.n176 [12]),
     .SR(1'h0)
   );
   CC_DFF #(
@@ -5212,11 +8862,11 @@ module spi_slave_top(clk_10_MHz, spi_clk, spi_mosi, spi_ncs, spi_miso, dac_out);
     .INIT(1'hx),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _505_ (
+  ) _0856_ (
     .CLK(\bram_inst.clk_a ),
-    .D(\dds_inst.n75 [14]),
+    .D(\dds_inst.n173 [13]),
     .EN(1'h1),
-    .Q(\dds_inst.diff_reg [14]),
+    .Q(\dds_inst.n176 [13]),
     .SR(1'h0)
   );
   CC_DFF #(
@@ -5225,11 +8875,11 @@ module spi_slave_top(clk_10_MHz, spi_clk, spi_mosi, spi_ncs, spi_miso, dac_out);
     .INIT(1'hx),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _506_ (
+  ) _0857_ (
     .CLK(\bram_inst.clk_a ),
-    .D(\dds_inst.n75 [15]),
+    .D(\dds_inst.n173 [14]),
     .EN(1'h1),
-    .Q(\dds_inst.diff_reg [15]),
+    .Q(\dds_inst.n176 [14]),
     .SR(1'h0)
   );
   CC_DFF #(
@@ -5238,11 +8888,11 @@ module spi_slave_top(clk_10_MHz, spi_clk, spi_mosi, spi_ncs, spi_miso, dac_out);
     .INIT(1'hx),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _507_ (
+  ) _0858_ (
     .CLK(\bram_inst.clk_a ),
-    .D(\dds_inst.n75 [16]),
+    .D(\dds_inst.n173 [15]),
     .EN(1'h1),
-    .Q(\dds_inst.diff_reg [16]),
+    .Q(\dds_inst.n176 [15]),
     .SR(1'h0)
   );
   CC_DFF #(
@@ -5251,11 +8901,11 @@ module spi_slave_top(clk_10_MHz, spi_clk, spi_mosi, spi_ncs, spi_miso, dac_out);
     .INIT(1'hx),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _508_ (
+  ) _0859_ (
     .CLK(\bram_inst.clk_a ),
-    .D(\dds_inst.n75 [17]),
+    .D(\dds_inst.n173 [16]),
     .EN(1'h1),
-    .Q(\dds_inst.diff_reg [17]),
+    .Q(\dds_inst.n176 [16]),
     .SR(1'h0)
   );
   CC_DFF #(
@@ -5264,11 +8914,11 @@ module spi_slave_top(clk_10_MHz, spi_clk, spi_mosi, spi_ncs, spi_miso, dac_out);
     .INIT(1'hx),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _509_ (
+  ) _0860_ (
     .CLK(\bram_inst.clk_a ),
-    .D(\dds_inst.n75 [18]),
+    .D(\dds_inst.n173 [17]),
     .EN(1'h1),
-    .Q(\dds_inst.diff_reg [18]),
+    .Q(\dds_inst.n176 [17]),
     .SR(1'h0)
   );
   CC_DFF #(
@@ -5277,11 +8927,11 @@ module spi_slave_top(clk_10_MHz, spi_clk, spi_mosi, spi_ncs, spi_miso, dac_out);
     .INIT(1'hx),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _510_ (
+  ) _0861_ (
     .CLK(\bram_inst.clk_a ),
-    .D(\dds_inst.n75 [19]),
+    .D(\dds_inst.n173 [18]),
     .EN(1'h1),
-    .Q(\dds_inst.diff_reg [19]),
+    .Q(\dds_inst.n176 [18]),
     .SR(1'h0)
   );
   CC_DFF #(
@@ -5290,11 +8940,11 @@ module spi_slave_top(clk_10_MHz, spi_clk, spi_mosi, spi_ncs, spi_miso, dac_out);
     .INIT(1'hx),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _511_ (
+  ) _0862_ (
     .CLK(\bram_inst.clk_a ),
-    .D(\dds_inst.n75 [20]),
+    .D(\dds_inst.n173 [19]),
     .EN(1'h1),
-    .Q(\dds_inst.diff_reg [20]),
+    .Q(\dds_inst.n176 [19]),
     .SR(1'h0)
   );
   CC_DFF #(
@@ -5303,9 +8953,2700 @@ module spi_slave_top(clk_10_MHz, spi_clk, spi_mosi, spi_ncs, spi_miso, dac_out);
     .INIT(1'hx),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _512_ (
+  ) _0863_ (
     .CLK(\bram_inst.clk_a ),
-    .D(\dds_inst.n55 [14]),
+    .D(\dds_inst.n176 [0]),
+    .EN(1'h1),
+    .Q(\dds_inst.n101 [8]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0864_ (
+    .CLK(\bram_inst.clk_a ),
+    .D(\dds_inst.n176 [1]),
+    .EN(1'h1),
+    .Q(\dds_inst.n101 [9]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0865_ (
+    .CLK(\bram_inst.clk_a ),
+    .D(\dds_inst.n176 [2]),
+    .EN(1'h1),
+    .Q(\dds_inst.n101 [10]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0866_ (
+    .CLK(\bram_inst.clk_a ),
+    .D(\dds_inst.n176 [3]),
+    .EN(1'h1),
+    .Q(\dds_inst.n101 [11]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0867_ (
+    .CLK(\bram_inst.clk_a ),
+    .D(\dds_inst.n176 [4]),
+    .EN(1'h1),
+    .Q(\dds_inst.n101 [12]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0868_ (
+    .CLK(\bram_inst.clk_a ),
+    .D(\dds_inst.n176 [5]),
+    .EN(1'h1),
+    .Q(\dds_inst.n101 [13]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0869_ (
+    .CLK(\bram_inst.clk_a ),
+    .D(\dds_inst.n176 [6]),
+    .EN(1'h1),
+    .Q(\dds_inst.n101 [14]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0870_ (
+    .CLK(\bram_inst.clk_a ),
+    .D(\dds_inst.n176 [7]),
+    .EN(1'h1),
+    .Q(\dds_inst.n101 [15]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0871_ (
+    .CLK(\bram_inst.clk_a ),
+    .D(\dds_inst.n176 [8]),
+    .EN(1'h1),
+    .Q(\dds_inst.n101 [16]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0872_ (
+    .CLK(\bram_inst.clk_a ),
+    .D(\dds_inst.n176 [9]),
+    .EN(1'h1),
+    .Q(\dds_inst.n101 [17]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0873_ (
+    .CLK(\bram_inst.clk_a ),
+    .D(\dds_inst.n176 [10]),
+    .EN(1'h1),
+    .Q(\dds_inst.n101 [18]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0874_ (
+    .CLK(\bram_inst.clk_a ),
+    .D(\dds_inst.n176 [11]),
+    .EN(1'h1),
+    .Q(\dds_inst.n101 [19]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0875_ (
+    .CLK(\bram_inst.clk_a ),
+    .D(\dds_inst.n176 [12]),
+    .EN(1'h1),
+    .Q(\dds_inst.n101 [20]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0876_ (
+    .CLK(\bram_inst.clk_a ),
+    .D(\dds_inst.n176 [13]),
+    .EN(1'h1),
+    .Q(\dds_inst.n101 [21]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0877_ (
+    .CLK(\bram_inst.clk_a ),
+    .D(\dds_inst.n176 [14]),
+    .EN(1'h1),
+    .Q(\dds_inst.n101 [22]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0878_ (
+    .CLK(\bram_inst.clk_a ),
+    .D(\dds_inst.n176 [15]),
+    .EN(1'h1),
+    .Q(\dds_inst.n101 [23]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0879_ (
+    .CLK(\bram_inst.clk_a ),
+    .D(\dds_inst.n176 [16]),
+    .EN(1'h1),
+    .Q(\dds_inst.n101 [24]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0880_ (
+    .CLK(\bram_inst.clk_a ),
+    .D(\dds_inst.n176 [17]),
+    .EN(1'h1),
+    .Q(\dds_inst.n101 [25]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0881_ (
+    .CLK(\bram_inst.clk_a ),
+    .D(\dds_inst.n176 [18]),
+    .EN(1'h1),
+    .Q(\dds_inst.n101 [26]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0882_ (
+    .CLK(\bram_inst.clk_a ),
+    .D(\dds_inst.n176 [19]),
+    .EN(1'h1),
+    .Q(\dds_inst.n101 [27]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0883_ (
+    .CLK(\bram_inst.clk_a ),
+    .D(\dds_inst.interp_sum [8]),
+    .EN(1'h1),
+    .Q(\dds_inst.interp_reg [0]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0884_ (
+    .CLK(\bram_inst.clk_a ),
+    .D(\dds_inst.interp_sum [9]),
+    .EN(1'h1),
+    .Q(\dds_inst.interp_reg [1]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0885_ (
+    .CLK(\bram_inst.clk_a ),
+    .D(\dds_inst.interp_sum [10]),
+    .EN(1'h1),
+    .Q(\dds_inst.interp_reg [2]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0886_ (
+    .CLK(\bram_inst.clk_a ),
+    .D(\dds_inst.interp_sum [11]),
+    .EN(1'h1),
+    .Q(\dds_inst.interp_reg [3]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0887_ (
+    .CLK(\bram_inst.clk_a ),
+    .D(\dds_inst.interp_sum [12]),
+    .EN(1'h1),
+    .Q(\dds_inst.interp_reg [4]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0888_ (
+    .CLK(\bram_inst.clk_a ),
+    .D(\dds_inst.interp_sum [13]),
+    .EN(1'h1),
+    .Q(\dds_inst.interp_reg [5]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0889_ (
+    .CLK(\bram_inst.clk_a ),
+    .D(\dds_inst.interp_sum [14]),
+    .EN(1'h1),
+    .Q(\dds_inst.interp_reg [6]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0890_ (
+    .CLK(\bram_inst.clk_a ),
+    .D(\dds_inst.interp_sum [15]),
+    .EN(1'h1),
+    .Q(\dds_inst.interp_reg [7]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0891_ (
+    .CLK(\bram_inst.clk_a ),
+    .D(\dds_inst.interp_sum [16]),
+    .EN(1'h1),
+    .Q(\dds_inst.interp_reg [8]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0892_ (
+    .CLK(\bram_inst.clk_a ),
+    .D(\dds_inst.interp_sum [17]),
+    .EN(1'h1),
+    .Q(\dds_inst.interp_reg [9]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0893_ (
+    .CLK(\bram_inst.clk_a ),
+    .D(\dds_inst.interp_sum [18]),
+    .EN(1'h1),
+    .Q(\dds_inst.interp_reg [10]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0894_ (
+    .CLK(\bram_inst.clk_a ),
+    .D(\dds_inst.interp_sum [19]),
+    .EN(1'h1),
+    .Q(\dds_inst.interp_reg [11]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0895_ (
+    .CLK(\bram_inst.clk_a ),
+    .D(\dds_inst.interp_sum [20]),
+    .EN(1'h1),
+    .Q(\dds_inst.interp_reg [12]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0896_ (
+    .CLK(\bram_inst.clk_a ),
+    .D(\dds_inst.interp_sum [21]),
+    .EN(1'h1),
+    .Q(\dds_inst.interp_reg [13]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0897_ (
+    .CLK(\bram_inst.clk_a ),
+    .D(\dds_inst.interp_sum [22]),
+    .EN(1'h1),
+    .Q(\dds_inst.interp_reg [14]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0898_ (
+    .CLK(\bram_inst.clk_a ),
+    .D(\dds_inst.interp_sum [23]),
+    .EN(1'h1),
+    .Q(\dds_inst.interp_reg [15]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0899_ (
+    .CLK(\bram_inst.clk_a ),
+    .D(\dds_inst.interp_sum [24]),
+    .EN(1'h1),
+    .Q(\dds_inst.interp_reg [16]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0900_ (
+    .CLK(\bram_inst.clk_a ),
+    .D(\dds_inst.interp_sum [25]),
+    .EN(1'h1),
+    .Q(\dds_inst.interp_reg [17]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0901_ (
+    .CLK(\bram_inst.clk_a ),
+    .D(\dds_inst.interp_sum [26]),
+    .EN(1'h1),
+    .Q(\dds_inst.interp_reg [18]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0902_ (
+    .CLK(\bram_inst.clk_a ),
+    .D(\dds_inst.interp_sum [27]),
+    .EN(1'h1),
+    .Q(\dds_inst.interp_reg [19]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0903_ (
+    .CLK(\bram_inst.clk_a ),
+    .D(\dds_inst.interp_sum [28]),
+    .EN(1'h1),
+    .Q(\dds_inst.interp_reg [20]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0904_ (
+    .CLK(\bram_inst.clk_a ),
+    .D(\dds_inst.n107 [27]),
+    .EN(1'h1),
+    .Q(\dds_inst.dac_reg [0]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0905_ (
+    .CLK(\bram_inst.clk_a ),
+    .D(\dds_inst.n107 [28]),
+    .EN(1'h1),
+    .Q(\dds_inst.dac_reg [1]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0906_ (
+    .CLK(\bram_inst.clk_a ),
+    .D(\dds_inst.n107 [29]),
+    .EN(1'h1),
+    .Q(\dds_inst.dac_reg [2]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0907_ (
+    .CLK(\bram_inst.clk_a ),
+    .D(\dds_inst.n107 [30]),
+    .EN(1'h1),
+    .Q(\dds_inst.dac_reg [3]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0908_ (
+    .CLK(\bram_inst.clk_a ),
+    .D(\dds_inst.n107 [31]),
+    .EN(1'h1),
+    .Q(\dds_inst.dac_reg [4]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0909_ (
+    .CLK(\bram_inst.clk_a ),
+    .D(\dds_inst.n107 [32]),
+    .EN(1'h1),
+    .Q(\dds_inst.dac_reg [5]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0910_ (
+    .CLK(\bram_inst.clk_a ),
+    .D(\dds_inst.n107 [33]),
+    .EN(1'h1),
+    .Q(\dds_inst.dac_reg [6]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0911_ (
+    .CLK(\bram_inst.clk_a ),
+    .D(\dds_inst.n107 [34]),
+    .EN(1'h1),
+    .Q(\dds_inst.n147 ),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0912_ (
+    .CLK(\bram_inst.clk_a ),
+    .D(\dds_inst.n123 [8]),
+    .EN(1'h1),
+    .Q(\dds_inst.interp_lo_prod [8]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0913_ (
+    .CLK(\bram_inst.clk_a ),
+    .D(\dds_inst.n123 [9]),
+    .EN(1'h1),
+    .Q(\dds_inst.interp_lo_prod [9]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0914_ (
+    .CLK(\bram_inst.clk_a ),
+    .D(\dds_inst.n123 [10]),
+    .EN(1'h1),
+    .Q(\dds_inst.interp_lo_prod [10]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0915_ (
+    .CLK(\bram_inst.clk_a ),
+    .D(\dds_inst.n123 [11]),
+    .EN(1'h1),
+    .Q(\dds_inst.interp_lo_prod [11]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0916_ (
+    .CLK(\bram_inst.clk_a ),
+    .D(\dds_inst.n123 [12]),
+    .EN(1'h1),
+    .Q(\dds_inst.interp_lo_prod [12]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0917_ (
+    .CLK(\bram_inst.clk_a ),
+    .D(\dds_inst.n123 [13]),
+    .EN(1'h1),
+    .Q(\dds_inst.interp_lo_prod [13]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0918_ (
+    .CLK(\bram_inst.clk_a ),
+    .D(\dds_inst.n123 [14]),
+    .EN(1'h1),
+    .Q(\dds_inst.interp_lo_prod [14]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0919_ (
+    .CLK(\bram_inst.clk_a ),
+    .D(\dds_inst.n123 [15]),
+    .EN(1'h1),
+    .Q(\dds_inst.interp_lo_prod [15]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0920_ (
+    .CLK(\bram_inst.clk_a ),
+    .D(\dds_inst.n123 [16]),
+    .EN(1'h1),
+    .Q(\dds_inst.interp_lo_prod [16]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0921_ (
+    .CLK(\bram_inst.clk_a ),
+    .D(\dds_inst.n123 [17]),
+    .EN(1'h1),
+    .Q(\dds_inst.interp_lo_prod [17]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0922_ (
+    .CLK(\bram_inst.clk_a ),
+    .D(\dds_inst.n129 [0]),
+    .EN(1'h1),
+    .Q(\dds_inst.interp_hi_prod [0]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0923_ (
+    .CLK(\bram_inst.clk_a ),
+    .D(\dds_inst.n129 [1]),
+    .EN(1'h1),
+    .Q(\dds_inst.interp_hi_prod [1]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0924_ (
+    .CLK(\bram_inst.clk_a ),
+    .D(\dds_inst.n129 [2]),
+    .EN(1'h1),
+    .Q(\dds_inst.interp_hi_prod [2]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0925_ (
+    .CLK(\bram_inst.clk_a ),
+    .D(\dds_inst.n129 [3]),
+    .EN(1'h1),
+    .Q(\dds_inst.interp_hi_prod [3]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0926_ (
+    .CLK(\bram_inst.clk_a ),
+    .D(\dds_inst.n129 [4]),
+    .EN(1'h1),
+    .Q(\dds_inst.interp_hi_prod [4]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0927_ (
+    .CLK(\bram_inst.clk_a ),
+    .D(\dds_inst.n129 [5]),
+    .EN(1'h1),
+    .Q(\dds_inst.interp_hi_prod [5]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0928_ (
+    .CLK(\bram_inst.clk_a ),
+    .D(\dds_inst.n129 [6]),
+    .EN(1'h1),
+    .Q(\dds_inst.interp_hi_prod [6]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0929_ (
+    .CLK(\bram_inst.clk_a ),
+    .D(\dds_inst.n129 [7]),
+    .EN(1'h1),
+    .Q(\dds_inst.interp_hi_prod [7]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0930_ (
+    .CLK(\bram_inst.clk_a ),
+    .D(\dds_inst.n129 [8]),
+    .EN(1'h1),
+    .Q(\dds_inst.interp_hi_prod [8]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0931_ (
+    .CLK(\bram_inst.clk_a ),
+    .D(\dds_inst.n129 [9]),
+    .EN(1'h1),
+    .Q(\dds_inst.interp_hi_prod [9]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0932_ (
+    .CLK(\bram_inst.clk_a ),
+    .D(\dds_inst.n129 [10]),
+    .EN(1'h1),
+    .Q(\dds_inst.interp_hi_prod [10]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0933_ (
+    .CLK(\bram_inst.clk_a ),
+    .D(\dds_inst.n129 [11]),
+    .EN(1'h1),
+    .Q(\dds_inst.interp_hi_prod [11]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0934_ (
+    .CLK(\bram_inst.clk_a ),
+    .D(\dds_inst.n129 [12]),
+    .EN(1'h1),
+    .Q(\dds_inst.interp_hi_prod [12]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0935_ (
+    .CLK(\bram_inst.clk_a ),
+    .D(\dds_inst.n129 [13]),
+    .EN(1'h1),
+    .Q(\dds_inst.interp_hi_prod [13]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0936_ (
+    .CLK(\bram_inst.clk_a ),
+    .D(\dds_inst.n129 [14]),
+    .EN(1'h1),
+    .Q(\dds_inst.interp_hi_prod [14]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0937_ (
+    .CLK(\bram_inst.clk_a ),
+    .D(\dds_inst.n129 [15]),
+    .EN(1'h1),
+    .Q(\dds_inst.interp_hi_prod [15]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0938_ (
+    .CLK(\bram_inst.clk_a ),
+    .D(\dds_inst.n129 [16]),
+    .EN(1'h1),
+    .Q(\dds_inst.interp_hi_prod [16]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0939_ (
+    .CLK(\bram_inst.clk_a ),
+    .D(\dds_inst.n129 [17]),
+    .EN(1'h1),
+    .Q(\dds_inst.interp_hi_prod [17]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0940_ (
+    .CLK(\bram_inst.clk_a ),
+    .D(\dds_inst.n129 [18]),
+    .EN(1'h1),
+    .Q(\dds_inst.interp_hi_prod [18]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0941_ (
+    .CLK(\bram_inst.clk_a ),
+    .D(\dds_inst.n141 [8]),
+    .EN(1'h1),
+    .Q(\dds_inst.n106 [8]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0942_ (
+    .CLK(\bram_inst.clk_a ),
+    .D(\dds_inst.n141 [9]),
+    .EN(1'h1),
+    .Q(\dds_inst.n106 [9]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0943_ (
+    .CLK(\bram_inst.clk_a ),
+    .D(\dds_inst.n141 [10]),
+    .EN(1'h1),
+    .Q(\dds_inst.n106 [10]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0944_ (
+    .CLK(\bram_inst.clk_a ),
+    .D(\dds_inst.n141 [11]),
+    .EN(1'h1),
+    .Q(\dds_inst.n106 [11]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0945_ (
+    .CLK(\bram_inst.clk_a ),
+    .D(\dds_inst.n141 [12]),
+    .EN(1'h1),
+    .Q(\dds_inst.n106 [12]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0946_ (
+    .CLK(\bram_inst.clk_a ),
+    .D(\dds_inst.n141 [13]),
+    .EN(1'h1),
+    .Q(\dds_inst.n106 [13]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0947_ (
+    .CLK(\bram_inst.clk_a ),
+    .D(\dds_inst.n141 [14]),
+    .EN(1'h1),
+    .Q(\dds_inst.n106 [14]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0948_ (
+    .CLK(\bram_inst.clk_a ),
+    .D(\dds_inst.n141 [15]),
+    .EN(1'h1),
+    .Q(\dds_inst.n106 [15]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0949_ (
+    .CLK(\bram_inst.clk_a ),
+    .D(\dds_inst.n141 [16]),
+    .EN(1'h1),
+    .Q(\dds_inst.n106 [16]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0950_ (
+    .CLK(\bram_inst.clk_a ),
+    .D(\dds_inst.n141 [17]),
+    .EN(1'h1),
+    .Q(\dds_inst.n106 [17]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0951_ (
+    .CLK(\bram_inst.clk_a ),
+    .D(\dds_inst.n141 [18]),
+    .EN(1'h1),
+    .Q(\dds_inst.n106 [18]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0952_ (
+    .CLK(\bram_inst.clk_a ),
+    .D(\dds_inst.n141 [19]),
+    .EN(1'h1),
+    .Q(\dds_inst.n106 [19]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0953_ (
+    .CLK(\bram_inst.clk_a ),
+    .D(\dds_inst.n141 [20]),
+    .EN(1'h1),
+    .Q(\dds_inst.n106 [20]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0954_ (
+    .CLK(\bram_inst.clk_a ),
+    .D(\dds_inst.n141 [21]),
+    .EN(1'h1),
+    .Q(\dds_inst.n106 [21]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0955_ (
+    .CLK(\bram_inst.clk_a ),
+    .D(\dds_inst.n141 [22]),
+    .EN(1'h1),
+    .Q(\dds_inst.n106 [22]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0956_ (
+    .CLK(\bram_inst.clk_a ),
+    .D(\dds_inst.n141 [23]),
+    .EN(1'h1),
+    .Q(\dds_inst.n106 [23]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0957_ (
+    .CLK(\bram_inst.clk_a ),
+    .D(\dds_inst.n141 [24]),
+    .EN(1'h1),
+    .Q(\dds_inst.n106 [24]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0958_ (
+    .CLK(\bram_inst.clk_a ),
+    .D(\dds_inst.n141 [25]),
+    .EN(1'h1),
+    .Q(\dds_inst.n106 [25]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0959_ (
+    .CLK(\bram_inst.clk_a ),
+    .D(\dds_inst.n141 [26]),
+    .EN(1'h1),
+    .Q(\dds_inst.n106 [26]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0960_ (
+    .CLK(\bram_inst.clk_a ),
+    .D(\dds_inst.n141 [27]),
+    .EN(1'h1),
+    .Q(\dds_inst.n106 [27]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0961_ (
+    .CLK(\bram_inst.clk_a ),
+    .D(\dds_inst.n141 [28]),
+    .EN(1'h1),
+    .Q(\dds_inst.n106 [28]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0962_ (
+    .CLK(\bram_inst.clk_a ),
+    .D(\dds_inst.n141 [29]),
+    .EN(1'h1),
+    .Q(\dds_inst.n106 [29]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0963_ (
+    .CLK(\bram_inst.clk_a ),
+    .D(\dds_inst.n145 [0]),
+    .EN(1'h1),
+    .Q(\dds_inst.n103 [0]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0964_ (
+    .CLK(\bram_inst.clk_a ),
+    .D(\dds_inst.n145 [1]),
+    .EN(1'h1),
+    .Q(\dds_inst.n103 [1]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0965_ (
+    .CLK(\bram_inst.clk_a ),
+    .D(\dds_inst.n145 [2]),
+    .EN(1'h1),
+    .Q(\dds_inst.n103 [2]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0966_ (
+    .CLK(\bram_inst.clk_a ),
+    .D(\dds_inst.n145 [3]),
+    .EN(1'h1),
+    .Q(\dds_inst.n103 [3]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0967_ (
+    .CLK(\bram_inst.clk_a ),
+    .D(\dds_inst.n145 [4]),
+    .EN(1'h1),
+    .Q(\dds_inst.n103 [4]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0968_ (
+    .CLK(\bram_inst.clk_a ),
+    .D(\dds_inst.n145 [5]),
+    .EN(1'h1),
+    .Q(\dds_inst.n103 [5]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0969_ (
+    .CLK(\bram_inst.clk_a ),
+    .D(\dds_inst.n145 [6]),
+    .EN(1'h1),
+    .Q(\dds_inst.n103 [6]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0970_ (
+    .CLK(\bram_inst.clk_a ),
+    .D(\dds_inst.n145 [7]),
+    .EN(1'h1),
+    .Q(\dds_inst.n103 [7]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0971_ (
+    .CLK(\bram_inst.clk_a ),
+    .D(\dds_inst.n145 [8]),
+    .EN(1'h1),
+    .Q(\dds_inst.n103 [8]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0972_ (
+    .CLK(\bram_inst.clk_a ),
+    .D(\dds_inst.n145 [9]),
+    .EN(1'h1),
+    .Q(\dds_inst.n103 [9]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0973_ (
+    .CLK(\bram_inst.clk_a ),
+    .D(\dds_inst.n145 [10]),
+    .EN(1'h1),
+    .Q(\dds_inst.n103 [10]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0974_ (
+    .CLK(\bram_inst.clk_a ),
+    .D(\dds_inst.n145 [11]),
+    .EN(1'h1),
+    .Q(\dds_inst.n103 [11]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0975_ (
+    .CLK(\bram_inst.clk_a ),
+    .D(\dds_inst.n145 [12]),
+    .EN(1'h1),
+    .Q(\dds_inst.n103 [12]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0976_ (
+    .CLK(\bram_inst.clk_a ),
+    .D(\dds_inst.n145 [13]),
+    .EN(1'h1),
+    .Q(\dds_inst.n103 [13]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0977_ (
+    .CLK(\bram_inst.clk_a ),
+    .D(\dds_inst.n145 [14]),
+    .EN(1'h1),
+    .Q(\dds_inst.n103 [14]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0978_ (
+    .CLK(\bram_inst.clk_a ),
+    .D(\dds_inst.n145 [15]),
+    .EN(1'h1),
+    .Q(\dds_inst.n103 [15]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0979_ (
+    .CLK(\bram_inst.clk_a ),
+    .D(\dds_inst.n145 [16]),
+    .EN(1'h1),
+    .Q(\dds_inst.n103 [16]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0980_ (
+    .CLK(\bram_inst.clk_a ),
+    .D(\dds_inst.n145 [17]),
+    .EN(1'h1),
+    .Q(\dds_inst.n103 [17]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0981_ (
+    .CLK(\bram_inst.clk_a ),
+    .D(\dds_inst.n145 [18]),
+    .EN(1'h1),
+    .Q(\dds_inst.n103 [18]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0982_ (
+    .CLK(\bram_inst.clk_a ),
+    .D(\dds_inst.n145 [19]),
+    .EN(1'h1),
+    .Q(\dds_inst.n103 [19]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0983_ (
+    .CLK(\bram_inst.clk_a ),
+    .D(\dds_inst.n145 [20]),
+    .EN(1'h1),
+    .Q(\dds_inst.n103 [20]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0984_ (
+    .CLK(\bram_inst.clk_a ),
+    .D(\dds_inst.n145 [21]),
+    .EN(1'h1),
+    .Q(\dds_inst.n103 [21]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0985_ (
+    .CLK(\bram_inst.clk_a ),
+    .D(\dds_inst.n145 [22]),
+    .EN(1'h1),
+    .Q(\dds_inst.n103 [22]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0986_ (
+    .CLK(\bram_inst.clk_a ),
+    .D(\dds_inst.n145 [23]),
+    .EN(1'h1),
+    .Q(\dds_inst.n103 [23]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0987_ (
+    .CLK(\bram_inst.clk_a ),
+    .D(\dds_inst.n145 [24]),
+    .EN(1'h1),
+    .Q(\dds_inst.n103 [24]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0988_ (
+    .CLK(\bram_inst.clk_a ),
+    .D(\dds_inst.n145 [25]),
+    .EN(1'h1),
+    .Q(\dds_inst.n103 [25]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0989_ (
+    .CLK(\bram_inst.clk_a ),
+    .D(\dds_inst.n145 [26]),
+    .EN(1'h1),
+    .Q(\dds_inst.n103 [26]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0990_ (
+    .CLK(\bram_inst.clk_a ),
+    .D(bank_0_reg_2[0]),
+    .EN(1'h1),
+    .Q(\dds_inst.n136 [0]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0991_ (
+    .CLK(\bram_inst.clk_a ),
+    .D(bank_0_reg_2[1]),
+    .EN(1'h1),
+    .Q(\dds_inst.n136 [1]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0992_ (
+    .CLK(\bram_inst.clk_a ),
+    .D(bank_0_reg_2[2]),
+    .EN(1'h1),
+    .Q(\dds_inst.n136 [2]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0993_ (
+    .CLK(\bram_inst.clk_a ),
+    .D(bank_0_reg_2[3]),
+    .EN(1'h1),
+    .Q(\dds_inst.n136 [3]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0994_ (
+    .CLK(\bram_inst.clk_a ),
+    .D(bank_0_reg_2[4]),
+    .EN(1'h1),
+    .Q(\dds_inst.n136 [4]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0995_ (
+    .CLK(\bram_inst.clk_a ),
+    .D(bank_0_reg_2[5]),
+    .EN(1'h1),
+    .Q(\dds_inst.n136 [5]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0996_ (
+    .CLK(\bram_inst.clk_a ),
+    .D(bank_0_reg_2[6]),
+    .EN(1'h1),
+    .Q(\dds_inst.n136 [6]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0997_ (
+    .CLK(\bram_inst.clk_a ),
+    .D(bank_0_reg_2[7]),
+    .EN(1'h1),
+    .Q(\dds_inst.n136 [7]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0998_ (
+    .CLK(\bram_inst.clk_a ),
+    .D(bank_0_reg_2[8]),
+    .EN(1'h1),
+    .Q(\dds_inst.n142 [0]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _0999_ (
+    .CLK(\bram_inst.clk_a ),
+    .D(bank_0_reg_2[9]),
+    .EN(1'h1),
+    .Q(\dds_inst.n142 [1]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _1000_ (
+    .CLK(\bram_inst.clk_a ),
+    .D(bank_0_reg_2[10]),
+    .EN(1'h1),
+    .Q(\dds_inst.n142 [2]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _1001_ (
+    .CLK(\bram_inst.clk_a ),
+    .D(bank_0_reg_2[11]),
+    .EN(1'h1),
+    .Q(\dds_inst.n142 [3]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _1002_ (
+    .CLK(\bram_inst.clk_a ),
+    .D(bank_0_reg_2[12]),
+    .EN(1'h1),
+    .Q(\dds_inst.n142 [4]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _1003_ (
+    .CLK(\bram_inst.clk_a ),
+    .D(bank_0_reg_2[13]),
+    .EN(1'h1),
+    .Q(\dds_inst.n142 [5]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _1004_ (
+    .CLK(\bram_inst.clk_a ),
+    .D(bank_0_reg_2[14]),
+    .EN(1'h1),
+    .Q(\dds_inst.n142 [6]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _1005_ (
+    .CLK(\bram_inst.clk_a ),
+    .D(bank_0_reg_2[15]),
+    .EN(1'h1),
+    .Q(\dds_inst.n142 [7]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _1006_ (
+    .CLK(\bram_inst.clk_a ),
+    .D(bank_0_reg_0[0]),
+    .EN(1'h1),
+    .Q(\dds_inst.m_reg [0]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _1007_ (
+    .CLK(\bram_inst.clk_a ),
+    .D(bank_0_reg_0[1]),
+    .EN(1'h1),
+    .Q(\dds_inst.m_reg [1]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _1008_ (
+    .CLK(\bram_inst.clk_a ),
+    .D(bank_0_reg_0[2]),
+    .EN(1'h1),
+    .Q(\dds_inst.m_reg [2]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _1009_ (
+    .CLK(\bram_inst.clk_a ),
+    .D(bank_0_reg_0[3]),
+    .EN(1'h1),
+    .Q(\dds_inst.m_reg [3]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _1010_ (
+    .CLK(\bram_inst.clk_a ),
+    .D(bank_0_reg_0[4]),
+    .EN(1'h1),
+    .Q(\dds_inst.m_reg [4]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _1011_ (
+    .CLK(\bram_inst.clk_a ),
+    .D(bank_0_reg_0[5]),
+    .EN(1'h1),
+    .Q(\dds_inst.m_reg [5]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _1012_ (
+    .CLK(\bram_inst.clk_a ),
+    .D(bank_0_reg_0[6]),
+    .EN(1'h1),
+    .Q(\dds_inst.m_reg [6]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _1013_ (
+    .CLK(\bram_inst.clk_a ),
+    .D(bank_0_reg_0[7]),
+    .EN(1'h1),
+    .Q(\dds_inst.m_reg [7]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _1014_ (
+    .CLK(\bram_inst.clk_a ),
+    .D(bank_0_reg_0[8]),
+    .EN(1'h1),
+    .Q(\dds_inst.m_reg [8]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _1015_ (
+    .CLK(\bram_inst.clk_a ),
+    .D(bank_0_reg_0[9]),
+    .EN(1'h1),
+    .Q(\dds_inst.m_reg [9]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _1016_ (
+    .CLK(\bram_inst.clk_a ),
+    .D(bank_0_reg_0[10]),
+    .EN(1'h1),
+    .Q(\dds_inst.m_reg [10]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _1017_ (
+    .CLK(\bram_inst.clk_a ),
+    .D(bank_0_reg_0[11]),
+    .EN(1'h1),
+    .Q(\dds_inst.m_reg [11]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _1018_ (
+    .CLK(\bram_inst.clk_a ),
+    .D(bank_0_reg_0[12]),
+    .EN(1'h1),
+    .Q(\dds_inst.m_reg [12]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _1019_ (
+    .CLK(\bram_inst.clk_a ),
+    .D(bank_0_reg_0[13]),
+    .EN(1'h1),
+    .Q(\dds_inst.m_reg [13]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _1020_ (
+    .CLK(\bram_inst.clk_a ),
+    .D(bank_0_reg_0[14]),
+    .EN(1'h1),
+    .Q(\dds_inst.m_reg [14]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _1021_ (
+    .CLK(\bram_inst.clk_a ),
+    .D(bank_0_reg_0[15]),
+    .EN(1'h1),
+    .Q(\dds_inst.m_reg [15]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _1022_ (
+    .CLK(\bram_inst.clk_a ),
+    .D(bank_0_reg_0[16]),
+    .EN(1'h1),
+    .Q(\dds_inst.m_reg [16]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _1023_ (
+    .CLK(\bram_inst.clk_a ),
+    .D(bank_0_reg_0[17]),
+    .EN(1'h1),
+    .Q(\dds_inst.m_reg [17]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _1024_ (
+    .CLK(\bram_inst.clk_a ),
+    .D(bank_0_reg_0[18]),
+    .EN(1'h1),
+    .Q(\dds_inst.m_reg [18]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _1025_ (
+    .CLK(\bram_inst.clk_a ),
+    .D(bank_0_reg_0[19]),
+    .EN(1'h1),
+    .Q(\dds_inst.m_reg [19]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _1026_ (
+    .CLK(\bram_inst.clk_a ),
+    .D(bank_0_reg_0[20]),
+    .EN(1'h1),
+    .Q(\dds_inst.m_reg [20]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _1027_ (
+    .CLK(\bram_inst.clk_a ),
+    .D(bank_0_reg_0[21]),
+    .EN(1'h1),
+    .Q(\dds_inst.m_reg [21]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _1028_ (
+    .CLK(\bram_inst.clk_a ),
+    .D(bank_0_reg_0[22]),
+    .EN(1'h1),
+    .Q(\dds_inst.m_reg [22]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _1029_ (
+    .CLK(\bram_inst.clk_a ),
+    .D(bank_0_reg_0[23]),
+    .EN(1'h1),
+    .Q(\dds_inst.m_reg [23]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _1030_ (
+    .CLK(\bram_inst.clk_a ),
+    .D(bank_0_reg_0[24]),
+    .EN(1'h1),
+    .Q(\dds_inst.m_reg [24]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _1031_ (
+    .CLK(\bram_inst.clk_a ),
+    .D(bank_0_reg_0[25]),
+    .EN(1'h1),
+    .Q(\dds_inst.m_reg [25]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _1032_ (
+    .CLK(\bram_inst.clk_a ),
+    .D(bank_0_reg_0[26]),
+    .EN(1'h1),
+    .Q(\dds_inst.m_reg [26]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _1033_ (
+    .CLK(\bram_inst.clk_a ),
+    .D(bank_0_reg_0[27]),
+    .EN(1'h1),
+    .Q(\dds_inst.m_reg [27]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _1034_ (
+    .CLK(\bram_inst.clk_a ),
+    .D(bank_0_reg_0[28]),
+    .EN(1'h1),
+    .Q(\dds_inst.m_reg [28]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _1035_ (
+    .CLK(\bram_inst.clk_a ),
+    .D(bank_0_reg_0[29]),
+    .EN(1'h1),
+    .Q(\dds_inst.m_reg [29]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _1036_ (
+    .CLK(\bram_inst.clk_a ),
+    .D(bank_0_reg_0[30]),
+    .EN(1'h1),
+    .Q(\dds_inst.m_reg [30]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _1037_ (
+    .CLK(\bram_inst.clk_a ),
+    .D(bank_0_reg_0[31]),
+    .EN(1'h1),
+    .Q(\dds_inst.m_reg [31]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _1038_ (
+    .CLK(\bram_inst.clk_a ),
+    .D(bank_0_reg_1[0]),
+    .EN(1'h1),
+    .Q(\dds_inst.n186 [0]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _1039_ (
+    .CLK(\bram_inst.clk_a ),
+    .D(bank_0_reg_1[1]),
+    .EN(1'h1),
+    .Q(\dds_inst.n186 [1]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _1040_ (
+    .CLK(\bram_inst.clk_a ),
+    .D(bank_0_reg_1[2]),
+    .EN(1'h1),
+    .Q(\dds_inst.n186 [2]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _1041_ (
+    .CLK(\bram_inst.clk_a ),
+    .D(bank_0_reg_1[3]),
+    .EN(1'h1),
+    .Q(\dds_inst.n186 [3]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _1042_ (
+    .CLK(\bram_inst.clk_a ),
+    .D(bank_0_reg_1[4]),
+    .EN(1'h1),
+    .Q(\dds_inst.n186 [4]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _1043_ (
+    .CLK(\bram_inst.clk_a ),
+    .D(bank_0_reg_1[5]),
+    .EN(1'h1),
+    .Q(\dds_inst.n186 [5]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _1044_ (
+    .CLK(\bram_inst.clk_a ),
+    .D(bank_0_reg_1[6]),
+    .EN(1'h1),
+    .Q(\dds_inst.n186 [6]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _1045_ (
+    .CLK(\bram_inst.clk_a ),
+    .D(bank_0_reg_1[7]),
+    .EN(1'h1),
+    .Q(\dds_inst.n186 [7]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _1046_ (
+    .CLK(\bram_inst.clk_a ),
+    .D(bank_0_reg_1[8]),
+    .EN(1'h1),
+    .Q(\dds_inst.n186 [8]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _1047_ (
+    .CLK(\bram_inst.clk_a ),
+    .D(bank_0_reg_1[9]),
+    .EN(1'h1),
+    .Q(\dds_inst.n186 [9]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _1048_ (
+    .CLK(\bram_inst.clk_a ),
+    .D(bank_0_reg_1[10]),
+    .EN(1'h1),
+    .Q(\dds_inst.n186 [10]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _1049_ (
+    .CLK(\bram_inst.clk_a ),
+    .D(bank_0_reg_1[11]),
+    .EN(1'h1),
+    .Q(\dds_inst.n186 [11]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _1050_ (
+    .CLK(\bram_inst.clk_a ),
+    .D(bank_0_reg_1[12]),
+    .EN(1'h1),
+    .Q(\dds_inst.n186 [12]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _1051_ (
+    .CLK(\bram_inst.clk_a ),
+    .D(bank_0_reg_1[13]),
+    .EN(1'h1),
+    .Q(\dds_inst.n186 [13]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _1052_ (
+    .CLK(\bram_inst.clk_a ),
+    .D(bank_0_reg_1[14]),
+    .EN(1'h1),
+    .Q(\dds_inst.n186 [14]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _1053_ (
+    .CLK(\bram_inst.clk_a ),
+    .D(bank_0_reg_1[15]),
+    .EN(1'h1),
+    .Q(\dds_inst.n186 [15]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _1054_ (
+    .CLK(\bram_inst.clk_a ),
+    .D(bank_0_reg_1[16]),
+    .EN(1'h1),
+    .Q(\dds_inst.n186 [16]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _1055_ (
+    .CLK(\bram_inst.clk_a ),
+    .D(bank_0_reg_1[17]),
+    .EN(1'h1),
+    .Q(\dds_inst.n186 [17]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _1056_ (
+    .CLK(\bram_inst.clk_a ),
+    .D(bank_0_reg_1[18]),
+    .EN(1'h1),
+    .Q(\dds_inst.n186 [18]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _1057_ (
+    .CLK(\bram_inst.clk_a ),
+    .D(bank_0_reg_1[19]),
+    .EN(1'h1),
+    .Q(\dds_inst.n186 [19]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _1058_ (
+    .CLK(\bram_inst.clk_a ),
+    .D(bank_0_reg_1[20]),
+    .EN(1'h1),
+    .Q(\dds_inst.n186 [20]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _1059_ (
+    .CLK(\bram_inst.clk_a ),
+    .D(bank_0_reg_1[21]),
+    .EN(1'h1),
+    .Q(\dds_inst.n186 [21]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _1060_ (
+    .CLK(\bram_inst.clk_a ),
+    .D(bank_0_reg_1[22]),
+    .EN(1'h1),
+    .Q(\dds_inst.n186 [22]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _1061_ (
+    .CLK(\bram_inst.clk_a ),
+    .D(bank_0_reg_1[23]),
+    .EN(1'h1),
+    .Q(\dds_inst.n186 [23]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _1062_ (
+    .CLK(\bram_inst.clk_a ),
+    .D(bank_0_reg_1[24]),
+    .EN(1'h1),
+    .Q(\dds_inst.n186 [24]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _1063_ (
+    .CLK(\bram_inst.clk_a ),
+    .D(bank_0_reg_1[25]),
+    .EN(1'h1),
+    .Q(\dds_inst.n186 [25]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _1064_ (
+    .CLK(\bram_inst.clk_a ),
+    .D(bank_0_reg_1[26]),
+    .EN(1'h1),
+    .Q(\dds_inst.n186 [26]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _1065_ (
+    .CLK(\bram_inst.clk_a ),
+    .D(bank_0_reg_1[27]),
+    .EN(1'h1),
+    .Q(\dds_inst.n186 [27]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _1066_ (
+    .CLK(\bram_inst.clk_a ),
+    .D(bank_0_reg_1[28]),
+    .EN(1'h1),
+    .Q(\dds_inst.n186 [28]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _1067_ (
+    .CLK(\bram_inst.clk_a ),
+    .D(bank_0_reg_1[29]),
+    .EN(1'h1),
+    .Q(\dds_inst.n186 [29]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _1068_ (
+    .CLK(\bram_inst.clk_a ),
+    .D(bank_0_reg_1[30]),
+    .EN(1'h1),
+    .Q(\dds_inst.n186 [30]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _1069_ (
+    .CLK(\bram_inst.clk_a ),
+    .D(bank_0_reg_1[31]),
+    .EN(1'h1),
+    .Q(\dds_inst.n186 [31]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'hx),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _1070_ (
+    .CLK(\bram_inst.clk_a ),
+    .D(\dds_inst.n111 [0]),
     .EN(1'h1),
     .Q(\dds_inst.fraction_reg [0]),
     .SR(1'h0)
@@ -5316,9 +11657,9 @@ module spi_slave_top(clk_10_MHz, spi_clk, spi_mosi, spi_ncs, spi_miso, dac_out);
     .INIT(1'hx),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _513_ (
+  ) _1071_ (
     .CLK(\bram_inst.clk_a ),
-    .D(\dds_inst.n55 [15]),
+    .D(\dds_inst.n111 [1]),
     .EN(1'h1),
     .Q(\dds_inst.fraction_reg [1]),
     .SR(1'h0)
@@ -5329,9 +11670,9 @@ module spi_slave_top(clk_10_MHz, spi_clk, spi_mosi, spi_ncs, spi_miso, dac_out);
     .INIT(1'hx),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _514_ (
+  ) _1072_ (
     .CLK(\bram_inst.clk_a ),
-    .D(\dds_inst.n55 [16]),
+    .D(\dds_inst.n111 [2]),
     .EN(1'h1),
     .Q(\dds_inst.fraction_reg [2]),
     .SR(1'h0)
@@ -5342,9 +11683,9 @@ module spi_slave_top(clk_10_MHz, spi_clk, spi_mosi, spi_ncs, spi_miso, dac_out);
     .INIT(1'hx),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _515_ (
+  ) _1073_ (
     .CLK(\bram_inst.clk_a ),
-    .D(\dds_inst.n55 [17]),
+    .D(\dds_inst.n111 [3]),
     .EN(1'h1),
     .Q(\dds_inst.fraction_reg [3]),
     .SR(1'h0)
@@ -5355,9 +11696,9 @@ module spi_slave_top(clk_10_MHz, spi_clk, spi_mosi, spi_ncs, spi_miso, dac_out);
     .INIT(1'hx),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _516_ (
+  ) _1074_ (
     .CLK(\bram_inst.clk_a ),
-    .D(\dds_inst.n55 [18]),
+    .D(\dds_inst.n111 [4]),
     .EN(1'h1),
     .Q(\dds_inst.fraction_reg [4]),
     .SR(1'h0)
@@ -5368,9 +11709,9 @@ module spi_slave_top(clk_10_MHz, spi_clk, spi_mosi, spi_ncs, spi_miso, dac_out);
     .INIT(1'hx),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _517_ (
+  ) _1075_ (
     .CLK(\bram_inst.clk_a ),
-    .D(\dds_inst.n55 [19]),
+    .D(\dds_inst.n111 [5]),
     .EN(1'h1),
     .Q(\dds_inst.fraction_reg [5]),
     .SR(1'h0)
@@ -5381,9 +11722,9 @@ module spi_slave_top(clk_10_MHz, spi_clk, spi_mosi, spi_ncs, spi_miso, dac_out);
     .INIT(1'hx),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _518_ (
+  ) _1076_ (
     .CLK(\bram_inst.clk_a ),
-    .D(\dds_inst.n55 [20]),
+    .D(\dds_inst.n111 [6]),
     .EN(1'h1),
     .Q(\dds_inst.fraction_reg [6]),
     .SR(1'h0)
@@ -5394,9 +11735,9 @@ module spi_slave_top(clk_10_MHz, spi_clk, spi_mosi, spi_ncs, spi_miso, dac_out);
     .INIT(1'hx),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _519_ (
+  ) _1077_ (
     .CLK(\bram_inst.clk_a ),
-    .D(\dds_inst.n55 [21]),
+    .D(\dds_inst.n111 [7]),
     .EN(1'h1),
     .Q(\dds_inst.fraction_reg [7]),
     .SR(1'h0)
@@ -5407,9 +11748,9 @@ module spi_slave_top(clk_10_MHz, spi_clk, spi_mosi, spi_ncs, spi_miso, dac_out);
     .INIT(1'h0),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _520_ (
+  ) _1078_ (
     .CLK(\bram_inst.clk_a ),
-    .D(\dds_inst.n71 [0]),
+    .D(\dds_inst.n110 [0]),
     .EN(1'h1),
     .Q(\dds_inst.accumulator [0]),
     .SR(1'h0)
@@ -5420,9 +11761,9 @@ module spi_slave_top(clk_10_MHz, spi_clk, spi_mosi, spi_ncs, spi_miso, dac_out);
     .INIT(1'h0),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _521_ (
+  ) _1079_ (
     .CLK(\bram_inst.clk_a ),
-    .D(\dds_inst.n71 [1]),
+    .D(\dds_inst.n110 [1]),
     .EN(1'h1),
     .Q(\dds_inst.accumulator [1]),
     .SR(1'h0)
@@ -5433,9 +11774,9 @@ module spi_slave_top(clk_10_MHz, spi_clk, spi_mosi, spi_ncs, spi_miso, dac_out);
     .INIT(1'h0),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _522_ (
+  ) _1080_ (
     .CLK(\bram_inst.clk_a ),
-    .D(\dds_inst.n71 [2]),
+    .D(\dds_inst.n110 [2]),
     .EN(1'h1),
     .Q(\dds_inst.accumulator [2]),
     .SR(1'h0)
@@ -5446,9 +11787,9 @@ module spi_slave_top(clk_10_MHz, spi_clk, spi_mosi, spi_ncs, spi_miso, dac_out);
     .INIT(1'h0),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _523_ (
+  ) _1081_ (
     .CLK(\bram_inst.clk_a ),
-    .D(\dds_inst.n71 [3]),
+    .D(\dds_inst.n110 [3]),
     .EN(1'h1),
     .Q(\dds_inst.accumulator [3]),
     .SR(1'h0)
@@ -5459,9 +11800,9 @@ module spi_slave_top(clk_10_MHz, spi_clk, spi_mosi, spi_ncs, spi_miso, dac_out);
     .INIT(1'h0),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _524_ (
+  ) _1082_ (
     .CLK(\bram_inst.clk_a ),
-    .D(\dds_inst.n71 [4]),
+    .D(\dds_inst.n110 [4]),
     .EN(1'h1),
     .Q(\dds_inst.accumulator [4]),
     .SR(1'h0)
@@ -5472,9 +11813,9 @@ module spi_slave_top(clk_10_MHz, spi_clk, spi_mosi, spi_ncs, spi_miso, dac_out);
     .INIT(1'h0),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _525_ (
+  ) _1083_ (
     .CLK(\bram_inst.clk_a ),
-    .D(\dds_inst.n71 [5]),
+    .D(\dds_inst.n110 [5]),
     .EN(1'h1),
     .Q(\dds_inst.accumulator [5]),
     .SR(1'h0)
@@ -5485,9 +11826,9 @@ module spi_slave_top(clk_10_MHz, spi_clk, spi_mosi, spi_ncs, spi_miso, dac_out);
     .INIT(1'h0),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _526_ (
+  ) _1084_ (
     .CLK(\bram_inst.clk_a ),
-    .D(\dds_inst.n71 [6]),
+    .D(\dds_inst.n110 [6]),
     .EN(1'h1),
     .Q(\dds_inst.accumulator [6]),
     .SR(1'h0)
@@ -5498,9 +11839,9 @@ module spi_slave_top(clk_10_MHz, spi_clk, spi_mosi, spi_ncs, spi_miso, dac_out);
     .INIT(1'h0),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _527_ (
+  ) _1085_ (
     .CLK(\bram_inst.clk_a ),
-    .D(\dds_inst.n71 [7]),
+    .D(\dds_inst.n110 [7]),
     .EN(1'h1),
     .Q(\dds_inst.accumulator [7]),
     .SR(1'h0)
@@ -5511,9 +11852,9 @@ module spi_slave_top(clk_10_MHz, spi_clk, spi_mosi, spi_ncs, spi_miso, dac_out);
     .INIT(1'h0),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _528_ (
+  ) _1086_ (
     .CLK(\bram_inst.clk_a ),
-    .D(\dds_inst.n71 [8]),
+    .D(\dds_inst.n110 [8]),
     .EN(1'h1),
     .Q(\dds_inst.accumulator [8]),
     .SR(1'h0)
@@ -5524,9 +11865,9 @@ module spi_slave_top(clk_10_MHz, spi_clk, spi_mosi, spi_ncs, spi_miso, dac_out);
     .INIT(1'h0),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _529_ (
+  ) _1087_ (
     .CLK(\bram_inst.clk_a ),
-    .D(\dds_inst.n71 [9]),
+    .D(\dds_inst.n110 [9]),
     .EN(1'h1),
     .Q(\dds_inst.accumulator [9]),
     .SR(1'h0)
@@ -5537,9 +11878,9 @@ module spi_slave_top(clk_10_MHz, spi_clk, spi_mosi, spi_ncs, spi_miso, dac_out);
     .INIT(1'h0),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _530_ (
+  ) _1088_ (
     .CLK(\bram_inst.clk_a ),
-    .D(\dds_inst.n71 [10]),
+    .D(\dds_inst.n110 [10]),
     .EN(1'h1),
     .Q(\dds_inst.accumulator [10]),
     .SR(1'h0)
@@ -5550,9 +11891,9 @@ module spi_slave_top(clk_10_MHz, spi_clk, spi_mosi, spi_ncs, spi_miso, dac_out);
     .INIT(1'h0),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _531_ (
+  ) _1089_ (
     .CLK(\bram_inst.clk_a ),
-    .D(\dds_inst.n71 [11]),
+    .D(\dds_inst.n110 [11]),
     .EN(1'h1),
     .Q(\dds_inst.accumulator [11]),
     .SR(1'h0)
@@ -5563,9 +11904,9 @@ module spi_slave_top(clk_10_MHz, spi_clk, spi_mosi, spi_ncs, spi_miso, dac_out);
     .INIT(1'h0),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _532_ (
+  ) _1090_ (
     .CLK(\bram_inst.clk_a ),
-    .D(\dds_inst.n71 [12]),
+    .D(\dds_inst.n110 [12]),
     .EN(1'h1),
     .Q(\dds_inst.accumulator [12]),
     .SR(1'h0)
@@ -5576,9 +11917,9 @@ module spi_slave_top(clk_10_MHz, spi_clk, spi_mosi, spi_ncs, spi_miso, dac_out);
     .INIT(1'h0),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _533_ (
+  ) _1091_ (
     .CLK(\bram_inst.clk_a ),
-    .D(\dds_inst.n71 [13]),
+    .D(\dds_inst.n110 [13]),
     .EN(1'h1),
     .Q(\dds_inst.accumulator [13]),
     .SR(1'h0)
@@ -5589,9 +11930,9 @@ module spi_slave_top(clk_10_MHz, spi_clk, spi_mosi, spi_ncs, spi_miso, dac_out);
     .INIT(1'h0),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _534_ (
+  ) _1092_ (
     .CLK(\bram_inst.clk_a ),
-    .D(\dds_inst.n71 [14]),
+    .D(\dds_inst.n110 [14]),
     .EN(1'h1),
     .Q(\dds_inst.accumulator [14]),
     .SR(1'h0)
@@ -5602,9 +11943,9 @@ module spi_slave_top(clk_10_MHz, spi_clk, spi_mosi, spi_ncs, spi_miso, dac_out);
     .INIT(1'h0),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _535_ (
+  ) _1093_ (
     .CLK(\bram_inst.clk_a ),
-    .D(\dds_inst.n71 [15]),
+    .D(\dds_inst.n110 [15]),
     .EN(1'h1),
     .Q(\dds_inst.accumulator [15]),
     .SR(1'h0)
@@ -5615,9 +11956,9 @@ module spi_slave_top(clk_10_MHz, spi_clk, spi_mosi, spi_ncs, spi_miso, dac_out);
     .INIT(1'h0),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _536_ (
+  ) _1094_ (
     .CLK(\bram_inst.clk_a ),
-    .D(\dds_inst.n71 [16]),
+    .D(\dds_inst.n110 [16]),
     .EN(1'h1),
     .Q(\dds_inst.accumulator [16]),
     .SR(1'h0)
@@ -5628,9 +11969,9 @@ module spi_slave_top(clk_10_MHz, spi_clk, spi_mosi, spi_ncs, spi_miso, dac_out);
     .INIT(1'h0),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _537_ (
+  ) _1095_ (
     .CLK(\bram_inst.clk_a ),
-    .D(\dds_inst.n71 [17]),
+    .D(\dds_inst.n110 [17]),
     .EN(1'h1),
     .Q(\dds_inst.accumulator [17]),
     .SR(1'h0)
@@ -5641,9 +11982,9 @@ module spi_slave_top(clk_10_MHz, spi_clk, spi_mosi, spi_ncs, spi_miso, dac_out);
     .INIT(1'h0),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _538_ (
+  ) _1096_ (
     .CLK(\bram_inst.clk_a ),
-    .D(\dds_inst.n71 [18]),
+    .D(\dds_inst.n110 [18]),
     .EN(1'h1),
     .Q(\dds_inst.accumulator [18]),
     .SR(1'h0)
@@ -5654,9 +11995,9 @@ module spi_slave_top(clk_10_MHz, spi_clk, spi_mosi, spi_ncs, spi_miso, dac_out);
     .INIT(1'h0),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _539_ (
+  ) _1097_ (
     .CLK(\bram_inst.clk_a ),
-    .D(\dds_inst.n71 [19]),
+    .D(\dds_inst.n110 [19]),
     .EN(1'h1),
     .Q(\dds_inst.accumulator [19]),
     .SR(1'h0)
@@ -5667,9 +12008,9 @@ module spi_slave_top(clk_10_MHz, spi_clk, spi_mosi, spi_ncs, spi_miso, dac_out);
     .INIT(1'h0),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _540_ (
+  ) _1098_ (
     .CLK(\bram_inst.clk_a ),
-    .D(\dds_inst.n71 [20]),
+    .D(\dds_inst.n110 [20]),
     .EN(1'h1),
     .Q(\dds_inst.accumulator [20]),
     .SR(1'h0)
@@ -5680,9 +12021,9 @@ module spi_slave_top(clk_10_MHz, spi_clk, spi_mosi, spi_ncs, spi_miso, dac_out);
     .INIT(1'h0),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _541_ (
+  ) _1099_ (
     .CLK(\bram_inst.clk_a ),
-    .D(\dds_inst.n71 [21]),
+    .D(\dds_inst.n110 [21]),
     .EN(1'h1),
     .Q(\dds_inst.accumulator [21]),
     .SR(1'h0)
@@ -5693,9 +12034,9 @@ module spi_slave_top(clk_10_MHz, spi_clk, spi_mosi, spi_ncs, spi_miso, dac_out);
     .INIT(1'h0),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _542_ (
+  ) _1100_ (
     .CLK(\bram_inst.clk_a ),
-    .D(\dds_inst.n71 [22]),
+    .D(\dds_inst.n110 [22]),
     .EN(1'h1),
     .Q(\dds_inst.accumulator [22]),
     .SR(1'h0)
@@ -5706,9 +12047,9 @@ module spi_slave_top(clk_10_MHz, spi_clk, spi_mosi, spi_ncs, spi_miso, dac_out);
     .INIT(1'h0),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _543_ (
+  ) _1101_ (
     .CLK(\bram_inst.clk_a ),
-    .D(\dds_inst.n71 [23]),
+    .D(\dds_inst.n110 [23]),
     .EN(1'h1),
     .Q(\dds_inst.accumulator [23]),
     .SR(1'h0)
@@ -5719,9 +12060,9 @@ module spi_slave_top(clk_10_MHz, spi_clk, spi_mosi, spi_ncs, spi_miso, dac_out);
     .INIT(1'h0),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _544_ (
+  ) _1102_ (
     .CLK(\bram_inst.clk_a ),
-    .D(\dds_inst.n71 [24]),
+    .D(\dds_inst.n110 [24]),
     .EN(1'h1),
     .Q(\dds_inst.accumulator [24]),
     .SR(1'h0)
@@ -5732,9 +12073,9 @@ module spi_slave_top(clk_10_MHz, spi_clk, spi_mosi, spi_ncs, spi_miso, dac_out);
     .INIT(1'h0),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _545_ (
+  ) _1103_ (
     .CLK(\bram_inst.clk_a ),
-    .D(\dds_inst.n71 [25]),
+    .D(\dds_inst.n110 [25]),
     .EN(1'h1),
     .Q(\dds_inst.accumulator [25]),
     .SR(1'h0)
@@ -5745,9 +12086,9 @@ module spi_slave_top(clk_10_MHz, spi_clk, spi_mosi, spi_ncs, spi_miso, dac_out);
     .INIT(1'h0),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _546_ (
+  ) _1104_ (
     .CLK(\bram_inst.clk_a ),
-    .D(\dds_inst.n71 [26]),
+    .D(\dds_inst.n110 [26]),
     .EN(1'h1),
     .Q(\dds_inst.accumulator [26]),
     .SR(1'h0)
@@ -5758,9 +12099,9 @@ module spi_slave_top(clk_10_MHz, spi_clk, spi_mosi, spi_ncs, spi_miso, dac_out);
     .INIT(1'h0),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _547_ (
+  ) _1105_ (
     .CLK(\bram_inst.clk_a ),
-    .D(\dds_inst.n71 [27]),
+    .D(\dds_inst.n110 [27]),
     .EN(1'h1),
     .Q(\dds_inst.accumulator [27]),
     .SR(1'h0)
@@ -5771,9 +12112,9 @@ module spi_slave_top(clk_10_MHz, spi_clk, spi_mosi, spi_ncs, spi_miso, dac_out);
     .INIT(1'h0),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _548_ (
+  ) _1106_ (
     .CLK(\bram_inst.clk_a ),
-    .D(\dds_inst.n71 [28]),
+    .D(\dds_inst.n110 [28]),
     .EN(1'h1),
     .Q(\dds_inst.accumulator [28]),
     .SR(1'h0)
@@ -5784,9 +12125,9 @@ module spi_slave_top(clk_10_MHz, spi_clk, spi_mosi, spi_ncs, spi_miso, dac_out);
     .INIT(1'h0),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _549_ (
+  ) _1107_ (
     .CLK(\bram_inst.clk_a ),
-    .D(\dds_inst.n71 [29]),
+    .D(\dds_inst.n110 [29]),
     .EN(1'h1),
     .Q(\dds_inst.accumulator [29]),
     .SR(1'h0)
@@ -5797,9 +12138,9 @@ module spi_slave_top(clk_10_MHz, spi_clk, spi_mosi, spi_ncs, spi_miso, dac_out);
     .INIT(1'h0),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _550_ (
+  ) _1108_ (
     .CLK(\bram_inst.clk_a ),
-    .D(\dds_inst.n71 [30]),
+    .D(\dds_inst.n110 [30]),
     .EN(1'h1),
     .Q(\dds_inst.accumulator [30]),
     .SR(1'h0)
@@ -5810,9 +12151,9 @@ module spi_slave_top(clk_10_MHz, spi_clk, spi_mosi, spi_ncs, spi_miso, dac_out);
     .INIT(1'h0),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _551_ (
+  ) _1109_ (
     .CLK(\bram_inst.clk_a ),
-    .D(\dds_inst.n71 [31]),
+    .D(\dds_inst.n110 [31]),
     .EN(1'h1),
     .Q(\dds_inst.accumulator [31]),
     .SR(1'h0)
@@ -5823,11 +12164,11 @@ module spi_slave_top(clk_10_MHz, spi_clk, spi_mosi, spi_ncs, spi_miso, dac_out);
     .INIT(1'hx),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _552_ (
+  ) _1110_ (
     .CLK(\bram_inst.clk_a ),
     .D(\dds_inst.dac_reg [0]),
     .EN(1'h1),
-    .Q(\dds_inst.n130 [0]),
+    .Q(\dds_inst.n169 [0]),
     .SR(1'h0)
   );
   CC_DFF #(
@@ -5836,11 +12177,11 @@ module spi_slave_top(clk_10_MHz, spi_clk, spi_mosi, spi_ncs, spi_miso, dac_out);
     .INIT(1'hx),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _553_ (
+  ) _1111_ (
     .CLK(\bram_inst.clk_a ),
     .D(\dds_inst.dac_reg [1]),
     .EN(1'h1),
-    .Q(\dds_inst.n130 [1]),
+    .Q(\dds_inst.n169 [1]),
     .SR(1'h0)
   );
   CC_DFF #(
@@ -5849,11 +12190,11 @@ module spi_slave_top(clk_10_MHz, spi_clk, spi_mosi, spi_ncs, spi_miso, dac_out);
     .INIT(1'hx),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _554_ (
+  ) _1112_ (
     .CLK(\bram_inst.clk_a ),
     .D(\dds_inst.dac_reg [2]),
     .EN(1'h1),
-    .Q(\dds_inst.n130 [2]),
+    .Q(\dds_inst.n169 [2]),
     .SR(1'h0)
   );
   CC_DFF #(
@@ -5862,11 +12203,11 @@ module spi_slave_top(clk_10_MHz, spi_clk, spi_mosi, spi_ncs, spi_miso, dac_out);
     .INIT(1'hx),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _555_ (
+  ) _1113_ (
     .CLK(\bram_inst.clk_a ),
     .D(\dds_inst.dac_reg [3]),
     .EN(1'h1),
-    .Q(\dds_inst.n130 [3]),
+    .Q(\dds_inst.n169 [3]),
     .SR(1'h0)
   );
   CC_DFF #(
@@ -5875,11 +12216,11 @@ module spi_slave_top(clk_10_MHz, spi_clk, spi_mosi, spi_ncs, spi_miso, dac_out);
     .INIT(1'hx),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _556_ (
+  ) _1114_ (
     .CLK(\bram_inst.clk_a ),
     .D(\dds_inst.dac_reg [4]),
     .EN(1'h1),
-    .Q(\dds_inst.n130 [4]),
+    .Q(\dds_inst.n169 [4]),
     .SR(1'h0)
   );
   CC_DFF #(
@@ -5888,11 +12229,11 @@ module spi_slave_top(clk_10_MHz, spi_clk, spi_mosi, spi_ncs, spi_miso, dac_out);
     .INIT(1'hx),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _557_ (
+  ) _1115_ (
     .CLK(\bram_inst.clk_a ),
     .D(\dds_inst.dac_reg [5]),
     .EN(1'h1),
-    .Q(\dds_inst.n130 [5]),
+    .Q(\dds_inst.n169 [5]),
     .SR(1'h0)
   );
   CC_DFF #(
@@ -5901,11 +12242,11 @@ module spi_slave_top(clk_10_MHz, spi_clk, spi_mosi, spi_ncs, spi_miso, dac_out);
     .INIT(1'hx),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _558_ (
+  ) _1116_ (
     .CLK(\bram_inst.clk_a ),
     .D(\dds_inst.dac_reg [6]),
     .EN(1'h1),
-    .Q(\dds_inst.n130 [6]),
+    .Q(\dds_inst.n169 [6]),
     .SR(1'h0)
   );
   CC_DFF #(
@@ -5914,1172 +12255,11 @@ module spi_slave_top(clk_10_MHz, spi_clk, spi_mosi, spi_ncs, spi_miso, dac_out);
     .INIT(1'hx),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _559_ (
+  ) _1117_ (
     .CLK(\bram_inst.clk_a ),
-    .D(\dds_inst.n109 ),
+    .D(\dds_inst.n148 ),
     .EN(1'h1),
-    .Q(\dds_inst.n130 [7]),
-    .SR(1'h0)
-  );
-  CC_L2T4 #(
-    .INIT_L00(4'h4),
-    .INIT_L01(4'ha),
-    .INIT_L10(4'he)
-  ) _560_ (
-    .I0(\rfs_sch.n535 [2]),
-    .I1(\rfs_sch.n535 [3]),
-    .I2(_022_),
-    .O(_019_)
-  );
-  CC_L2T4 #(
-    .INIT_L00(4'h2),
-    .INIT_L01(4'h1),
-    .INIT_L10(4'h8)
-  ) _561_ (
-    .I0(\rfs_sch.n535 [2]),
-    .I1(\rfs_sch.n535 [3]),
-    .I2(\rfs_sch.n535 [1]),
-    .I3(\rfs_sch.n535 [0]),
-    .O(_018_)
-  );
-  CC_L2T4 #(
-    .INIT_L00(4'h2),
-    .INIT_L01(4'h7),
-    .INIT_L10(4'h8)
-  ) _562_ (
-    .I0(\rfs_sch.n535 [2]),
-    .I1(\rfs_sch.n535 [3]),
-    .I2(\rfs_sch.n535 [1]),
-    .I3(\rfs_sch.n535 [0]),
-    .O(_023_)
-  );
-  CC_L2T5 #(
-    .INIT_L02(4'h8),
-    .INIT_L03(4'h5),
-    .INIT_L11(4'h8),
-    .INIT_L20(4'he)
-  ) _563_ (
-    .I0(\rfs_sch.n535 [0]),
-    .I1(\rfs_sch.n535 [1]),
-    .I2(\rfs_sch.n535 [2]),
-    .I4(_023_),
-    .O(_016_)
-  );
-  CC_L2T4 #(
-    .INIT_L00(4'he),
-    .INIT_L01(4'ha),
-    .INIT_L10(4'he)
-  ) _564_ (
-    .I0(\rfs_sch.n535 [3]),
-    .I1(\rfs_sch.n535 [1]),
-    .I2(\rfs_sch.n535 [0]),
-    .O(\rfs_sch.n518 [1])
-  );
-  CC_L2T4 #(
-    .INIT_L00(4'h1),
-    .INIT_L01(4'h8),
-    .INIT_L10(4'h8)
-  ) _565_ (
-    .I0(\rfs_sch.n535 [2]),
-    .I1(\rfs_sch.n535 [3]),
-    .I2(\rfs_sch.n535 [1]),
-    .I3(\rfs_sch.n535 [0]),
-    .O(_020_)
-  );
-  CC_L2T4 #(
-    .INIT_L00(4'h2),
-    .INIT_L01(4'h8),
-    .INIT_L10(4'h8)
-  ) _566_ (
-    .I0(\rfs_sch.n535 [2]),
-    .I1(\rfs_sch.n535 [3]),
-    .I2(\rfs_sch.n535 [1]),
-    .I3(\rfs_sch.n535 [0]),
-    .O(_022_)
-  );
-  CC_L2T4 #(
-    .INIT_L00(4'h4),
-    .INIT_L01(4'h8),
-    .INIT_L10(4'h8)
-  ) _567_ (
-    .I0(\rfs_sch.n535 [2]),
-    .I1(\rfs_sch.n535 [3]),
-    .I2(\rfs_sch.n535 [1]),
-    .I3(\rfs_sch.n535 [0]),
-    .O(_021_)
-  );
-  CC_L2T4 #(
-    .INIT_L00(4'h7),
-    .INIT_L01(4'h5),
-    .INIT_L10(4'h8)
-  ) _568_ (
-    .I0(\rfs_sch.n535 [2]),
-    .I1(\rfs_sch.n535 [3]),
-    .I2(\rfs_sch.n535 [0]),
-    .O(_017_)
-  );
-  CC_L2T4 #(
-    .INIT_L00(4'h1),
-    .INIT_L01(4'h7),
-    .INIT_L10(4'h8)
-  ) _569_ (
-    .I0(\rfs_sch.n535 [1]),
-    .I1(\rfs_sch.n535 [0]),
-    .I2(\rfs_sch.n535 [2]),
-    .I3(\rfs_sch.n535 [3]),
-    .O(\rfs_sch.n513 )
-  );
-  CC_DFF #(
-    .CLK_INV(1'h0),
-    .EN_INV(1'h0),
-    .INIT(1'h0),
-    .SR_INV(1'h0),
-    .SR_VAL(1'h0)
-  ) _570_ (
-    .CLK(\bram_inst.clk_a ),
-    .D(\rfs_sch.n518 [1]),
-    .EN(\rfs_sch.n513 ),
-    .Q(\cfg_bram.addr_b [1]),
-    .SR(1'h0)
-  );
-  CC_DFF #(
-    .CLK_INV(1'h0),
-    .EN_INV(1'h0),
-    .INIT(1'hx),
-    .SR_INV(1'h0),
-    .SR_VAL(1'h0)
-  ) _571_ (
-    .CLK(\bram_inst.clk_a ),
-    .D(\cfg_bram.bram_inst.B_DO [0]),
-    .EN(_021_),
-    .Q(data_reg_2[0]),
-    .SR(1'h0)
-  );
-  CC_DFF #(
-    .CLK_INV(1'h0),
-    .EN_INV(1'h0),
-    .INIT(1'hx),
-    .SR_INV(1'h0),
-    .SR_VAL(1'h0)
-  ) _572_ (
-    .CLK(\bram_inst.clk_a ),
-    .D(\cfg_bram.bram_inst.B_DO [1]),
-    .EN(_021_),
-    .Q(data_reg_2[1]),
-    .SR(1'h0)
-  );
-  CC_DFF #(
-    .CLK_INV(1'h0),
-    .EN_INV(1'h0),
-    .INIT(1'hx),
-    .SR_INV(1'h0),
-    .SR_VAL(1'h0)
-  ) _573_ (
-    .CLK(\bram_inst.clk_a ),
-    .D(\cfg_bram.bram_inst.B_DO [2]),
-    .EN(_021_),
-    .Q(data_reg_2[2]),
-    .SR(1'h0)
-  );
-  CC_DFF #(
-    .CLK_INV(1'h0),
-    .EN_INV(1'h0),
-    .INIT(1'hx),
-    .SR_INV(1'h0),
-    .SR_VAL(1'h0)
-  ) _574_ (
-    .CLK(\bram_inst.clk_a ),
-    .D(\cfg_bram.bram_inst.B_DO [3]),
-    .EN(_021_),
-    .Q(data_reg_2[3]),
-    .SR(1'h0)
-  );
-  CC_DFF #(
-    .CLK_INV(1'h0),
-    .EN_INV(1'h0),
-    .INIT(1'hx),
-    .SR_INV(1'h0),
-    .SR_VAL(1'h0)
-  ) _575_ (
-    .CLK(\bram_inst.clk_a ),
-    .D(\cfg_bram.bram_inst.B_DO [4]),
-    .EN(_021_),
-    .Q(data_reg_2[4]),
-    .SR(1'h0)
-  );
-  CC_DFF #(
-    .CLK_INV(1'h0),
-    .EN_INV(1'h0),
-    .INIT(1'hx),
-    .SR_INV(1'h0),
-    .SR_VAL(1'h0)
-  ) _576_ (
-    .CLK(\bram_inst.clk_a ),
-    .D(\cfg_bram.bram_inst.B_DO [5]),
-    .EN(_021_),
-    .Q(data_reg_2[5]),
-    .SR(1'h0)
-  );
-  CC_DFF #(
-    .CLK_INV(1'h0),
-    .EN_INV(1'h0),
-    .INIT(1'hx),
-    .SR_INV(1'h0),
-    .SR_VAL(1'h0)
-  ) _577_ (
-    .CLK(\bram_inst.clk_a ),
-    .D(\cfg_bram.bram_inst.B_DO [6]),
-    .EN(_021_),
-    .Q(data_reg_2[6]),
-    .SR(1'h0)
-  );
-  CC_DFF #(
-    .CLK_INV(1'h0),
-    .EN_INV(1'h0),
-    .INIT(1'hx),
-    .SR_INV(1'h0),
-    .SR_VAL(1'h0)
-  ) _578_ (
-    .CLK(\bram_inst.clk_a ),
-    .D(\cfg_bram.bram_inst.B_DO [7]),
-    .EN(_021_),
-    .Q(data_reg_2[7]),
-    .SR(1'h0)
-  );
-  CC_DFF #(
-    .CLK_INV(1'h0),
-    .EN_INV(1'h0),
-    .INIT(1'hx),
-    .SR_INV(1'h0),
-    .SR_VAL(1'h0)
-  ) _579_ (
-    .CLK(\bram_inst.clk_a ),
-    .D(\cfg_bram.bram_inst.B_DO [8]),
-    .EN(_021_),
-    .Q(data_reg_2[8]),
-    .SR(1'h0)
-  );
-  CC_DFF #(
-    .CLK_INV(1'h0),
-    .EN_INV(1'h0),
-    .INIT(1'hx),
-    .SR_INV(1'h0),
-    .SR_VAL(1'h0)
-  ) _580_ (
-    .CLK(\bram_inst.clk_a ),
-    .D(\cfg_bram.bram_inst.B_DO [9]),
-    .EN(_021_),
-    .Q(data_reg_2[9]),
-    .SR(1'h0)
-  );
-  CC_DFF #(
-    .CLK_INV(1'h0),
-    .EN_INV(1'h0),
-    .INIT(1'hx),
-    .SR_INV(1'h0),
-    .SR_VAL(1'h0)
-  ) _581_ (
-    .CLK(\bram_inst.clk_a ),
-    .D(\cfg_bram.bram_inst.B_DO [10]),
-    .EN(_021_),
-    .Q(data_reg_2[10]),
-    .SR(1'h0)
-  );
-  CC_DFF #(
-    .CLK_INV(1'h0),
-    .EN_INV(1'h0),
-    .INIT(1'hx),
-    .SR_INV(1'h0),
-    .SR_VAL(1'h0)
-  ) _582_ (
-    .CLK(\bram_inst.clk_a ),
-    .D(\cfg_bram.bram_inst.B_DO [11]),
-    .EN(_021_),
-    .Q(data_reg_2[11]),
-    .SR(1'h0)
-  );
-  CC_DFF #(
-    .CLK_INV(1'h0),
-    .EN_INV(1'h0),
-    .INIT(1'hx),
-    .SR_INV(1'h0),
-    .SR_VAL(1'h0)
-  ) _583_ (
-    .CLK(\bram_inst.clk_a ),
-    .D(\cfg_bram.bram_inst.B_DO [12]),
-    .EN(_021_),
-    .Q(data_reg_2[12]),
-    .SR(1'h0)
-  );
-  CC_DFF #(
-    .CLK_INV(1'h0),
-    .EN_INV(1'h0),
-    .INIT(1'hx),
-    .SR_INV(1'h0),
-    .SR_VAL(1'h0)
-  ) _584_ (
-    .CLK(\bram_inst.clk_a ),
-    .D(\cfg_bram.bram_inst.B_DO [13]),
-    .EN(_021_),
-    .Q(data_reg_2[13]),
-    .SR(1'h0)
-  );
-  CC_DFF #(
-    .CLK_INV(1'h0),
-    .EN_INV(1'h0),
-    .INIT(1'hx),
-    .SR_INV(1'h0),
-    .SR_VAL(1'h0)
-  ) _585_ (
-    .CLK(\bram_inst.clk_a ),
-    .D(\cfg_bram.bram_inst.B_DO [14]),
-    .EN(_021_),
-    .Q(data_reg_2[14]),
-    .SR(1'h0)
-  );
-  CC_DFF #(
-    .CLK_INV(1'h0),
-    .EN_INV(1'h0),
-    .INIT(1'hx),
-    .SR_INV(1'h0),
-    .SR_VAL(1'h0)
-  ) _586_ (
-    .CLK(\bram_inst.clk_a ),
-    .D(\cfg_bram.bram_inst.B_DO [15]),
-    .EN(_021_),
-    .Q(data_reg_2[15]),
-    .SR(1'h0)
-  );
-  CC_DFF #(
-    .CLK_INV(1'h0),
-    .EN_INV(1'h0),
-    .INIT(1'hx),
-    .SR_INV(1'h0),
-    .SR_VAL(1'h0)
-  ) _587_ (
-    .CLK(\bram_inst.clk_a ),
-    .D(\cfg_bram.bram_inst.B_DO [0]),
-    .EN(_022_),
-    .Q(data_reg_1[0]),
-    .SR(1'h0)
-  );
-  CC_DFF #(
-    .CLK_INV(1'h0),
-    .EN_INV(1'h0),
-    .INIT(1'hx),
-    .SR_INV(1'h0),
-    .SR_VAL(1'h0)
-  ) _588_ (
-    .CLK(\bram_inst.clk_a ),
-    .D(\cfg_bram.bram_inst.B_DO [1]),
-    .EN(_022_),
-    .Q(data_reg_1[1]),
-    .SR(1'h0)
-  );
-  CC_DFF #(
-    .CLK_INV(1'h0),
-    .EN_INV(1'h0),
-    .INIT(1'hx),
-    .SR_INV(1'h0),
-    .SR_VAL(1'h0)
-  ) _589_ (
-    .CLK(\bram_inst.clk_a ),
-    .D(\cfg_bram.bram_inst.B_DO [2]),
-    .EN(_022_),
-    .Q(data_reg_1[2]),
-    .SR(1'h0)
-  );
-  CC_DFF #(
-    .CLK_INV(1'h0),
-    .EN_INV(1'h0),
-    .INIT(1'hx),
-    .SR_INV(1'h0),
-    .SR_VAL(1'h0)
-  ) _590_ (
-    .CLK(\bram_inst.clk_a ),
-    .D(\cfg_bram.bram_inst.B_DO [3]),
-    .EN(_022_),
-    .Q(data_reg_1[3]),
-    .SR(1'h0)
-  );
-  CC_DFF #(
-    .CLK_INV(1'h0),
-    .EN_INV(1'h0),
-    .INIT(1'hx),
-    .SR_INV(1'h0),
-    .SR_VAL(1'h0)
-  ) _591_ (
-    .CLK(\bram_inst.clk_a ),
-    .D(\cfg_bram.bram_inst.B_DO [4]),
-    .EN(_022_),
-    .Q(data_reg_1[4]),
-    .SR(1'h0)
-  );
-  CC_DFF #(
-    .CLK_INV(1'h0),
-    .EN_INV(1'h0),
-    .INIT(1'hx),
-    .SR_INV(1'h0),
-    .SR_VAL(1'h0)
-  ) _592_ (
-    .CLK(\bram_inst.clk_a ),
-    .D(\cfg_bram.bram_inst.B_DO [5]),
-    .EN(_022_),
-    .Q(data_reg_1[5]),
-    .SR(1'h0)
-  );
-  CC_DFF #(
-    .CLK_INV(1'h0),
-    .EN_INV(1'h0),
-    .INIT(1'hx),
-    .SR_INV(1'h0),
-    .SR_VAL(1'h0)
-  ) _593_ (
-    .CLK(\bram_inst.clk_a ),
-    .D(\cfg_bram.bram_inst.B_DO [6]),
-    .EN(_022_),
-    .Q(data_reg_1[6]),
-    .SR(1'h0)
-  );
-  CC_DFF #(
-    .CLK_INV(1'h0),
-    .EN_INV(1'h0),
-    .INIT(1'hx),
-    .SR_INV(1'h0),
-    .SR_VAL(1'h0)
-  ) _594_ (
-    .CLK(\bram_inst.clk_a ),
-    .D(\cfg_bram.bram_inst.B_DO [7]),
-    .EN(_022_),
-    .Q(data_reg_1[7]),
-    .SR(1'h0)
-  );
-  CC_DFF #(
-    .CLK_INV(1'h0),
-    .EN_INV(1'h0),
-    .INIT(1'hx),
-    .SR_INV(1'h0),
-    .SR_VAL(1'h0)
-  ) _595_ (
-    .CLK(\bram_inst.clk_a ),
-    .D(\cfg_bram.bram_inst.B_DO [8]),
-    .EN(_022_),
-    .Q(data_reg_1[8]),
-    .SR(1'h0)
-  );
-  CC_DFF #(
-    .CLK_INV(1'h0),
-    .EN_INV(1'h0),
-    .INIT(1'hx),
-    .SR_INV(1'h0),
-    .SR_VAL(1'h0)
-  ) _596_ (
-    .CLK(\bram_inst.clk_a ),
-    .D(\cfg_bram.bram_inst.B_DO [9]),
-    .EN(_022_),
-    .Q(data_reg_1[9]),
-    .SR(1'h0)
-  );
-  CC_DFF #(
-    .CLK_INV(1'h0),
-    .EN_INV(1'h0),
-    .INIT(1'hx),
-    .SR_INV(1'h0),
-    .SR_VAL(1'h0)
-  ) _597_ (
-    .CLK(\bram_inst.clk_a ),
-    .D(\cfg_bram.bram_inst.B_DO [10]),
-    .EN(_022_),
-    .Q(data_reg_1[10]),
-    .SR(1'h0)
-  );
-  CC_DFF #(
-    .CLK_INV(1'h0),
-    .EN_INV(1'h0),
-    .INIT(1'hx),
-    .SR_INV(1'h0),
-    .SR_VAL(1'h0)
-  ) _598_ (
-    .CLK(\bram_inst.clk_a ),
-    .D(\cfg_bram.bram_inst.B_DO [11]),
-    .EN(_022_),
-    .Q(data_reg_1[11]),
-    .SR(1'h0)
-  );
-  CC_DFF #(
-    .CLK_INV(1'h0),
-    .EN_INV(1'h0),
-    .INIT(1'hx),
-    .SR_INV(1'h0),
-    .SR_VAL(1'h0)
-  ) _599_ (
-    .CLK(\bram_inst.clk_a ),
-    .D(\cfg_bram.bram_inst.B_DO [12]),
-    .EN(_022_),
-    .Q(data_reg_1[12]),
-    .SR(1'h0)
-  );
-  CC_DFF #(
-    .CLK_INV(1'h0),
-    .EN_INV(1'h0),
-    .INIT(1'hx),
-    .SR_INV(1'h0),
-    .SR_VAL(1'h0)
-  ) _600_ (
-    .CLK(\bram_inst.clk_a ),
-    .D(\cfg_bram.bram_inst.B_DO [13]),
-    .EN(_022_),
-    .Q(data_reg_1[13]),
-    .SR(1'h0)
-  );
-  CC_DFF #(
-    .CLK_INV(1'h0),
-    .EN_INV(1'h0),
-    .INIT(1'hx),
-    .SR_INV(1'h0),
-    .SR_VAL(1'h0)
-  ) _601_ (
-    .CLK(\bram_inst.clk_a ),
-    .D(\cfg_bram.bram_inst.B_DO [14]),
-    .EN(_022_),
-    .Q(data_reg_1[14]),
-    .SR(1'h0)
-  );
-  CC_DFF #(
-    .CLK_INV(1'h0),
-    .EN_INV(1'h0),
-    .INIT(1'hx),
-    .SR_INV(1'h0),
-    .SR_VAL(1'h0)
-  ) _602_ (
-    .CLK(\bram_inst.clk_a ),
-    .D(\cfg_bram.bram_inst.B_DO [15]),
-    .EN(_022_),
-    .Q(data_reg_1[15]),
-    .SR(1'h0)
-  );
-  CC_DFF #(
-    .CLK_INV(1'h0),
-    .EN_INV(1'h0),
-    .INIT(1'hx),
-    .SR_INV(1'h0),
-    .SR_VAL(1'h0)
-  ) _603_ (
-    .CLK(\bram_inst.clk_a ),
-    .D(\cfg_bram.bram_inst.B_DO [16]),
-    .EN(_022_),
-    .Q(data_reg_1[16]),
-    .SR(1'h0)
-  );
-  CC_DFF #(
-    .CLK_INV(1'h0),
-    .EN_INV(1'h0),
-    .INIT(1'hx),
-    .SR_INV(1'h0),
-    .SR_VAL(1'h0)
-  ) _604_ (
-    .CLK(\bram_inst.clk_a ),
-    .D(\cfg_bram.bram_inst.B_DO [17]),
-    .EN(_022_),
-    .Q(data_reg_1[17]),
-    .SR(1'h0)
-  );
-  CC_DFF #(
-    .CLK_INV(1'h0),
-    .EN_INV(1'h0),
-    .INIT(1'hx),
-    .SR_INV(1'h0),
-    .SR_VAL(1'h0)
-  ) _605_ (
-    .CLK(\bram_inst.clk_a ),
-    .D(\cfg_bram.bram_inst.B_DO [18]),
-    .EN(_022_),
-    .Q(data_reg_1[18]),
-    .SR(1'h0)
-  );
-  CC_DFF #(
-    .CLK_INV(1'h0),
-    .EN_INV(1'h0),
-    .INIT(1'hx),
-    .SR_INV(1'h0),
-    .SR_VAL(1'h0)
-  ) _606_ (
-    .CLK(\bram_inst.clk_a ),
-    .D(\cfg_bram.bram_inst.B_DO [19]),
-    .EN(_022_),
-    .Q(data_reg_1[19]),
-    .SR(1'h0)
-  );
-  CC_DFF #(
-    .CLK_INV(1'h0),
-    .EN_INV(1'h0),
-    .INIT(1'hx),
-    .SR_INV(1'h0),
-    .SR_VAL(1'h0)
-  ) _607_ (
-    .CLK(\bram_inst.clk_a ),
-    .D(\cfg_bram.bram_inst.B_DO [20]),
-    .EN(_022_),
-    .Q(data_reg_1[20]),
-    .SR(1'h0)
-  );
-  CC_DFF #(
-    .CLK_INV(1'h0),
-    .EN_INV(1'h0),
-    .INIT(1'hx),
-    .SR_INV(1'h0),
-    .SR_VAL(1'h0)
-  ) _608_ (
-    .CLK(\bram_inst.clk_a ),
-    .D(\cfg_bram.bram_inst.B_DO [21]),
-    .EN(_022_),
-    .Q(data_reg_1[21]),
-    .SR(1'h0)
-  );
-  CC_DFF #(
-    .CLK_INV(1'h0),
-    .EN_INV(1'h0),
-    .INIT(1'hx),
-    .SR_INV(1'h0),
-    .SR_VAL(1'h0)
-  ) _609_ (
-    .CLK(\bram_inst.clk_a ),
-    .D(\cfg_bram.bram_inst.B_DO [22]),
-    .EN(_022_),
-    .Q(data_reg_1[22]),
-    .SR(1'h0)
-  );
-  CC_DFF #(
-    .CLK_INV(1'h0),
-    .EN_INV(1'h0),
-    .INIT(1'hx),
-    .SR_INV(1'h0),
-    .SR_VAL(1'h0)
-  ) _610_ (
-    .CLK(\bram_inst.clk_a ),
-    .D(\cfg_bram.bram_inst.B_DO [23]),
-    .EN(_022_),
-    .Q(data_reg_1[23]),
-    .SR(1'h0)
-  );
-  CC_DFF #(
-    .CLK_INV(1'h0),
-    .EN_INV(1'h0),
-    .INIT(1'hx),
-    .SR_INV(1'h0),
-    .SR_VAL(1'h0)
-  ) _611_ (
-    .CLK(\bram_inst.clk_a ),
-    .D(\cfg_bram.bram_inst.B_DO [24]),
-    .EN(_022_),
-    .Q(data_reg_1[24]),
-    .SR(1'h0)
-  );
-  CC_DFF #(
-    .CLK_INV(1'h0),
-    .EN_INV(1'h0),
-    .INIT(1'hx),
-    .SR_INV(1'h0),
-    .SR_VAL(1'h0)
-  ) _612_ (
-    .CLK(\bram_inst.clk_a ),
-    .D(\cfg_bram.bram_inst.B_DO [25]),
-    .EN(_022_),
-    .Q(data_reg_1[25]),
-    .SR(1'h0)
-  );
-  CC_DFF #(
-    .CLK_INV(1'h0),
-    .EN_INV(1'h0),
-    .INIT(1'hx),
-    .SR_INV(1'h0),
-    .SR_VAL(1'h0)
-  ) _613_ (
-    .CLK(\bram_inst.clk_a ),
-    .D(\cfg_bram.bram_inst.B_DO [26]),
-    .EN(_022_),
-    .Q(data_reg_1[26]),
-    .SR(1'h0)
-  );
-  CC_DFF #(
-    .CLK_INV(1'h0),
-    .EN_INV(1'h0),
-    .INIT(1'hx),
-    .SR_INV(1'h0),
-    .SR_VAL(1'h0)
-  ) _614_ (
-    .CLK(\bram_inst.clk_a ),
-    .D(\cfg_bram.bram_inst.B_DO [27]),
-    .EN(_022_),
-    .Q(data_reg_1[27]),
-    .SR(1'h0)
-  );
-  CC_DFF #(
-    .CLK_INV(1'h0),
-    .EN_INV(1'h0),
-    .INIT(1'hx),
-    .SR_INV(1'h0),
-    .SR_VAL(1'h0)
-  ) _615_ (
-    .CLK(\bram_inst.clk_a ),
-    .D(\cfg_bram.bram_inst.B_DO [28]),
-    .EN(_022_),
-    .Q(data_reg_1[28]),
-    .SR(1'h0)
-  );
-  CC_DFF #(
-    .CLK_INV(1'h0),
-    .EN_INV(1'h0),
-    .INIT(1'hx),
-    .SR_INV(1'h0),
-    .SR_VAL(1'h0)
-  ) _616_ (
-    .CLK(\bram_inst.clk_a ),
-    .D(\cfg_bram.bram_inst.B_DO [29]),
-    .EN(_022_),
-    .Q(data_reg_1[29]),
-    .SR(1'h0)
-  );
-  CC_DFF #(
-    .CLK_INV(1'h0),
-    .EN_INV(1'h0),
-    .INIT(1'hx),
-    .SR_INV(1'h0),
-    .SR_VAL(1'h0)
-  ) _617_ (
-    .CLK(\bram_inst.clk_a ),
-    .D(\cfg_bram.bram_inst.B_DO [30]),
-    .EN(_022_),
-    .Q(data_reg_1[30]),
-    .SR(1'h0)
-  );
-  CC_DFF #(
-    .CLK_INV(1'h0),
-    .EN_INV(1'h0),
-    .INIT(1'hx),
-    .SR_INV(1'h0),
-    .SR_VAL(1'h0)
-  ) _618_ (
-    .CLK(\bram_inst.clk_a ),
-    .D(\cfg_bram.bram_inst.B_DO [31]),
-    .EN(_022_),
-    .Q(data_reg_1[31]),
-    .SR(1'h0)
-  );
-  CC_DFF #(
-    .CLK_INV(1'h0),
-    .EN_INV(1'h0),
-    .INIT(1'hx),
-    .SR_INV(1'h0),
-    .SR_VAL(1'h0)
-  ) _619_ (
-    .CLK(\bram_inst.clk_a ),
-    .D(\cfg_bram.bram_inst.B_DO [0]),
-    .EN(_020_),
-    .Q(data_reg_0[0]),
-    .SR(1'h0)
-  );
-  CC_DFF #(
-    .CLK_INV(1'h0),
-    .EN_INV(1'h0),
-    .INIT(1'hx),
-    .SR_INV(1'h0),
-    .SR_VAL(1'h0)
-  ) _620_ (
-    .CLK(\bram_inst.clk_a ),
-    .D(\cfg_bram.bram_inst.B_DO [1]),
-    .EN(_020_),
-    .Q(data_reg_0[1]),
-    .SR(1'h0)
-  );
-  CC_DFF #(
-    .CLK_INV(1'h0),
-    .EN_INV(1'h0),
-    .INIT(1'hx),
-    .SR_INV(1'h0),
-    .SR_VAL(1'h0)
-  ) _621_ (
-    .CLK(\bram_inst.clk_a ),
-    .D(\cfg_bram.bram_inst.B_DO [2]),
-    .EN(_020_),
-    .Q(data_reg_0[2]),
-    .SR(1'h0)
-  );
-  CC_DFF #(
-    .CLK_INV(1'h0),
-    .EN_INV(1'h0),
-    .INIT(1'hx),
-    .SR_INV(1'h0),
-    .SR_VAL(1'h0)
-  ) _622_ (
-    .CLK(\bram_inst.clk_a ),
-    .D(\cfg_bram.bram_inst.B_DO [3]),
-    .EN(_020_),
-    .Q(data_reg_0[3]),
-    .SR(1'h0)
-  );
-  CC_DFF #(
-    .CLK_INV(1'h0),
-    .EN_INV(1'h0),
-    .INIT(1'hx),
-    .SR_INV(1'h0),
-    .SR_VAL(1'h0)
-  ) _623_ (
-    .CLK(\bram_inst.clk_a ),
-    .D(\cfg_bram.bram_inst.B_DO [4]),
-    .EN(_020_),
-    .Q(data_reg_0[4]),
-    .SR(1'h0)
-  );
-  CC_DFF #(
-    .CLK_INV(1'h0),
-    .EN_INV(1'h0),
-    .INIT(1'hx),
-    .SR_INV(1'h0),
-    .SR_VAL(1'h0)
-  ) _624_ (
-    .CLK(\bram_inst.clk_a ),
-    .D(\cfg_bram.bram_inst.B_DO [5]),
-    .EN(_020_),
-    .Q(data_reg_0[5]),
-    .SR(1'h0)
-  );
-  CC_DFF #(
-    .CLK_INV(1'h0),
-    .EN_INV(1'h0),
-    .INIT(1'hx),
-    .SR_INV(1'h0),
-    .SR_VAL(1'h0)
-  ) _625_ (
-    .CLK(\bram_inst.clk_a ),
-    .D(\cfg_bram.bram_inst.B_DO [6]),
-    .EN(_020_),
-    .Q(data_reg_0[6]),
-    .SR(1'h0)
-  );
-  CC_DFF #(
-    .CLK_INV(1'h0),
-    .EN_INV(1'h0),
-    .INIT(1'hx),
-    .SR_INV(1'h0),
-    .SR_VAL(1'h0)
-  ) _626_ (
-    .CLK(\bram_inst.clk_a ),
-    .D(\cfg_bram.bram_inst.B_DO [7]),
-    .EN(_020_),
-    .Q(data_reg_0[7]),
-    .SR(1'h0)
-  );
-  CC_DFF #(
-    .CLK_INV(1'h0),
-    .EN_INV(1'h0),
-    .INIT(1'hx),
-    .SR_INV(1'h0),
-    .SR_VAL(1'h0)
-  ) _627_ (
-    .CLK(\bram_inst.clk_a ),
-    .D(\cfg_bram.bram_inst.B_DO [8]),
-    .EN(_020_),
-    .Q(data_reg_0[8]),
-    .SR(1'h0)
-  );
-  CC_DFF #(
-    .CLK_INV(1'h0),
-    .EN_INV(1'h0),
-    .INIT(1'hx),
-    .SR_INV(1'h0),
-    .SR_VAL(1'h0)
-  ) _628_ (
-    .CLK(\bram_inst.clk_a ),
-    .D(\cfg_bram.bram_inst.B_DO [9]),
-    .EN(_020_),
-    .Q(data_reg_0[9]),
-    .SR(1'h0)
-  );
-  CC_DFF #(
-    .CLK_INV(1'h0),
-    .EN_INV(1'h0),
-    .INIT(1'hx),
-    .SR_INV(1'h0),
-    .SR_VAL(1'h0)
-  ) _629_ (
-    .CLK(\bram_inst.clk_a ),
-    .D(\cfg_bram.bram_inst.B_DO [10]),
-    .EN(_020_),
-    .Q(data_reg_0[10]),
-    .SR(1'h0)
-  );
-  CC_DFF #(
-    .CLK_INV(1'h0),
-    .EN_INV(1'h0),
-    .INIT(1'hx),
-    .SR_INV(1'h0),
-    .SR_VAL(1'h0)
-  ) _630_ (
-    .CLK(\bram_inst.clk_a ),
-    .D(\cfg_bram.bram_inst.B_DO [11]),
-    .EN(_020_),
-    .Q(data_reg_0[11]),
-    .SR(1'h0)
-  );
-  CC_DFF #(
-    .CLK_INV(1'h0),
-    .EN_INV(1'h0),
-    .INIT(1'hx),
-    .SR_INV(1'h0),
-    .SR_VAL(1'h0)
-  ) _631_ (
-    .CLK(\bram_inst.clk_a ),
-    .D(\cfg_bram.bram_inst.B_DO [12]),
-    .EN(_020_),
-    .Q(data_reg_0[12]),
-    .SR(1'h0)
-  );
-  CC_DFF #(
-    .CLK_INV(1'h0),
-    .EN_INV(1'h0),
-    .INIT(1'hx),
-    .SR_INV(1'h0),
-    .SR_VAL(1'h0)
-  ) _632_ (
-    .CLK(\bram_inst.clk_a ),
-    .D(\cfg_bram.bram_inst.B_DO [13]),
-    .EN(_020_),
-    .Q(data_reg_0[13]),
-    .SR(1'h0)
-  );
-  CC_DFF #(
-    .CLK_INV(1'h0),
-    .EN_INV(1'h0),
-    .INIT(1'hx),
-    .SR_INV(1'h0),
-    .SR_VAL(1'h0)
-  ) _633_ (
-    .CLK(\bram_inst.clk_a ),
-    .D(\cfg_bram.bram_inst.B_DO [14]),
-    .EN(_020_),
-    .Q(data_reg_0[14]),
-    .SR(1'h0)
-  );
-  CC_DFF #(
-    .CLK_INV(1'h0),
-    .EN_INV(1'h0),
-    .INIT(1'hx),
-    .SR_INV(1'h0),
-    .SR_VAL(1'h0)
-  ) _634_ (
-    .CLK(\bram_inst.clk_a ),
-    .D(\cfg_bram.bram_inst.B_DO [15]),
-    .EN(_020_),
-    .Q(data_reg_0[15]),
-    .SR(1'h0)
-  );
-  CC_DFF #(
-    .CLK_INV(1'h0),
-    .EN_INV(1'h0),
-    .INIT(1'hx),
-    .SR_INV(1'h0),
-    .SR_VAL(1'h0)
-  ) _635_ (
-    .CLK(\bram_inst.clk_a ),
-    .D(\cfg_bram.bram_inst.B_DO [16]),
-    .EN(_020_),
-    .Q(data_reg_0[16]),
-    .SR(1'h0)
-  );
-  CC_DFF #(
-    .CLK_INV(1'h0),
-    .EN_INV(1'h0),
-    .INIT(1'hx),
-    .SR_INV(1'h0),
-    .SR_VAL(1'h0)
-  ) _636_ (
-    .CLK(\bram_inst.clk_a ),
-    .D(\cfg_bram.bram_inst.B_DO [17]),
-    .EN(_020_),
-    .Q(data_reg_0[17]),
-    .SR(1'h0)
-  );
-  CC_DFF #(
-    .CLK_INV(1'h0),
-    .EN_INV(1'h0),
-    .INIT(1'hx),
-    .SR_INV(1'h0),
-    .SR_VAL(1'h0)
-  ) _637_ (
-    .CLK(\bram_inst.clk_a ),
-    .D(\cfg_bram.bram_inst.B_DO [18]),
-    .EN(_020_),
-    .Q(data_reg_0[18]),
-    .SR(1'h0)
-  );
-  CC_DFF #(
-    .CLK_INV(1'h0),
-    .EN_INV(1'h0),
-    .INIT(1'hx),
-    .SR_INV(1'h0),
-    .SR_VAL(1'h0)
-  ) _638_ (
-    .CLK(\bram_inst.clk_a ),
-    .D(\cfg_bram.bram_inst.B_DO [19]),
-    .EN(_020_),
-    .Q(data_reg_0[19]),
-    .SR(1'h0)
-  );
-  CC_DFF #(
-    .CLK_INV(1'h0),
-    .EN_INV(1'h0),
-    .INIT(1'hx),
-    .SR_INV(1'h0),
-    .SR_VAL(1'h0)
-  ) _639_ (
-    .CLK(\bram_inst.clk_a ),
-    .D(\cfg_bram.bram_inst.B_DO [20]),
-    .EN(_020_),
-    .Q(data_reg_0[20]),
-    .SR(1'h0)
-  );
-  CC_DFF #(
-    .CLK_INV(1'h0),
-    .EN_INV(1'h0),
-    .INIT(1'hx),
-    .SR_INV(1'h0),
-    .SR_VAL(1'h0)
-  ) _640_ (
-    .CLK(\bram_inst.clk_a ),
-    .D(\cfg_bram.bram_inst.B_DO [21]),
-    .EN(_020_),
-    .Q(data_reg_0[21]),
-    .SR(1'h0)
-  );
-  CC_DFF #(
-    .CLK_INV(1'h0),
-    .EN_INV(1'h0),
-    .INIT(1'hx),
-    .SR_INV(1'h0),
-    .SR_VAL(1'h0)
-  ) _641_ (
-    .CLK(\bram_inst.clk_a ),
-    .D(\cfg_bram.bram_inst.B_DO [22]),
-    .EN(_020_),
-    .Q(data_reg_0[22]),
-    .SR(1'h0)
-  );
-  CC_DFF #(
-    .CLK_INV(1'h0),
-    .EN_INV(1'h0),
-    .INIT(1'hx),
-    .SR_INV(1'h0),
-    .SR_VAL(1'h0)
-  ) _642_ (
-    .CLK(\bram_inst.clk_a ),
-    .D(\cfg_bram.bram_inst.B_DO [23]),
-    .EN(_020_),
-    .Q(data_reg_0[23]),
-    .SR(1'h0)
-  );
-  CC_DFF #(
-    .CLK_INV(1'h0),
-    .EN_INV(1'h0),
-    .INIT(1'hx),
-    .SR_INV(1'h0),
-    .SR_VAL(1'h0)
-  ) _643_ (
-    .CLK(\bram_inst.clk_a ),
-    .D(\cfg_bram.bram_inst.B_DO [24]),
-    .EN(_020_),
-    .Q(data_reg_0[24]),
-    .SR(1'h0)
-  );
-  CC_DFF #(
-    .CLK_INV(1'h0),
-    .EN_INV(1'h0),
-    .INIT(1'hx),
-    .SR_INV(1'h0),
-    .SR_VAL(1'h0)
-  ) _644_ (
-    .CLK(\bram_inst.clk_a ),
-    .D(\cfg_bram.bram_inst.B_DO [25]),
-    .EN(_020_),
-    .Q(data_reg_0[25]),
-    .SR(1'h0)
-  );
-  CC_DFF #(
-    .CLK_INV(1'h0),
-    .EN_INV(1'h0),
-    .INIT(1'hx),
-    .SR_INV(1'h0),
-    .SR_VAL(1'h0)
-  ) _645_ (
-    .CLK(\bram_inst.clk_a ),
-    .D(\cfg_bram.bram_inst.B_DO [26]),
-    .EN(_020_),
-    .Q(data_reg_0[26]),
-    .SR(1'h0)
-  );
-  CC_DFF #(
-    .CLK_INV(1'h0),
-    .EN_INV(1'h0),
-    .INIT(1'hx),
-    .SR_INV(1'h0),
-    .SR_VAL(1'h0)
-  ) _646_ (
-    .CLK(\bram_inst.clk_a ),
-    .D(\cfg_bram.bram_inst.B_DO [27]),
-    .EN(_020_),
-    .Q(data_reg_0[27]),
-    .SR(1'h0)
-  );
-  CC_DFF #(
-    .CLK_INV(1'h0),
-    .EN_INV(1'h0),
-    .INIT(1'hx),
-    .SR_INV(1'h0),
-    .SR_VAL(1'h0)
-  ) _647_ (
-    .CLK(\bram_inst.clk_a ),
-    .D(\cfg_bram.bram_inst.B_DO [28]),
-    .EN(_020_),
-    .Q(data_reg_0[28]),
-    .SR(1'h0)
-  );
-  CC_DFF #(
-    .CLK_INV(1'h0),
-    .EN_INV(1'h0),
-    .INIT(1'hx),
-    .SR_INV(1'h0),
-    .SR_VAL(1'h0)
-  ) _648_ (
-    .CLK(\bram_inst.clk_a ),
-    .D(\cfg_bram.bram_inst.B_DO [29]),
-    .EN(_020_),
-    .Q(data_reg_0[29]),
-    .SR(1'h0)
-  );
-  CC_DFF #(
-    .CLK_INV(1'h0),
-    .EN_INV(1'h0),
-    .INIT(1'hx),
-    .SR_INV(1'h0),
-    .SR_VAL(1'h0)
-  ) _649_ (
-    .CLK(\bram_inst.clk_a ),
-    .D(\cfg_bram.bram_inst.B_DO [30]),
-    .EN(_020_),
-    .Q(data_reg_0[30]),
-    .SR(1'h0)
-  );
-  CC_DFF #(
-    .CLK_INV(1'h0),
-    .EN_INV(1'h0),
-    .INIT(1'hx),
-    .SR_INV(1'h0),
-    .SR_VAL(1'h0)
-  ) _650_ (
-    .CLK(\bram_inst.clk_a ),
-    .D(\cfg_bram.bram_inst.B_DO [31]),
-    .EN(_020_),
-    .Q(data_reg_0[31]),
+    .Q(\dds_inst.n169 [7]),
     .SR(1'h0)
   );
   CC_DFF #(
@@ -7088,2899 +12268,11 @@ module spi_slave_top(clk_10_MHz, spi_clk, spi_mosi, spi_ncs, spi_miso, dac_out);
     .INIT(1'h0),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _651_ (
-    .CLK(\bram_inst.clk_a ),
-    .D(\rfs_sch.n513 ),
-    .EN(1'h1),
-    .Q(\cfg_bram.en_b ),
-    .SR(1'h0)
-  );
-  CC_DFF #(
-    .CLK_INV(1'h0),
-    .EN_INV(1'h0),
-    .INIT(1'h0),
-    .SR_INV(1'h0),
-    .SR_VAL(1'h0)
-  ) _652_ (
-    .CLK(\bram_inst.clk_a ),
-    .D(_019_),
-    .EN(1'h1),
-    .Q(\rfs_sch.n535 [3]),
-    .SR(1'h0)
-  );
-  CC_DFF #(
-    .CLK_INV(1'h0),
-    .EN_INV(1'h0),
-    .INIT(1'h0),
-    .SR_INV(1'h0),
-    .SR_VAL(1'h0)
-  ) _653_ (
-    .CLK(\bram_inst.clk_a ),
-    .D(_018_),
-    .EN(\rfs_sch.n513 ),
-    .Q(\cfg_bram.addr_b [0]),
-    .SR(1'h0)
-  );
-  CC_DFF #(
-    .CLK_INV(1'h0),
-    .EN_INV(1'h0),
-    .INIT(1'h0),
-    .SR_INV(1'h0),
-    .SR_VAL(1'h0)
-  ) _654_ (
-    .CLK(\bram_inst.clk_a ),
-    .D(_017_),
-    .EN(1'h1),
-    .Q(\rfs_sch.n535 [0]),
-    .SR(1'h0)
-  );
-  CC_DFF #(
-    .CLK_INV(1'h0),
-    .EN_INV(1'h0),
-    .INIT(1'h0),
-    .SR_INV(1'h0),
-    .SR_VAL(1'h0)
-  ) _655_ (
-    .CLK(\bram_inst.clk_a ),
-    .D(_016_),
-    .EN(1'h1),
-    .Q(\rfs_sch.n535 [2]),
-    .SR(1'h0)
-  );
-  CC_DFF #(
-    .CLK_INV(1'h0),
-    .EN_INV(1'h0),
-    .INIT(1'h0),
-    .SR_INV(1'h0),
-    .SR_VAL(1'h0)
-  ) _656_ (
-    .CLK(\bram_inst.clk_a ),
-    .D(_015_),
-    .EN(1'h1),
-    .Q(\rfs_sch.n535 [1]),
-    .SR(1'h0)
-  );
-  CC_L2T4 #(
-    .INIT_L00(4'h8),
-    .INIT_L01(4'h9),
-    .INIT_L10(4'h1)
-  ) _657_ (
-    .I0(\rfs_sch.n535 [2]),
-    .I1(\rfs_sch.n535 [3]),
-    .I2(\rfs_sch.n535 [1]),
-    .I3(\rfs_sch.n535 [0]),
-    .O(_015_)
-  );
-  CC_L2T4 #(
-    .INIT_L00(4'h2),
-    .INIT_L01(4'ha),
-    .INIT_L10(4'h8)
-  ) _658_ (
-    .I0(\spi_slave.n407 ),
-    .I1(\spi_slave.n411 ),
-    .I2(\spi_slave.n299 ),
-    .O(\spi_slave.n311 )
-  );
-  CC_L2T4 #(
-    .INIT_L00(4'h2),
-    .INIT_L01(4'h5),
-    .INIT_L10(4'h8)
-  ) _659_ (
-    .I0(\spi_slave.n407 ),
-    .I1(\spi_slave.n411 ),
-    .I2(\spi_slave.i_ncs ),
-    .O(\spi_slave.n385 )
-  );
-  CC_L2T4 #(
-    .INIT_L00(4'h2),
-    .INIT_L01(4'h2),
-    .INIT_L10(4'h8)
-  ) _660_ (
-    .I0(\spi_slave.n407 ),
-    .I1(\spi_slave.n411 ),
-    .I2(\spi_slave.n299 ),
-    .I3(\spi_slave.i_ncs ),
-    .O(\spi_slave.n397 )
-  );
-  CC_LUT2 #(
-    .INIT(4'h6)
-  ) _661_ (
-    .I0(\spi_slave.addr_valid_sync ),
-    .I1(\spi_slave.addr_valid_prev ),
-    .O(_027_)
-  );
-  CC_L2T4 #(
-    .INIT_L00(4'ha),
-    .INIT_L01(4'h6),
-    .INIT_L10(4'he)
-  ) _662_ (
-    .I0(_027_),
-    .I2(\spi_slave.n424 ),
-    .I3(\spi_slave.n423 ),
-    .O(\spi_slave.n211 )
-  );
-  CC_LUT2 #(
-    .INIT(4'h1)
-  ) _663_ (
-    .I0(\spi_slave.n407 ),
-    .I1(\spi_slave.n409 ),
-    .O(\spi_slave.n237 )
-  );
-  CC_L2T4 #(
-    .INIT_L00(4'h1),
-    .INIT_L01(4'h4),
-    .INIT_L10(4'h8)
-  ) _664_ (
-    .I0(\spi_slave.n407 ),
-    .I1(\spi_slave.n409 ),
-    .I2(\spi_slave.n417 ),
-    .I3(\spi_slave.n243 ),
-    .O(_026_)
-  );
-  CC_L2T4 #(
-    .INIT_L00(4'h1),
-    .INIT_L01(4'h8),
-    .INIT_L10(4'h8)
-  ) _665_ (
-    .I0(\spi_slave.n407 ),
-    .I1(\spi_slave.n409 ),
-    .I2(\spi_slave.n417 ),
-    .I3(\spi_slave.n243 ),
-    .O(\spi_slave.n263 )
-  );
-  CC_LUT2 #(
-    .INIT(4'h2)
-  ) _666_ (
-    .I0(\spi_slave.n409 ),
-    .I1(\spi_slave.n413 ),
-    .O(\spi_slave.n340 )
-  );
-  CC_MX2 _667_ (
-    .D0(\spi_slave.n346 ),
-    .D1(bram_spi_data[31]),
-    .S0(\spi_slave.n341 ),
-    .Y(\spi_slave.n350 )
-  );
-  CC_LUT1 #(
-    .INIT(2'h1)
-  ) _668_ (
-    .I0(\spi_slave.addr_valid_tgl ),
-    .O(\spi_slave.n246 )
-  );
-  CC_MX2 _669_ (
-    .D0(\spi_slave.n347 [30]),
-    .D1(bram_spi_data[30]),
-    .S0(\spi_slave.n341 ),
-    .Y(\spi_slave.n351 [31])
-  );
-  CC_L2T4 #(
-    .INIT_L00(4'h2),
-    .INIT_L01(4'ha),
-    .INIT_L10(4'h8)
-  ) _670_ (
-    .I0(\spi_slave.n409 ),
-    .I1(\spi_slave.n413 ),
-    .I2(\spi_slave.n352 ),
-    .O(\spi_slave.n361 )
-  );
-  CC_L2T4 #(
-    .INIT_L00(4'h1),
-    .INIT_L01(4'h1),
-    .INIT_L10(4'h8)
-  ) _671_ (
-    .I0(\spi_slave.n407 ),
-    .I1(\spi_slave.n409 ),
-    .I2(\spi_slave.n238 ),
-    .I3(\spi_slave.i_ncs ),
-    .O(_025_)
-  );
-  CC_L2T4 #(
-    .INIT_L00(4'h1),
-    .INIT_L01(4'h2),
-    .INIT_L10(4'h8)
-  ) _672_ (
-    .I0(\spi_slave.n407 ),
-    .I1(\spi_slave.n409 ),
-    .I2(\spi_slave.n238 ),
-    .I3(\spi_slave.i_ncs ),
-    .O(\spi_slave.n415 )
-  );
-  CC_L2T4 #(
-    .INIT_L00(4'h2),
-    .INIT_L01(4'h5),
-    .INIT_L10(4'h8)
-  ) _673_ (
-    .I0(\spi_slave.n409 ),
-    .I1(\spi_slave.n413 ),
-    .I2(\spi_slave.i_ncs ),
-    .O(\spi_slave.n376 )
-  );
-  CC_L2T4 #(
-    .INIT_L00(4'h1),
-    .INIT_L01(4'h2),
-    .INIT_L10(4'h8)
-  ) _674_ (
-    .I0(\spi_slave.n407 ),
-    .I1(\spi_slave.n409 ),
-    .I2(\spi_slave.n243 ),
-    .I3(\spi_slave.i_ncs ),
-    .O(\spi_slave.n393 )
-  );
-  CC_L2T5 #(
-    .INIT_L02(4'h4),
-    .INIT_L03(4'h2),
-    .INIT_L11(4'h8),
-    .INIT_L20(4'h4)
-  ) _675_ (
-    .I0(\spi_slave.n409 ),
-    .I1(\spi_slave.n417 ),
-    .I2(\spi_slave.n243 ),
-    .I3(\spi_slave.i_ncs ),
-    .I4(\spi_slave.n407 ),
-    .O(\spi_slave.n426 )
-  );
-  CC_LUT2 #(
-    .INIT(4'h8)
-  ) _676_ (
-    .I0(\spi_slave.n341 ),
-    .I1(bram_spi_data[0]),
-    .O(_024_)
-  );
-  CC_MX2 _677_ (
-    .D0(\spi_slave.n347 [28]),
-    .D1(bram_spi_data[28]),
-    .S0(\spi_slave.n341 ),
-    .Y(\spi_slave.n351 [29])
-  );
-  CC_MX2 _678_ (
-    .D0(\spi_slave.n347 [29]),
-    .D1(bram_spi_data[29]),
-    .S0(\spi_slave.n341 ),
-    .Y(\spi_slave.n351 [30])
-  );
-  CC_LUT1 #(
-    .INIT(2'h1)
-  ) _679_ (
-    .I0(\spi_slave.n417 ),
-    .O(\cfg_bram.we_a )
-  );
-  CC_MX2 _680_ (
-    .D0(\spi_slave.n347 [1]),
-    .D1(bram_spi_data[1]),
-    .S0(\spi_slave.n341 ),
-    .Y(\spi_slave.n351 [2])
-  );
-  CC_MX2 _681_ (
-    .D0(\spi_slave.n347 [2]),
-    .D1(bram_spi_data[2]),
-    .S0(\spi_slave.n341 ),
-    .Y(\spi_slave.n351 [3])
-  );
-  CC_MX2 _682_ (
-    .D0(\spi_slave.n347 [3]),
-    .D1(bram_spi_data[3]),
-    .S0(\spi_slave.n341 ),
-    .Y(\spi_slave.n351 [4])
-  );
-  CC_MX2 _683_ (
-    .D0(\spi_slave.n347 [4]),
-    .D1(bram_spi_data[4]),
-    .S0(\spi_slave.n341 ),
-    .Y(\spi_slave.n351 [5])
-  );
-  CC_MX2 _684_ (
-    .D0(\spi_slave.n347 [5]),
-    .D1(bram_spi_data[5]),
-    .S0(\spi_slave.n341 ),
-    .Y(\spi_slave.n351 [6])
-  );
-  CC_MX2 _685_ (
-    .D0(\spi_slave.n347 [6]),
-    .D1(bram_spi_data[6]),
-    .S0(\spi_slave.n341 ),
-    .Y(\spi_slave.n351 [7])
-  );
-  CC_MX2 _686_ (
-    .D0(\spi_slave.n347 [7]),
-    .D1(bram_spi_data[7]),
-    .S0(\spi_slave.n341 ),
-    .Y(\spi_slave.n351 [8])
-  );
-  CC_MX2 _687_ (
-    .D0(\spi_slave.n347 [8]),
-    .D1(bram_spi_data[8]),
-    .S0(\spi_slave.n341 ),
-    .Y(\spi_slave.n351 [9])
-  );
-  CC_MX2 _688_ (
-    .D0(\spi_slave.n347 [9]),
-    .D1(bram_spi_data[9]),
-    .S0(\spi_slave.n341 ),
-    .Y(\spi_slave.n351 [10])
-  );
-  CC_MX2 _689_ (
-    .D0(\spi_slave.n347 [10]),
-    .D1(bram_spi_data[10]),
-    .S0(\spi_slave.n341 ),
-    .Y(\spi_slave.n351 [11])
-  );
-  CC_MX2 _690_ (
-    .D0(\spi_slave.n347 [11]),
-    .D1(bram_spi_data[11]),
-    .S0(\spi_slave.n341 ),
-    .Y(\spi_slave.n351 [12])
-  );
-  CC_MX2 _691_ (
-    .D0(\spi_slave.n347 [12]),
-    .D1(bram_spi_data[12]),
-    .S0(\spi_slave.n341 ),
-    .Y(\spi_slave.n351 [13])
-  );
-  CC_MX2 _692_ (
-    .D0(\spi_slave.n347 [13]),
-    .D1(bram_spi_data[13]),
-    .S0(\spi_slave.n341 ),
-    .Y(\spi_slave.n351 [14])
-  );
-  CC_MX2 _693_ (
-    .D0(\spi_slave.n347 [14]),
-    .D1(bram_spi_data[14]),
-    .S0(\spi_slave.n341 ),
-    .Y(\spi_slave.n351 [15])
-  );
-  CC_MX2 _694_ (
-    .D0(\spi_slave.n347 [15]),
-    .D1(bram_spi_data[15]),
-    .S0(\spi_slave.n341 ),
-    .Y(\spi_slave.n351 [16])
-  );
-  CC_MX2 _695_ (
-    .D0(\spi_slave.n347 [16]),
-    .D1(bram_spi_data[16]),
-    .S0(\spi_slave.n341 ),
-    .Y(\spi_slave.n351 [17])
-  );
-  CC_MX2 _696_ (
-    .D0(\spi_slave.n347 [17]),
-    .D1(bram_spi_data[17]),
-    .S0(\spi_slave.n341 ),
-    .Y(\spi_slave.n351 [18])
-  );
-  CC_MX2 _697_ (
-    .D0(\spi_slave.n347 [18]),
-    .D1(bram_spi_data[18]),
-    .S0(\spi_slave.n341 ),
-    .Y(\spi_slave.n351 [19])
-  );
-  CC_MX2 _698_ (
-    .D0(\spi_slave.n347 [19]),
-    .D1(bram_spi_data[19]),
-    .S0(\spi_slave.n341 ),
-    .Y(\spi_slave.n351 [20])
-  );
-  CC_MX2 _699_ (
-    .D0(\spi_slave.n347 [20]),
-    .D1(bram_spi_data[20]),
-    .S0(\spi_slave.n341 ),
-    .Y(\spi_slave.n351 [21])
-  );
-  CC_MX2 _700_ (
-    .D0(\spi_slave.n347 [21]),
-    .D1(bram_spi_data[21]),
-    .S0(\spi_slave.n341 ),
-    .Y(\spi_slave.n351 [22])
-  );
-  CC_MX2 _701_ (
-    .D0(\spi_slave.n347 [22]),
-    .D1(bram_spi_data[22]),
-    .S0(\spi_slave.n341 ),
-    .Y(\spi_slave.n351 [23])
-  );
-  CC_MX2 _702_ (
-    .D0(\spi_slave.n347 [23]),
-    .D1(bram_spi_data[23]),
-    .S0(\spi_slave.n341 ),
-    .Y(\spi_slave.n351 [24])
-  );
-  CC_MX2 _703_ (
-    .D0(\spi_slave.n347 [24]),
-    .D1(bram_spi_data[24]),
-    .S0(\spi_slave.n341 ),
-    .Y(\spi_slave.n351 [25])
-  );
-  CC_MX2 _704_ (
-    .D0(\spi_slave.n347 [25]),
-    .D1(bram_spi_data[25]),
-    .S0(\spi_slave.n341 ),
-    .Y(\spi_slave.n351 [26])
-  );
-  CC_MX2 _705_ (
-    .D0(\spi_slave.n347 [26]),
-    .D1(bram_spi_data[26]),
-    .S0(\spi_slave.n341 ),
-    .Y(\spi_slave.n351 [27])
-  );
-  CC_MX2 _706_ (
-    .D0(\spi_slave.n347 [27]),
-    .D1(bram_spi_data[27]),
-    .S0(\spi_slave.n341 ),
-    .Y(\spi_slave.n351 [28])
-  );
-  CC_LUT1 #(
-    .INIT(2'h1)
-  ) _707_ (
-    .I0(\spi_slave.n421 ),
-    .O(\spi_slave.n302 )
-  );
-  CC_LUT2 #(
-    .INIT(4'h2)
-  ) _708_ (
-    .I0(\spi_slave.n407 ),
-    .I1(\spi_slave.n411 ),
-    .O(\spi_slave.n296 )
-  );
-  CC_DFF #(
-    .CLK_INV(1'h0),
-    .EN_INV(1'h0),
-    .INIT(1'hx),
-    .SR_INV(1'h0),
-    .SR_VAL(1'h0)
-  ) _709_ (
-    .CLK(\spi_slave.i_spi_clk ),
-    .D(1'h1),
-    .EN(\spi_slave.n311 ),
-    .Q(\spi_slave.n411 ),
-    .SR(\spi_slave.i_ncs )
-  );
-  CC_DFF #(
-    .CLK_INV(1'h0),
-    .EN_INV(1'h0),
-    .INIT(1'h0),
-    .SR_INV(1'h0),
-    .SR_VAL(1'h0)
-  ) _710_ (
-    .CLK(\spi_slave.i_spi_clk ),
-    .D(\spi_slave.i_mosi ),
-    .EN(\spi_slave.n415 ),
-    .Q(\spi_slave.n417 ),
-    .SR(1'h0)
-  );
-  CC_DFF #(
-    .CLK_INV(1'h0),
-    .EN_INV(1'h0),
-    .INIT(1'hx),
-    .SR_INV(1'h0),
-    .SR_VAL(1'h0)
-  ) _711_ (
-    .CLK(\spi_slave.i_spi_clk ),
-    .D(\spi_slave.i_mosi ),
-    .EN(_025_),
-    .Q(\spi_slave.addr_shift [0]),
-    .SR(1'h0)
-  );
-  CC_DFF #(
-    .CLK_INV(1'h0),
-    .EN_INV(1'h0),
-    .INIT(1'hx),
-    .SR_INV(1'h0),
-    .SR_VAL(1'h0)
-  ) _712_ (
-    .CLK(\spi_slave.i_spi_clk ),
-    .D(\spi_slave.addr_shift [0]),
-    .EN(_025_),
-    .Q(\spi_slave.addr_shift [1]),
-    .SR(1'h0)
-  );
-  CC_DFF #(
-    .CLK_INV(1'h0),
-    .EN_INV(1'h0),
-    .INIT(1'hx),
-    .SR_INV(1'h0),
-    .SR_VAL(1'h0)
-  ) _713_ (
-    .CLK(\spi_slave.i_spi_clk ),
-    .D(\spi_slave.addr_shift [1]),
-    .EN(_025_),
-    .Q(\spi_slave.addr_shift [2]),
-    .SR(1'h0)
-  );
-  CC_DFF #(
-    .CLK_INV(1'h0),
-    .EN_INV(1'h0),
-    .INIT(1'hx),
-    .SR_INV(1'h0),
-    .SR_VAL(1'h0)
-  ) _714_ (
-    .CLK(\spi_slave.i_spi_clk ),
-    .D(\spi_slave.addr_shift [2]),
-    .EN(_025_),
-    .Q(\spi_slave.addr_shift [3]),
-    .SR(1'h0)
-  );
-  CC_DFF #(
-    .CLK_INV(1'h0),
-    .EN_INV(1'h0),
-    .INIT(1'hx),
-    .SR_INV(1'h0),
-    .SR_VAL(1'h0)
-  ) _715_ (
-    .CLK(\spi_slave.i_spi_clk ),
-    .D(\spi_slave.addr_shift [3]),
-    .EN(_025_),
-    .Q(\spi_slave.addr_shift [4]),
-    .SR(1'h0)
-  );
-  CC_DFF #(
-    .CLK_INV(1'h0),
-    .EN_INV(1'h0),
-    .INIT(1'hx),
-    .SR_INV(1'h0),
-    .SR_VAL(1'h0)
-  ) _716_ (
-    .CLK(\spi_slave.i_spi_clk ),
-    .D(\spi_slave.addr_shift [4]),
-    .EN(_025_),
-    .Q(\spi_slave.addr_shift [5]),
-    .SR(1'h0)
-  );
-  CC_DFF #(
-    .CLK_INV(1'h0),
-    .EN_INV(1'h0),
-    .INIT(1'hx),
-    .SR_INV(1'h0),
-    .SR_VAL(1'h0)
-  ) _717_ (
-    .CLK(\spi_slave.i_spi_clk ),
-    .D(1'h1),
-    .EN(\spi_slave.n263 ),
-    .Q(\spi_slave.n409 ),
-    .SR(\spi_slave.i_ncs )
-  );
-  CC_DFF #(
-    .CLK_INV(1'h0),
-    .EN_INV(1'h0),
-    .INIT(1'hx),
-    .SR_INV(1'h0),
-    .SR_VAL(1'h0)
-  ) _718_ (
-    .CLK(\spi_slave.i_spi_clk ),
-    .D(\spi_slave.i_mosi ),
-    .EN(\spi_slave.n385 ),
-    .Q(\spi_slave.n297 [0]),
-    .SR(1'h0)
-  );
-  CC_DFF #(
-    .CLK_INV(1'h0),
-    .EN_INV(1'h0),
-    .INIT(1'hx),
-    .SR_INV(1'h0),
-    .SR_VAL(1'h0)
-  ) _719_ (
-    .CLK(\spi_slave.i_spi_clk ),
-    .D(\spi_slave.n297 [0]),
-    .EN(\spi_slave.n385 ),
-    .Q(\spi_slave.n297 [1]),
-    .SR(1'h0)
-  );
-  CC_DFF #(
-    .CLK_INV(1'h0),
-    .EN_INV(1'h0),
-    .INIT(1'hx),
-    .SR_INV(1'h0),
-    .SR_VAL(1'h0)
-  ) _720_ (
-    .CLK(\spi_slave.i_spi_clk ),
-    .D(\spi_slave.n297 [1]),
-    .EN(\spi_slave.n385 ),
-    .Q(\spi_slave.n297 [2]),
-    .SR(1'h0)
-  );
-  CC_DFF #(
-    .CLK_INV(1'h0),
-    .EN_INV(1'h0),
-    .INIT(1'hx),
-    .SR_INV(1'h0),
-    .SR_VAL(1'h0)
-  ) _721_ (
-    .CLK(\spi_slave.i_spi_clk ),
-    .D(\spi_slave.n297 [2]),
-    .EN(\spi_slave.n385 ),
-    .Q(\spi_slave.n297 [3]),
-    .SR(1'h0)
-  );
-  CC_DFF #(
-    .CLK_INV(1'h0),
-    .EN_INV(1'h0),
-    .INIT(1'hx),
-    .SR_INV(1'h0),
-    .SR_VAL(1'h0)
-  ) _722_ (
-    .CLK(\spi_slave.i_spi_clk ),
-    .D(\spi_slave.n297 [3]),
-    .EN(\spi_slave.n385 ),
-    .Q(\spi_slave.n297 [4]),
-    .SR(1'h0)
-  );
-  CC_DFF #(
-    .CLK_INV(1'h0),
-    .EN_INV(1'h0),
-    .INIT(1'hx),
-    .SR_INV(1'h0),
-    .SR_VAL(1'h0)
-  ) _723_ (
-    .CLK(\spi_slave.i_spi_clk ),
-    .D(\spi_slave.n297 [4]),
-    .EN(\spi_slave.n385 ),
-    .Q(\spi_slave.n297 [5]),
-    .SR(1'h0)
-  );
-  CC_DFF #(
-    .CLK_INV(1'h0),
-    .EN_INV(1'h0),
-    .INIT(1'hx),
-    .SR_INV(1'h0),
-    .SR_VAL(1'h0)
-  ) _724_ (
-    .CLK(\spi_slave.i_spi_clk ),
-    .D(\spi_slave.n297 [5]),
-    .EN(\spi_slave.n385 ),
-    .Q(\spi_slave.n297 [6]),
-    .SR(1'h0)
-  );
-  CC_DFF #(
-    .CLK_INV(1'h0),
-    .EN_INV(1'h0),
-    .INIT(1'hx),
-    .SR_INV(1'h0),
-    .SR_VAL(1'h0)
-  ) _725_ (
-    .CLK(\spi_slave.i_spi_clk ),
-    .D(\spi_slave.n297 [6]),
-    .EN(\spi_slave.n385 ),
-    .Q(\spi_slave.n297 [7]),
-    .SR(1'h0)
-  );
-  CC_DFF #(
-    .CLK_INV(1'h0),
-    .EN_INV(1'h0),
-    .INIT(1'hx),
-    .SR_INV(1'h0),
-    .SR_VAL(1'h0)
-  ) _726_ (
-    .CLK(\spi_slave.i_spi_clk ),
-    .D(\spi_slave.n297 [7]),
-    .EN(\spi_slave.n385 ),
-    .Q(\spi_slave.n297 [8]),
-    .SR(1'h0)
-  );
-  CC_DFF #(
-    .CLK_INV(1'h0),
-    .EN_INV(1'h0),
-    .INIT(1'hx),
-    .SR_INV(1'h0),
-    .SR_VAL(1'h0)
-  ) _727_ (
-    .CLK(\spi_slave.i_spi_clk ),
-    .D(\spi_slave.n297 [8]),
-    .EN(\spi_slave.n385 ),
-    .Q(\spi_slave.n297 [9]),
-    .SR(1'h0)
-  );
-  CC_DFF #(
-    .CLK_INV(1'h0),
-    .EN_INV(1'h0),
-    .INIT(1'hx),
-    .SR_INV(1'h0),
-    .SR_VAL(1'h0)
-  ) _728_ (
-    .CLK(\spi_slave.i_spi_clk ),
-    .D(\spi_slave.n297 [9]),
-    .EN(\spi_slave.n385 ),
-    .Q(\spi_slave.n297 [10]),
-    .SR(1'h0)
-  );
-  CC_DFF #(
-    .CLK_INV(1'h0),
-    .EN_INV(1'h0),
-    .INIT(1'hx),
-    .SR_INV(1'h0),
-    .SR_VAL(1'h0)
-  ) _729_ (
-    .CLK(\spi_slave.i_spi_clk ),
-    .D(\spi_slave.n297 [10]),
-    .EN(\spi_slave.n385 ),
-    .Q(\spi_slave.n297 [11]),
-    .SR(1'h0)
-  );
-  CC_DFF #(
-    .CLK_INV(1'h0),
-    .EN_INV(1'h0),
-    .INIT(1'hx),
-    .SR_INV(1'h0),
-    .SR_VAL(1'h0)
-  ) _730_ (
-    .CLK(\spi_slave.i_spi_clk ),
-    .D(\spi_slave.n297 [11]),
-    .EN(\spi_slave.n385 ),
-    .Q(\spi_slave.n297 [12]),
-    .SR(1'h0)
-  );
-  CC_DFF #(
-    .CLK_INV(1'h0),
-    .EN_INV(1'h0),
-    .INIT(1'hx),
-    .SR_INV(1'h0),
-    .SR_VAL(1'h0)
-  ) _731_ (
-    .CLK(\spi_slave.i_spi_clk ),
-    .D(\spi_slave.n297 [12]),
-    .EN(\spi_slave.n385 ),
-    .Q(\spi_slave.n297 [13]),
-    .SR(1'h0)
-  );
-  CC_DFF #(
-    .CLK_INV(1'h0),
-    .EN_INV(1'h0),
-    .INIT(1'hx),
-    .SR_INV(1'h0),
-    .SR_VAL(1'h0)
-  ) _732_ (
-    .CLK(\spi_slave.i_spi_clk ),
-    .D(\spi_slave.n297 [13]),
-    .EN(\spi_slave.n385 ),
-    .Q(\spi_slave.n297 [14]),
-    .SR(1'h0)
-  );
-  CC_DFF #(
-    .CLK_INV(1'h0),
-    .EN_INV(1'h0),
-    .INIT(1'hx),
-    .SR_INV(1'h0),
-    .SR_VAL(1'h0)
-  ) _733_ (
-    .CLK(\spi_slave.i_spi_clk ),
-    .D(\spi_slave.n297 [14]),
-    .EN(\spi_slave.n385 ),
-    .Q(\spi_slave.n297 [15]),
-    .SR(1'h0)
-  );
-  CC_DFF #(
-    .CLK_INV(1'h0),
-    .EN_INV(1'h0),
-    .INIT(1'hx),
-    .SR_INV(1'h0),
-    .SR_VAL(1'h0)
-  ) _734_ (
-    .CLK(\spi_slave.i_spi_clk ),
-    .D(\spi_slave.n297 [15]),
-    .EN(\spi_slave.n385 ),
-    .Q(\spi_slave.n297 [16]),
-    .SR(1'h0)
-  );
-  CC_DFF #(
-    .CLK_INV(1'h0),
-    .EN_INV(1'h0),
-    .INIT(1'hx),
-    .SR_INV(1'h0),
-    .SR_VAL(1'h0)
-  ) _735_ (
-    .CLK(\spi_slave.i_spi_clk ),
-    .D(\spi_slave.n297 [16]),
-    .EN(\spi_slave.n385 ),
-    .Q(\spi_slave.n297 [17]),
-    .SR(1'h0)
-  );
-  CC_DFF #(
-    .CLK_INV(1'h0),
-    .EN_INV(1'h0),
-    .INIT(1'hx),
-    .SR_INV(1'h0),
-    .SR_VAL(1'h0)
-  ) _736_ (
-    .CLK(\spi_slave.i_spi_clk ),
-    .D(\spi_slave.n297 [17]),
-    .EN(\spi_slave.n385 ),
-    .Q(\spi_slave.n297 [18]),
-    .SR(1'h0)
-  );
-  CC_DFF #(
-    .CLK_INV(1'h0),
-    .EN_INV(1'h0),
-    .INIT(1'hx),
-    .SR_INV(1'h0),
-    .SR_VAL(1'h0)
-  ) _737_ (
-    .CLK(\spi_slave.i_spi_clk ),
-    .D(\spi_slave.n297 [18]),
-    .EN(\spi_slave.n385 ),
-    .Q(\spi_slave.n297 [19]),
-    .SR(1'h0)
-  );
-  CC_DFF #(
-    .CLK_INV(1'h0),
-    .EN_INV(1'h0),
-    .INIT(1'hx),
-    .SR_INV(1'h0),
-    .SR_VAL(1'h0)
-  ) _738_ (
-    .CLK(\spi_slave.i_spi_clk ),
-    .D(\spi_slave.n297 [19]),
-    .EN(\spi_slave.n385 ),
-    .Q(\spi_slave.n297 [20]),
-    .SR(1'h0)
-  );
-  CC_DFF #(
-    .CLK_INV(1'h0),
-    .EN_INV(1'h0),
-    .INIT(1'hx),
-    .SR_INV(1'h0),
-    .SR_VAL(1'h0)
-  ) _739_ (
-    .CLK(\spi_slave.i_spi_clk ),
-    .D(\spi_slave.n297 [20]),
-    .EN(\spi_slave.n385 ),
-    .Q(\spi_slave.n297 [21]),
-    .SR(1'h0)
-  );
-  CC_DFF #(
-    .CLK_INV(1'h0),
-    .EN_INV(1'h0),
-    .INIT(1'hx),
-    .SR_INV(1'h0),
-    .SR_VAL(1'h0)
-  ) _740_ (
-    .CLK(\spi_slave.i_spi_clk ),
-    .D(\spi_slave.n297 [21]),
-    .EN(\spi_slave.n385 ),
-    .Q(\spi_slave.n297 [22]),
-    .SR(1'h0)
-  );
-  CC_DFF #(
-    .CLK_INV(1'h0),
-    .EN_INV(1'h0),
-    .INIT(1'hx),
-    .SR_INV(1'h0),
-    .SR_VAL(1'h0)
-  ) _741_ (
-    .CLK(\spi_slave.i_spi_clk ),
-    .D(\spi_slave.n297 [22]),
-    .EN(\spi_slave.n385 ),
-    .Q(\spi_slave.n297 [23]),
-    .SR(1'h0)
-  );
-  CC_DFF #(
-    .CLK_INV(1'h0),
-    .EN_INV(1'h0),
-    .INIT(1'hx),
-    .SR_INV(1'h0),
-    .SR_VAL(1'h0)
-  ) _742_ (
-    .CLK(\spi_slave.i_spi_clk ),
-    .D(\spi_slave.n297 [23]),
-    .EN(\spi_slave.n385 ),
-    .Q(\spi_slave.n297 [24]),
-    .SR(1'h0)
-  );
-  CC_DFF #(
-    .CLK_INV(1'h0),
-    .EN_INV(1'h0),
-    .INIT(1'hx),
-    .SR_INV(1'h0),
-    .SR_VAL(1'h0)
-  ) _743_ (
-    .CLK(\spi_slave.i_spi_clk ),
-    .D(\spi_slave.n297 [24]),
-    .EN(\spi_slave.n385 ),
-    .Q(\spi_slave.n297 [25]),
-    .SR(1'h0)
-  );
-  CC_DFF #(
-    .CLK_INV(1'h0),
-    .EN_INV(1'h0),
-    .INIT(1'hx),
-    .SR_INV(1'h0),
-    .SR_VAL(1'h0)
-  ) _744_ (
-    .CLK(\spi_slave.i_spi_clk ),
-    .D(\spi_slave.n297 [25]),
-    .EN(\spi_slave.n385 ),
-    .Q(\spi_slave.n297 [26]),
-    .SR(1'h0)
-  );
-  CC_DFF #(
-    .CLK_INV(1'h0),
-    .EN_INV(1'h0),
-    .INIT(1'hx),
-    .SR_INV(1'h0),
-    .SR_VAL(1'h0)
-  ) _745_ (
-    .CLK(\spi_slave.i_spi_clk ),
-    .D(\spi_slave.n297 [26]),
-    .EN(\spi_slave.n385 ),
-    .Q(\spi_slave.n297 [27]),
-    .SR(1'h0)
-  );
-  CC_DFF #(
-    .CLK_INV(1'h0),
-    .EN_INV(1'h0),
-    .INIT(1'hx),
-    .SR_INV(1'h0),
-    .SR_VAL(1'h0)
-  ) _746_ (
-    .CLK(\spi_slave.i_spi_clk ),
-    .D(\spi_slave.n297 [27]),
-    .EN(\spi_slave.n385 ),
-    .Q(\spi_slave.n297 [28]),
-    .SR(1'h0)
-  );
-  CC_DFF #(
-    .CLK_INV(1'h0),
-    .EN_INV(1'h0),
-    .INIT(1'hx),
-    .SR_INV(1'h0),
-    .SR_VAL(1'h0)
-  ) _747_ (
-    .CLK(\spi_slave.i_spi_clk ),
-    .D(\spi_slave.n297 [28]),
-    .EN(\spi_slave.n385 ),
-    .Q(\spi_slave.n297 [29]),
-    .SR(1'h0)
-  );
-  CC_DFF #(
-    .CLK_INV(1'h0),
-    .EN_INV(1'h0),
-    .INIT(1'hx),
-    .SR_INV(1'h0),
-    .SR_VAL(1'h0)
-  ) _748_ (
-    .CLK(\spi_slave.i_spi_clk ),
-    .D(\spi_slave.n297 [29]),
-    .EN(\spi_slave.n385 ),
-    .Q(\spi_slave.n297 [30]),
-    .SR(1'h0)
-  );
-  CC_DFF #(
-    .CLK_INV(1'h1),
-    .EN_INV(1'h0),
-    .INIT(1'hx),
-    .SR_INV(1'h0),
-    .SR_VAL(1'h0)
-  ) _749_ (
-    .CLK(\spi_slave.i_spi_clk ),
-    .D(\spi_slave.n350 ),
-    .EN(\spi_slave.n376 ),
-    .Q(\spi_slave.n378 ),
-    .SR(1'h0)
-  );
-  CC_DFF #(
-    .CLK_INV(1'h0),
-    .EN_INV(1'h0),
-    .INIT(1'hx),
-    .SR_INV(1'h0),
-    .SR_VAL(1'h0)
-  ) _750_ (
-    .CLK(\spi_slave.i_spi_clk ),
-    .D(1'h1),
-    .EN(_026_),
-    .Q(\spi_slave.n407 ),
-    .SR(\spi_slave.i_ncs )
-  );
-  CC_DFF #(
-    .CLK_INV(1'h1),
-    .EN_INV(1'h0),
-    .INIT(1'hx),
-    .SR_INV(1'h0),
-    .SR_VAL(1'h1)
-  ) _751_ (
-    .CLK(\spi_slave.i_spi_clk ),
-    .D(1'h0),
-    .EN(\spi_slave.n340 ),
-    .Q(\spi_slave.n341 ),
-    .SR(\spi_slave.i_ncs )
-  );
-  CC_DFF #(
-    .CLK_INV(1'h1),
-    .EN_INV(1'h0),
-    .INIT(1'hx),
-    .SR_INV(1'h0),
-    .SR_VAL(1'h0)
-  ) _752_ (
-    .CLK(\spi_slave.i_spi_clk ),
-    .D(\spi_slave.n341 ),
-    .EN(\spi_slave.n340 ),
-    .Q(\spi_slave.n355 [1]),
-    .SR(\spi_slave.i_ncs )
-  );
-  CC_DFF #(
-    .CLK_INV(1'h1),
-    .EN_INV(1'h0),
-    .INIT(1'hx),
-    .SR_INV(1'h0),
-    .SR_VAL(1'h0)
-  ) _753_ (
-    .CLK(\spi_slave.i_spi_clk ),
-    .D(\spi_slave.n355 [1]),
-    .EN(\spi_slave.n340 ),
-    .Q(\spi_slave.n355 [2]),
-    .SR(\spi_slave.i_ncs )
-  );
-  CC_DFF #(
-    .CLK_INV(1'h1),
-    .EN_INV(1'h0),
-    .INIT(1'hx),
-    .SR_INV(1'h0),
-    .SR_VAL(1'h0)
-  ) _754_ (
-    .CLK(\spi_slave.i_spi_clk ),
-    .D(\spi_slave.n355 [2]),
-    .EN(\spi_slave.n340 ),
-    .Q(\spi_slave.n355 [3]),
-    .SR(\spi_slave.i_ncs )
-  );
-  CC_DFF #(
-    .CLK_INV(1'h1),
-    .EN_INV(1'h0),
-    .INIT(1'hx),
-    .SR_INV(1'h0),
-    .SR_VAL(1'h0)
-  ) _755_ (
-    .CLK(\spi_slave.i_spi_clk ),
-    .D(\spi_slave.n355 [3]),
-    .EN(\spi_slave.n340 ),
-    .Q(\spi_slave.n355 [4]),
-    .SR(\spi_slave.i_ncs )
-  );
-  CC_DFF #(
-    .CLK_INV(1'h1),
-    .EN_INV(1'h0),
-    .INIT(1'hx),
-    .SR_INV(1'h0),
-    .SR_VAL(1'h0)
-  ) _756_ (
-    .CLK(\spi_slave.i_spi_clk ),
-    .D(\spi_slave.n355 [4]),
-    .EN(\spi_slave.n340 ),
-    .Q(\spi_slave.n355 [5]),
-    .SR(\spi_slave.i_ncs )
-  );
-  CC_DFF #(
-    .CLK_INV(1'h1),
-    .EN_INV(1'h0),
-    .INIT(1'hx),
-    .SR_INV(1'h0),
-    .SR_VAL(1'h0)
-  ) _757_ (
-    .CLK(\spi_slave.i_spi_clk ),
-    .D(\spi_slave.n355 [5]),
-    .EN(\spi_slave.n340 ),
-    .Q(\spi_slave.n355 [6]),
-    .SR(\spi_slave.i_ncs )
-  );
-  CC_DFF #(
-    .CLK_INV(1'h1),
-    .EN_INV(1'h0),
-    .INIT(1'hx),
-    .SR_INV(1'h0),
-    .SR_VAL(1'h0)
-  ) _758_ (
-    .CLK(\spi_slave.i_spi_clk ),
-    .D(\spi_slave.n355 [6]),
-    .EN(\spi_slave.n340 ),
-    .Q(\spi_slave.n355 [7]),
-    .SR(\spi_slave.i_ncs )
-  );
-  CC_DFF #(
-    .CLK_INV(1'h1),
-    .EN_INV(1'h0),
-    .INIT(1'hx),
-    .SR_INV(1'h0),
-    .SR_VAL(1'h0)
-  ) _759_ (
-    .CLK(\spi_slave.i_spi_clk ),
-    .D(\spi_slave.n355 [7]),
-    .EN(\spi_slave.n340 ),
-    .Q(\spi_slave.n355 [8]),
-    .SR(\spi_slave.i_ncs )
-  );
-  CC_DFF #(
-    .CLK_INV(1'h1),
-    .EN_INV(1'h0),
-    .INIT(1'hx),
-    .SR_INV(1'h0),
-    .SR_VAL(1'h0)
-  ) _760_ (
-    .CLK(\spi_slave.i_spi_clk ),
-    .D(\spi_slave.n355 [8]),
-    .EN(\spi_slave.n340 ),
-    .Q(\spi_slave.n355 [9]),
-    .SR(\spi_slave.i_ncs )
-  );
-  CC_DFF #(
-    .CLK_INV(1'h1),
-    .EN_INV(1'h0),
-    .INIT(1'hx),
-    .SR_INV(1'h0),
-    .SR_VAL(1'h0)
-  ) _761_ (
-    .CLK(\spi_slave.i_spi_clk ),
-    .D(\spi_slave.n355 [9]),
-    .EN(\spi_slave.n340 ),
-    .Q(\spi_slave.n355 [10]),
-    .SR(\spi_slave.i_ncs )
-  );
-  CC_DFF #(
-    .CLK_INV(1'h1),
-    .EN_INV(1'h0),
-    .INIT(1'hx),
-    .SR_INV(1'h0),
-    .SR_VAL(1'h0)
-  ) _762_ (
-    .CLK(\spi_slave.i_spi_clk ),
-    .D(\spi_slave.n355 [10]),
-    .EN(\spi_slave.n340 ),
-    .Q(\spi_slave.n355 [11]),
-    .SR(\spi_slave.i_ncs )
-  );
-  CC_DFF #(
-    .CLK_INV(1'h1),
-    .EN_INV(1'h0),
-    .INIT(1'hx),
-    .SR_INV(1'h0),
-    .SR_VAL(1'h0)
-  ) _763_ (
-    .CLK(\spi_slave.i_spi_clk ),
-    .D(\spi_slave.n355 [11]),
-    .EN(\spi_slave.n340 ),
-    .Q(\spi_slave.n355 [12]),
-    .SR(\spi_slave.i_ncs )
-  );
-  CC_DFF #(
-    .CLK_INV(1'h1),
-    .EN_INV(1'h0),
-    .INIT(1'hx),
-    .SR_INV(1'h0),
-    .SR_VAL(1'h0)
-  ) _764_ (
-    .CLK(\spi_slave.i_spi_clk ),
-    .D(\spi_slave.n355 [12]),
-    .EN(\spi_slave.n340 ),
-    .Q(\spi_slave.n355 [13]),
-    .SR(\spi_slave.i_ncs )
-  );
-  CC_DFF #(
-    .CLK_INV(1'h1),
-    .EN_INV(1'h0),
-    .INIT(1'hx),
-    .SR_INV(1'h0),
-    .SR_VAL(1'h0)
-  ) _765_ (
-    .CLK(\spi_slave.i_spi_clk ),
-    .D(\spi_slave.n355 [13]),
-    .EN(\spi_slave.n340 ),
-    .Q(\spi_slave.n355 [14]),
-    .SR(\spi_slave.i_ncs )
-  );
-  CC_DFF #(
-    .CLK_INV(1'h1),
-    .EN_INV(1'h0),
-    .INIT(1'hx),
-    .SR_INV(1'h0),
-    .SR_VAL(1'h0)
-  ) _766_ (
-    .CLK(\spi_slave.i_spi_clk ),
-    .D(\spi_slave.n355 [14]),
-    .EN(\spi_slave.n340 ),
-    .Q(\spi_slave.n355 [15]),
-    .SR(\spi_slave.i_ncs )
-  );
-  CC_DFF #(
-    .CLK_INV(1'h1),
-    .EN_INV(1'h0),
-    .INIT(1'hx),
-    .SR_INV(1'h0),
-    .SR_VAL(1'h0)
-  ) _767_ (
-    .CLK(\spi_slave.i_spi_clk ),
-    .D(\spi_slave.n355 [15]),
-    .EN(\spi_slave.n340 ),
-    .Q(\spi_slave.n355 [16]),
-    .SR(\spi_slave.i_ncs )
-  );
-  CC_DFF #(
-    .CLK_INV(1'h1),
-    .EN_INV(1'h0),
-    .INIT(1'hx),
-    .SR_INV(1'h0),
-    .SR_VAL(1'h0)
-  ) _768_ (
-    .CLK(\spi_slave.i_spi_clk ),
-    .D(\spi_slave.n355 [16]),
-    .EN(\spi_slave.n340 ),
-    .Q(\spi_slave.n355 [17]),
-    .SR(\spi_slave.i_ncs )
-  );
-  CC_DFF #(
-    .CLK_INV(1'h1),
-    .EN_INV(1'h0),
-    .INIT(1'hx),
-    .SR_INV(1'h0),
-    .SR_VAL(1'h0)
-  ) _769_ (
-    .CLK(\spi_slave.i_spi_clk ),
-    .D(\spi_slave.n355 [17]),
-    .EN(\spi_slave.n340 ),
-    .Q(\spi_slave.n355 [18]),
-    .SR(\spi_slave.i_ncs )
-  );
-  CC_DFF #(
-    .CLK_INV(1'h1),
-    .EN_INV(1'h0),
-    .INIT(1'hx),
-    .SR_INV(1'h0),
-    .SR_VAL(1'h0)
-  ) _770_ (
-    .CLK(\spi_slave.i_spi_clk ),
-    .D(\spi_slave.n355 [18]),
-    .EN(\spi_slave.n340 ),
-    .Q(\spi_slave.n355 [19]),
-    .SR(\spi_slave.i_ncs )
-  );
-  CC_DFF #(
-    .CLK_INV(1'h1),
-    .EN_INV(1'h0),
-    .INIT(1'hx),
-    .SR_INV(1'h0),
-    .SR_VAL(1'h0)
-  ) _771_ (
-    .CLK(\spi_slave.i_spi_clk ),
-    .D(\spi_slave.n355 [19]),
-    .EN(\spi_slave.n340 ),
-    .Q(\spi_slave.n355 [20]),
-    .SR(\spi_slave.i_ncs )
-  );
-  CC_DFF #(
-    .CLK_INV(1'h1),
-    .EN_INV(1'h0),
-    .INIT(1'hx),
-    .SR_INV(1'h0),
-    .SR_VAL(1'h0)
-  ) _772_ (
-    .CLK(\spi_slave.i_spi_clk ),
-    .D(\spi_slave.n355 [20]),
-    .EN(\spi_slave.n340 ),
-    .Q(\spi_slave.n355 [21]),
-    .SR(\spi_slave.i_ncs )
-  );
-  CC_DFF #(
-    .CLK_INV(1'h1),
-    .EN_INV(1'h0),
-    .INIT(1'hx),
-    .SR_INV(1'h0),
-    .SR_VAL(1'h0)
-  ) _773_ (
-    .CLK(\spi_slave.i_spi_clk ),
-    .D(\spi_slave.n355 [21]),
-    .EN(\spi_slave.n340 ),
-    .Q(\spi_slave.n355 [22]),
-    .SR(\spi_slave.i_ncs )
-  );
-  CC_DFF #(
-    .CLK_INV(1'h1),
-    .EN_INV(1'h0),
-    .INIT(1'hx),
-    .SR_INV(1'h0),
-    .SR_VAL(1'h0)
-  ) _774_ (
-    .CLK(\spi_slave.i_spi_clk ),
-    .D(\spi_slave.n355 [22]),
-    .EN(\spi_slave.n340 ),
-    .Q(\spi_slave.n355 [23]),
-    .SR(\spi_slave.i_ncs )
-  );
-  CC_DFF #(
-    .CLK_INV(1'h1),
-    .EN_INV(1'h0),
-    .INIT(1'hx),
-    .SR_INV(1'h0),
-    .SR_VAL(1'h0)
-  ) _775_ (
-    .CLK(\spi_slave.i_spi_clk ),
-    .D(\spi_slave.n355 [23]),
-    .EN(\spi_slave.n340 ),
-    .Q(\spi_slave.n355 [24]),
-    .SR(\spi_slave.i_ncs )
-  );
-  CC_DFF #(
-    .CLK_INV(1'h1),
-    .EN_INV(1'h0),
-    .INIT(1'hx),
-    .SR_INV(1'h0),
-    .SR_VAL(1'h0)
-  ) _776_ (
-    .CLK(\spi_slave.i_spi_clk ),
-    .D(\spi_slave.n355 [24]),
-    .EN(\spi_slave.n340 ),
-    .Q(\spi_slave.n355 [25]),
-    .SR(\spi_slave.i_ncs )
-  );
-  CC_DFF #(
-    .CLK_INV(1'h1),
-    .EN_INV(1'h0),
-    .INIT(1'hx),
-    .SR_INV(1'h0),
-    .SR_VAL(1'h0)
-  ) _777_ (
-    .CLK(\spi_slave.i_spi_clk ),
-    .D(\spi_slave.n355 [25]),
-    .EN(\spi_slave.n340 ),
-    .Q(\spi_slave.n355 [26]),
-    .SR(\spi_slave.i_ncs )
-  );
-  CC_DFF #(
-    .CLK_INV(1'h1),
-    .EN_INV(1'h0),
-    .INIT(1'hx),
-    .SR_INV(1'h0),
-    .SR_VAL(1'h0)
-  ) _778_ (
-    .CLK(\spi_slave.i_spi_clk ),
-    .D(\spi_slave.n355 [26]),
-    .EN(\spi_slave.n340 ),
-    .Q(\spi_slave.n355 [27]),
-    .SR(\spi_slave.i_ncs )
-  );
-  CC_DFF #(
-    .CLK_INV(1'h1),
-    .EN_INV(1'h0),
-    .INIT(1'hx),
-    .SR_INV(1'h0),
-    .SR_VAL(1'h0)
-  ) _779_ (
-    .CLK(\spi_slave.i_spi_clk ),
-    .D(\spi_slave.n355 [27]),
-    .EN(\spi_slave.n340 ),
-    .Q(\spi_slave.n355 [28]),
-    .SR(\spi_slave.i_ncs )
-  );
-  CC_DFF #(
-    .CLK_INV(1'h1),
-    .EN_INV(1'h0),
-    .INIT(1'hx),
-    .SR_INV(1'h0),
-    .SR_VAL(1'h0)
-  ) _780_ (
-    .CLK(\spi_slave.i_spi_clk ),
-    .D(\spi_slave.n355 [28]),
-    .EN(\spi_slave.n340 ),
-    .Q(\spi_slave.n355 [29]),
-    .SR(\spi_slave.i_ncs )
-  );
-  CC_DFF #(
-    .CLK_INV(1'h1),
-    .EN_INV(1'h0),
-    .INIT(1'hx),
-    .SR_INV(1'h0),
-    .SR_VAL(1'h0)
-  ) _781_ (
-    .CLK(\spi_slave.i_spi_clk ),
-    .D(\spi_slave.n355 [29]),
-    .EN(\spi_slave.n340 ),
-    .Q(\spi_slave.n355 [30]),
-    .SR(\spi_slave.i_ncs )
-  );
-  CC_DFF #(
-    .CLK_INV(1'h1),
-    .EN_INV(1'h0),
-    .INIT(1'hx),
-    .SR_INV(1'h0),
-    .SR_VAL(1'h0)
-  ) _782_ (
-    .CLK(\spi_slave.i_spi_clk ),
-    .D(\spi_slave.n355 [30]),
-    .EN(\spi_slave.n340 ),
-    .Q(\spi_slave.n352 ),
-    .SR(\spi_slave.i_ncs )
-  );
-  CC_DFF #(
-    .CLK_INV(1'h0),
-    .EN_INV(1'h0),
-    .INIT(1'hx),
-    .SR_INV(1'h0),
-    .SR_VAL(1'h0)
-  ) _783_ (
-    .CLK(\spi_slave.i_spi_clk ),
-    .D(\spi_slave.i_mosi ),
-    .EN(\spi_slave.n393 ),
-    .Q(\cfg_bram.addr_a [0]),
-    .SR(1'h0)
-  );
-  CC_DFF #(
-    .CLK_INV(1'h0),
-    .EN_INV(1'h0),
-    .INIT(1'hx),
-    .SR_INV(1'h0),
-    .SR_VAL(1'h0)
-  ) _784_ (
-    .CLK(\spi_slave.i_spi_clk ),
-    .D(\spi_slave.addr_shift [0]),
-    .EN(\spi_slave.n393 ),
-    .Q(\cfg_bram.addr_a [1]),
-    .SR(1'h0)
-  );
-  CC_DFF #(
-    .CLK_INV(1'h0),
-    .EN_INV(1'h0),
-    .INIT(1'hx),
-    .SR_INV(1'h0),
-    .SR_VAL(1'h0)
-  ) _785_ (
-    .CLK(\spi_slave.i_spi_clk ),
-    .D(\spi_slave.addr_shift [1]),
-    .EN(\spi_slave.n393 ),
-    .Q(\cfg_bram.addr_a [2]),
-    .SR(1'h0)
-  );
-  CC_DFF #(
-    .CLK_INV(1'h0),
-    .EN_INV(1'h0),
-    .INIT(1'hx),
-    .SR_INV(1'h0),
-    .SR_VAL(1'h0)
-  ) _786_ (
-    .CLK(\spi_slave.i_spi_clk ),
-    .D(\spi_slave.addr_shift [2]),
-    .EN(\spi_slave.n393 ),
-    .Q(\cfg_bram.addr_a [3]),
-    .SR(1'h0)
-  );
-  CC_DFF #(
-    .CLK_INV(1'h0),
-    .EN_INV(1'h0),
-    .INIT(1'hx),
-    .SR_INV(1'h0),
-    .SR_VAL(1'h0)
-  ) _787_ (
-    .CLK(\spi_slave.i_spi_clk ),
-    .D(\spi_slave.addr_shift [3]),
-    .EN(\spi_slave.n393 ),
-    .Q(\cfg_bram.addr_a [4]),
-    .SR(1'h0)
-  );
-  CC_DFF #(
-    .CLK_INV(1'h0),
-    .EN_INV(1'h0),
-    .INIT(1'hx),
-    .SR_INV(1'h0),
-    .SR_VAL(1'h0)
-  ) _788_ (
-    .CLK(\spi_slave.i_spi_clk ),
-    .D(\spi_slave.addr_shift [4]),
-    .EN(\spi_slave.n393 ),
-    .Q(\cfg_bram.addr_a [5]),
-    .SR(1'h0)
-  );
-  CC_DFF #(
-    .CLK_INV(1'h0),
-    .EN_INV(1'h0),
-    .INIT(1'hx),
-    .SR_INV(1'h0),
-    .SR_VAL(1'h0)
-  ) _789_ (
-    .CLK(\spi_slave.i_spi_clk ),
-    .D(\spi_slave.addr_shift [5]),
-    .EN(\spi_slave.n393 ),
-    .Q(\cfg_bram.addr_a [6]),
-    .SR(1'h0)
-  );
-  CC_DFF #(
-    .CLK_INV(1'h0),
-    .EN_INV(1'h0),
-    .INIT(1'hx),
-    .SR_INV(1'h0),
-    .SR_VAL(1'h1)
-  ) _790_ (
-    .CLK(\spi_slave.i_spi_clk ),
-    .D(1'h0),
-    .EN(\spi_slave.n296 ),
-    .Q(\spi_slave.n307 [0]),
-    .SR(\spi_slave.i_ncs )
-  );
-  CC_DFF #(
-    .CLK_INV(1'h0),
-    .EN_INV(1'h0),
-    .INIT(1'hx),
-    .SR_INV(1'h0),
-    .SR_VAL(1'h0)
-  ) _791_ (
-    .CLK(\spi_slave.i_spi_clk ),
-    .D(\spi_slave.n307 [0]),
-    .EN(\spi_slave.n296 ),
-    .Q(\spi_slave.n307 [1]),
-    .SR(\spi_slave.i_ncs )
-  );
-  CC_DFF #(
-    .CLK_INV(1'h0),
-    .EN_INV(1'h0),
-    .INIT(1'hx),
-    .SR_INV(1'h0),
-    .SR_VAL(1'h0)
-  ) _792_ (
-    .CLK(\spi_slave.i_spi_clk ),
-    .D(\spi_slave.n307 [1]),
-    .EN(\spi_slave.n296 ),
-    .Q(\spi_slave.n307 [2]),
-    .SR(\spi_slave.i_ncs )
-  );
-  CC_DFF #(
-    .CLK_INV(1'h0),
-    .EN_INV(1'h0),
-    .INIT(1'hx),
-    .SR_INV(1'h0),
-    .SR_VAL(1'h0)
-  ) _793_ (
-    .CLK(\spi_slave.i_spi_clk ),
-    .D(\spi_slave.n307 [2]),
-    .EN(\spi_slave.n296 ),
-    .Q(\spi_slave.n307 [3]),
-    .SR(\spi_slave.i_ncs )
-  );
-  CC_DFF #(
-    .CLK_INV(1'h0),
-    .EN_INV(1'h0),
-    .INIT(1'hx),
-    .SR_INV(1'h0),
-    .SR_VAL(1'h0)
-  ) _794_ (
-    .CLK(\spi_slave.i_spi_clk ),
-    .D(\spi_slave.n307 [3]),
-    .EN(\spi_slave.n296 ),
-    .Q(\spi_slave.n307 [4]),
-    .SR(\spi_slave.i_ncs )
-  );
-  CC_DFF #(
-    .CLK_INV(1'h0),
-    .EN_INV(1'h0),
-    .INIT(1'hx),
-    .SR_INV(1'h0),
-    .SR_VAL(1'h0)
-  ) _795_ (
-    .CLK(\spi_slave.i_spi_clk ),
-    .D(\spi_slave.n307 [4]),
-    .EN(\spi_slave.n296 ),
-    .Q(\spi_slave.n307 [5]),
-    .SR(\spi_slave.i_ncs )
-  );
-  CC_DFF #(
-    .CLK_INV(1'h0),
-    .EN_INV(1'h0),
-    .INIT(1'hx),
-    .SR_INV(1'h0),
-    .SR_VAL(1'h0)
-  ) _796_ (
-    .CLK(\spi_slave.i_spi_clk ),
-    .D(\spi_slave.n307 [5]),
-    .EN(\spi_slave.n296 ),
-    .Q(\spi_slave.n307 [6]),
-    .SR(\spi_slave.i_ncs )
-  );
-  CC_DFF #(
-    .CLK_INV(1'h0),
-    .EN_INV(1'h0),
-    .INIT(1'hx),
-    .SR_INV(1'h0),
-    .SR_VAL(1'h0)
-  ) _797_ (
-    .CLK(\spi_slave.i_spi_clk ),
-    .D(\spi_slave.n307 [6]),
-    .EN(\spi_slave.n296 ),
-    .Q(\spi_slave.n307 [7]),
-    .SR(\spi_slave.i_ncs )
-  );
-  CC_DFF #(
-    .CLK_INV(1'h0),
-    .EN_INV(1'h0),
-    .INIT(1'hx),
-    .SR_INV(1'h0),
-    .SR_VAL(1'h0)
-  ) _798_ (
-    .CLK(\spi_slave.i_spi_clk ),
-    .D(\spi_slave.n307 [7]),
-    .EN(\spi_slave.n296 ),
-    .Q(\spi_slave.n307 [8]),
-    .SR(\spi_slave.i_ncs )
-  );
-  CC_DFF #(
-    .CLK_INV(1'h0),
-    .EN_INV(1'h0),
-    .INIT(1'hx),
-    .SR_INV(1'h0),
-    .SR_VAL(1'h0)
-  ) _799_ (
-    .CLK(\spi_slave.i_spi_clk ),
-    .D(\spi_slave.n307 [8]),
-    .EN(\spi_slave.n296 ),
-    .Q(\spi_slave.n307 [9]),
-    .SR(\spi_slave.i_ncs )
-  );
-  CC_DFF #(
-    .CLK_INV(1'h0),
-    .EN_INV(1'h0),
-    .INIT(1'hx),
-    .SR_INV(1'h0),
-    .SR_VAL(1'h0)
-  ) _800_ (
-    .CLK(\spi_slave.i_spi_clk ),
-    .D(\spi_slave.n307 [9]),
-    .EN(\spi_slave.n296 ),
-    .Q(\spi_slave.n307 [10]),
-    .SR(\spi_slave.i_ncs )
-  );
-  CC_DFF #(
-    .CLK_INV(1'h0),
-    .EN_INV(1'h0),
-    .INIT(1'hx),
-    .SR_INV(1'h0),
-    .SR_VAL(1'h0)
-  ) _801_ (
-    .CLK(\spi_slave.i_spi_clk ),
-    .D(\spi_slave.n307 [10]),
-    .EN(\spi_slave.n296 ),
-    .Q(\spi_slave.n307 [11]),
-    .SR(\spi_slave.i_ncs )
-  );
-  CC_DFF #(
-    .CLK_INV(1'h0),
-    .EN_INV(1'h0),
-    .INIT(1'hx),
-    .SR_INV(1'h0),
-    .SR_VAL(1'h0)
-  ) _802_ (
-    .CLK(\spi_slave.i_spi_clk ),
-    .D(\spi_slave.n307 [11]),
-    .EN(\spi_slave.n296 ),
-    .Q(\spi_slave.n307 [12]),
-    .SR(\spi_slave.i_ncs )
-  );
-  CC_DFF #(
-    .CLK_INV(1'h0),
-    .EN_INV(1'h0),
-    .INIT(1'hx),
-    .SR_INV(1'h0),
-    .SR_VAL(1'h0)
-  ) _803_ (
-    .CLK(\spi_slave.i_spi_clk ),
-    .D(\spi_slave.n307 [12]),
-    .EN(\spi_slave.n296 ),
-    .Q(\spi_slave.n307 [13]),
-    .SR(\spi_slave.i_ncs )
-  );
-  CC_DFF #(
-    .CLK_INV(1'h0),
-    .EN_INV(1'h0),
-    .INIT(1'hx),
-    .SR_INV(1'h0),
-    .SR_VAL(1'h0)
-  ) _804_ (
-    .CLK(\spi_slave.i_spi_clk ),
-    .D(\spi_slave.n307 [13]),
-    .EN(\spi_slave.n296 ),
-    .Q(\spi_slave.n307 [14]),
-    .SR(\spi_slave.i_ncs )
-  );
-  CC_DFF #(
-    .CLK_INV(1'h0),
-    .EN_INV(1'h0),
-    .INIT(1'hx),
-    .SR_INV(1'h0),
-    .SR_VAL(1'h0)
-  ) _805_ (
-    .CLK(\spi_slave.i_spi_clk ),
-    .D(\spi_slave.n307 [14]),
-    .EN(\spi_slave.n296 ),
-    .Q(\spi_slave.n307 [15]),
-    .SR(\spi_slave.i_ncs )
-  );
-  CC_DFF #(
-    .CLK_INV(1'h0),
-    .EN_INV(1'h0),
-    .INIT(1'hx),
-    .SR_INV(1'h0),
-    .SR_VAL(1'h0)
-  ) _806_ (
-    .CLK(\spi_slave.i_spi_clk ),
-    .D(\spi_slave.n307 [15]),
-    .EN(\spi_slave.n296 ),
-    .Q(\spi_slave.n307 [16]),
-    .SR(\spi_slave.i_ncs )
-  );
-  CC_DFF #(
-    .CLK_INV(1'h0),
-    .EN_INV(1'h0),
-    .INIT(1'hx),
-    .SR_INV(1'h0),
-    .SR_VAL(1'h0)
-  ) _807_ (
-    .CLK(\spi_slave.i_spi_clk ),
-    .D(\spi_slave.n307 [16]),
-    .EN(\spi_slave.n296 ),
-    .Q(\spi_slave.n307 [17]),
-    .SR(\spi_slave.i_ncs )
-  );
-  CC_DFF #(
-    .CLK_INV(1'h0),
-    .EN_INV(1'h0),
-    .INIT(1'hx),
-    .SR_INV(1'h0),
-    .SR_VAL(1'h0)
-  ) _808_ (
-    .CLK(\spi_slave.i_spi_clk ),
-    .D(\spi_slave.n307 [17]),
-    .EN(\spi_slave.n296 ),
-    .Q(\spi_slave.n307 [18]),
-    .SR(\spi_slave.i_ncs )
-  );
-  CC_DFF #(
-    .CLK_INV(1'h0),
-    .EN_INV(1'h0),
-    .INIT(1'hx),
-    .SR_INV(1'h0),
-    .SR_VAL(1'h0)
-  ) _809_ (
-    .CLK(\spi_slave.i_spi_clk ),
-    .D(\spi_slave.n307 [18]),
-    .EN(\spi_slave.n296 ),
-    .Q(\spi_slave.n307 [19]),
-    .SR(\spi_slave.i_ncs )
-  );
-  CC_DFF #(
-    .CLK_INV(1'h0),
-    .EN_INV(1'h0),
-    .INIT(1'hx),
-    .SR_INV(1'h0),
-    .SR_VAL(1'h0)
-  ) _810_ (
-    .CLK(\spi_slave.i_spi_clk ),
-    .D(\spi_slave.n307 [19]),
-    .EN(\spi_slave.n296 ),
-    .Q(\spi_slave.n307 [20]),
-    .SR(\spi_slave.i_ncs )
-  );
-  CC_DFF #(
-    .CLK_INV(1'h0),
-    .EN_INV(1'h0),
-    .INIT(1'hx),
-    .SR_INV(1'h0),
-    .SR_VAL(1'h0)
-  ) _811_ (
-    .CLK(\spi_slave.i_spi_clk ),
-    .D(\spi_slave.n307 [20]),
-    .EN(\spi_slave.n296 ),
-    .Q(\spi_slave.n307 [21]),
-    .SR(\spi_slave.i_ncs )
-  );
-  CC_DFF #(
-    .CLK_INV(1'h0),
-    .EN_INV(1'h0),
-    .INIT(1'hx),
-    .SR_INV(1'h0),
-    .SR_VAL(1'h0)
-  ) _812_ (
-    .CLK(\spi_slave.i_spi_clk ),
-    .D(\spi_slave.n307 [21]),
-    .EN(\spi_slave.n296 ),
-    .Q(\spi_slave.n307 [22]),
-    .SR(\spi_slave.i_ncs )
-  );
-  CC_DFF #(
-    .CLK_INV(1'h0),
-    .EN_INV(1'h0),
-    .INIT(1'hx),
-    .SR_INV(1'h0),
-    .SR_VAL(1'h0)
-  ) _813_ (
-    .CLK(\spi_slave.i_spi_clk ),
-    .D(\spi_slave.n307 [22]),
-    .EN(\spi_slave.n296 ),
-    .Q(\spi_slave.n307 [23]),
-    .SR(\spi_slave.i_ncs )
-  );
-  CC_DFF #(
-    .CLK_INV(1'h0),
-    .EN_INV(1'h0),
-    .INIT(1'hx),
-    .SR_INV(1'h0),
-    .SR_VAL(1'h0)
-  ) _814_ (
-    .CLK(\spi_slave.i_spi_clk ),
-    .D(\spi_slave.n307 [23]),
-    .EN(\spi_slave.n296 ),
-    .Q(\spi_slave.n307 [24]),
-    .SR(\spi_slave.i_ncs )
-  );
-  CC_DFF #(
-    .CLK_INV(1'h0),
-    .EN_INV(1'h0),
-    .INIT(1'hx),
-    .SR_INV(1'h0),
-    .SR_VAL(1'h0)
-  ) _815_ (
-    .CLK(\spi_slave.i_spi_clk ),
-    .D(\spi_slave.n307 [24]),
-    .EN(\spi_slave.n296 ),
-    .Q(\spi_slave.n307 [25]),
-    .SR(\spi_slave.i_ncs )
-  );
-  CC_DFF #(
-    .CLK_INV(1'h0),
-    .EN_INV(1'h0),
-    .INIT(1'hx),
-    .SR_INV(1'h0),
-    .SR_VAL(1'h0)
-  ) _816_ (
-    .CLK(\spi_slave.i_spi_clk ),
-    .D(\spi_slave.n307 [25]),
-    .EN(\spi_slave.n296 ),
-    .Q(\spi_slave.n307 [26]),
-    .SR(\spi_slave.i_ncs )
-  );
-  CC_DFF #(
-    .CLK_INV(1'h0),
-    .EN_INV(1'h0),
-    .INIT(1'hx),
-    .SR_INV(1'h0),
-    .SR_VAL(1'h0)
-  ) _817_ (
-    .CLK(\spi_slave.i_spi_clk ),
-    .D(\spi_slave.n307 [26]),
-    .EN(\spi_slave.n296 ),
-    .Q(\spi_slave.n307 [27]),
-    .SR(\spi_slave.i_ncs )
-  );
-  CC_DFF #(
-    .CLK_INV(1'h0),
-    .EN_INV(1'h0),
-    .INIT(1'hx),
-    .SR_INV(1'h0),
-    .SR_VAL(1'h0)
-  ) _818_ (
-    .CLK(\spi_slave.i_spi_clk ),
-    .D(\spi_slave.n307 [27]),
-    .EN(\spi_slave.n296 ),
-    .Q(\spi_slave.n307 [28]),
-    .SR(\spi_slave.i_ncs )
-  );
-  CC_DFF #(
-    .CLK_INV(1'h0),
-    .EN_INV(1'h0),
-    .INIT(1'hx),
-    .SR_INV(1'h0),
-    .SR_VAL(1'h0)
-  ) _819_ (
-    .CLK(\spi_slave.i_spi_clk ),
-    .D(\spi_slave.n307 [28]),
-    .EN(\spi_slave.n296 ),
-    .Q(\spi_slave.n307 [29]),
-    .SR(\spi_slave.i_ncs )
-  );
-  CC_DFF #(
-    .CLK_INV(1'h0),
-    .EN_INV(1'h0),
-    .INIT(1'hx),
-    .SR_INV(1'h0),
-    .SR_VAL(1'h0)
-  ) _820_ (
-    .CLK(\spi_slave.i_spi_clk ),
-    .D(\spi_slave.n307 [29]),
-    .EN(\spi_slave.n296 ),
-    .Q(\spi_slave.n307 [30]),
-    .SR(\spi_slave.i_ncs )
-  );
-  CC_DFF #(
-    .CLK_INV(1'h0),
-    .EN_INV(1'h0),
-    .INIT(1'hx),
-    .SR_INV(1'h0),
-    .SR_VAL(1'h0)
-  ) _821_ (
-    .CLK(\spi_slave.i_spi_clk ),
-    .D(\spi_slave.n307 [30]),
-    .EN(\spi_slave.n296 ),
-    .Q(\spi_slave.n299 ),
-    .SR(\spi_slave.i_ncs )
-  );
-  CC_DFF #(
-    .CLK_INV(1'h1),
-    .EN_INV(1'h0),
-    .INIT(1'hx),
-    .SR_INV(1'h0),
-    .SR_VAL(1'h0)
-  ) _822_ (
-    .CLK(\spi_slave.i_spi_clk ),
-    .D(1'h1),
-    .EN(\spi_slave.n361 ),
-    .Q(\spi_slave.n413 ),
-    .SR(\spi_slave.i_ncs )
-  );
-  CC_DFF #(
-    .CLK_INV(1'h0),
-    .EN_INV(1'h0),
-    .INIT(1'hx),
-    .SR_INV(1'h0),
-    .SR_VAL(1'h0)
-  ) _823_ (
-    .CLK(\spi_slave.i_spi_clk ),
-    .D(\spi_slave.i_mosi ),
-    .EN(\spi_slave.n397 ),
-    .Q(\cfg_bram.di_a [0]),
-    .SR(1'h0)
-  );
-  CC_DFF #(
-    .CLK_INV(1'h0),
-    .EN_INV(1'h0),
-    .INIT(1'hx),
-    .SR_INV(1'h0),
-    .SR_VAL(1'h0)
-  ) _824_ (
-    .CLK(\spi_slave.i_spi_clk ),
-    .D(\spi_slave.n297 [0]),
-    .EN(\spi_slave.n397 ),
-    .Q(\cfg_bram.di_a [1]),
-    .SR(1'h0)
-  );
-  CC_DFF #(
-    .CLK_INV(1'h0),
-    .EN_INV(1'h0),
-    .INIT(1'hx),
-    .SR_INV(1'h0),
-    .SR_VAL(1'h0)
-  ) _825_ (
-    .CLK(\spi_slave.i_spi_clk ),
-    .D(\spi_slave.n297 [1]),
-    .EN(\spi_slave.n397 ),
-    .Q(\cfg_bram.di_a [2]),
-    .SR(1'h0)
-  );
-  CC_DFF #(
-    .CLK_INV(1'h0),
-    .EN_INV(1'h0),
-    .INIT(1'hx),
-    .SR_INV(1'h0),
-    .SR_VAL(1'h0)
-  ) _826_ (
-    .CLK(\spi_slave.i_spi_clk ),
-    .D(\spi_slave.n297 [2]),
-    .EN(\spi_slave.n397 ),
-    .Q(\cfg_bram.di_a [3]),
-    .SR(1'h0)
-  );
-  CC_DFF #(
-    .CLK_INV(1'h0),
-    .EN_INV(1'h0),
-    .INIT(1'hx),
-    .SR_INV(1'h0),
-    .SR_VAL(1'h0)
-  ) _827_ (
-    .CLK(\spi_slave.i_spi_clk ),
-    .D(\spi_slave.n297 [3]),
-    .EN(\spi_slave.n397 ),
-    .Q(\cfg_bram.di_a [4]),
-    .SR(1'h0)
-  );
-  CC_DFF #(
-    .CLK_INV(1'h0),
-    .EN_INV(1'h0),
-    .INIT(1'hx),
-    .SR_INV(1'h0),
-    .SR_VAL(1'h0)
-  ) _828_ (
-    .CLK(\spi_slave.i_spi_clk ),
-    .D(\spi_slave.n297 [4]),
-    .EN(\spi_slave.n397 ),
-    .Q(\cfg_bram.di_a [5]),
-    .SR(1'h0)
-  );
-  CC_DFF #(
-    .CLK_INV(1'h0),
-    .EN_INV(1'h0),
-    .INIT(1'hx),
-    .SR_INV(1'h0),
-    .SR_VAL(1'h0)
-  ) _829_ (
-    .CLK(\spi_slave.i_spi_clk ),
-    .D(\spi_slave.n297 [5]),
-    .EN(\spi_slave.n397 ),
-    .Q(\cfg_bram.di_a [6]),
-    .SR(1'h0)
-  );
-  CC_DFF #(
-    .CLK_INV(1'h0),
-    .EN_INV(1'h0),
-    .INIT(1'hx),
-    .SR_INV(1'h0),
-    .SR_VAL(1'h0)
-  ) _830_ (
-    .CLK(\spi_slave.i_spi_clk ),
-    .D(\spi_slave.n297 [6]),
-    .EN(\spi_slave.n397 ),
-    .Q(\cfg_bram.di_a [7]),
-    .SR(1'h0)
-  );
-  CC_DFF #(
-    .CLK_INV(1'h0),
-    .EN_INV(1'h0),
-    .INIT(1'hx),
-    .SR_INV(1'h0),
-    .SR_VAL(1'h0)
-  ) _831_ (
-    .CLK(\spi_slave.i_spi_clk ),
-    .D(\spi_slave.n297 [7]),
-    .EN(\spi_slave.n397 ),
-    .Q(\cfg_bram.di_a [8]),
-    .SR(1'h0)
-  );
-  CC_DFF #(
-    .CLK_INV(1'h0),
-    .EN_INV(1'h0),
-    .INIT(1'hx),
-    .SR_INV(1'h0),
-    .SR_VAL(1'h0)
-  ) _832_ (
-    .CLK(\spi_slave.i_spi_clk ),
-    .D(\spi_slave.n297 [8]),
-    .EN(\spi_slave.n397 ),
-    .Q(\cfg_bram.di_a [9]),
-    .SR(1'h0)
-  );
-  CC_DFF #(
-    .CLK_INV(1'h0),
-    .EN_INV(1'h0),
-    .INIT(1'hx),
-    .SR_INV(1'h0),
-    .SR_VAL(1'h0)
-  ) _833_ (
-    .CLK(\spi_slave.i_spi_clk ),
-    .D(\spi_slave.n297 [9]),
-    .EN(\spi_slave.n397 ),
-    .Q(\cfg_bram.di_a [10]),
-    .SR(1'h0)
-  );
-  CC_DFF #(
-    .CLK_INV(1'h0),
-    .EN_INV(1'h0),
-    .INIT(1'hx),
-    .SR_INV(1'h0),
-    .SR_VAL(1'h0)
-  ) _834_ (
-    .CLK(\spi_slave.i_spi_clk ),
-    .D(\spi_slave.n297 [10]),
-    .EN(\spi_slave.n397 ),
-    .Q(\cfg_bram.di_a [11]),
-    .SR(1'h0)
-  );
-  CC_DFF #(
-    .CLK_INV(1'h0),
-    .EN_INV(1'h0),
-    .INIT(1'hx),
-    .SR_INV(1'h0),
-    .SR_VAL(1'h0)
-  ) _835_ (
-    .CLK(\spi_slave.i_spi_clk ),
-    .D(\spi_slave.n297 [11]),
-    .EN(\spi_slave.n397 ),
-    .Q(\cfg_bram.di_a [12]),
-    .SR(1'h0)
-  );
-  CC_DFF #(
-    .CLK_INV(1'h0),
-    .EN_INV(1'h0),
-    .INIT(1'hx),
-    .SR_INV(1'h0),
-    .SR_VAL(1'h0)
-  ) _836_ (
-    .CLK(\spi_slave.i_spi_clk ),
-    .D(\spi_slave.n297 [12]),
-    .EN(\spi_slave.n397 ),
-    .Q(\cfg_bram.di_a [13]),
-    .SR(1'h0)
-  );
-  CC_DFF #(
-    .CLK_INV(1'h0),
-    .EN_INV(1'h0),
-    .INIT(1'hx),
-    .SR_INV(1'h0),
-    .SR_VAL(1'h0)
-  ) _837_ (
-    .CLK(\spi_slave.i_spi_clk ),
-    .D(\spi_slave.n297 [13]),
-    .EN(\spi_slave.n397 ),
-    .Q(\cfg_bram.di_a [14]),
-    .SR(1'h0)
-  );
-  CC_DFF #(
-    .CLK_INV(1'h0),
-    .EN_INV(1'h0),
-    .INIT(1'hx),
-    .SR_INV(1'h0),
-    .SR_VAL(1'h0)
-  ) _838_ (
-    .CLK(\spi_slave.i_spi_clk ),
-    .D(\spi_slave.n297 [14]),
-    .EN(\spi_slave.n397 ),
-    .Q(\cfg_bram.di_a [15]),
-    .SR(1'h0)
-  );
-  CC_DFF #(
-    .CLK_INV(1'h0),
-    .EN_INV(1'h0),
-    .INIT(1'hx),
-    .SR_INV(1'h0),
-    .SR_VAL(1'h0)
-  ) _839_ (
-    .CLK(\spi_slave.i_spi_clk ),
-    .D(\spi_slave.n297 [15]),
-    .EN(\spi_slave.n397 ),
-    .Q(\cfg_bram.di_a [16]),
-    .SR(1'h0)
-  );
-  CC_DFF #(
-    .CLK_INV(1'h0),
-    .EN_INV(1'h0),
-    .INIT(1'hx),
-    .SR_INV(1'h0),
-    .SR_VAL(1'h0)
-  ) _840_ (
-    .CLK(\spi_slave.i_spi_clk ),
-    .D(\spi_slave.n297 [16]),
-    .EN(\spi_slave.n397 ),
-    .Q(\cfg_bram.di_a [17]),
-    .SR(1'h0)
-  );
-  CC_DFF #(
-    .CLK_INV(1'h0),
-    .EN_INV(1'h0),
-    .INIT(1'hx),
-    .SR_INV(1'h0),
-    .SR_VAL(1'h0)
-  ) _841_ (
-    .CLK(\spi_slave.i_spi_clk ),
-    .D(\spi_slave.n297 [17]),
-    .EN(\spi_slave.n397 ),
-    .Q(\cfg_bram.di_a [18]),
-    .SR(1'h0)
-  );
-  CC_DFF #(
-    .CLK_INV(1'h0),
-    .EN_INV(1'h0),
-    .INIT(1'hx),
-    .SR_INV(1'h0),
-    .SR_VAL(1'h0)
-  ) _842_ (
-    .CLK(\spi_slave.i_spi_clk ),
-    .D(\spi_slave.n297 [18]),
-    .EN(\spi_slave.n397 ),
-    .Q(\cfg_bram.di_a [19]),
-    .SR(1'h0)
-  );
-  CC_DFF #(
-    .CLK_INV(1'h0),
-    .EN_INV(1'h0),
-    .INIT(1'hx),
-    .SR_INV(1'h0),
-    .SR_VAL(1'h0)
-  ) _843_ (
-    .CLK(\spi_slave.i_spi_clk ),
-    .D(\spi_slave.n297 [19]),
-    .EN(\spi_slave.n397 ),
-    .Q(\cfg_bram.di_a [20]),
-    .SR(1'h0)
-  );
-  CC_DFF #(
-    .CLK_INV(1'h0),
-    .EN_INV(1'h0),
-    .INIT(1'hx),
-    .SR_INV(1'h0),
-    .SR_VAL(1'h0)
-  ) _844_ (
-    .CLK(\spi_slave.i_spi_clk ),
-    .D(\spi_slave.n297 [20]),
-    .EN(\spi_slave.n397 ),
-    .Q(\cfg_bram.di_a [21]),
-    .SR(1'h0)
-  );
-  CC_DFF #(
-    .CLK_INV(1'h0),
-    .EN_INV(1'h0),
-    .INIT(1'hx),
-    .SR_INV(1'h0),
-    .SR_VAL(1'h0)
-  ) _845_ (
-    .CLK(\spi_slave.i_spi_clk ),
-    .D(\spi_slave.n297 [21]),
-    .EN(\spi_slave.n397 ),
-    .Q(\cfg_bram.di_a [22]),
-    .SR(1'h0)
-  );
-  CC_DFF #(
-    .CLK_INV(1'h0),
-    .EN_INV(1'h0),
-    .INIT(1'hx),
-    .SR_INV(1'h0),
-    .SR_VAL(1'h0)
-  ) _846_ (
-    .CLK(\spi_slave.i_spi_clk ),
-    .D(\spi_slave.n297 [22]),
-    .EN(\spi_slave.n397 ),
-    .Q(\cfg_bram.di_a [23]),
-    .SR(1'h0)
-  );
-  CC_DFF #(
-    .CLK_INV(1'h0),
-    .EN_INV(1'h0),
-    .INIT(1'hx),
-    .SR_INV(1'h0),
-    .SR_VAL(1'h0)
-  ) _847_ (
-    .CLK(\spi_slave.i_spi_clk ),
-    .D(\spi_slave.n297 [23]),
-    .EN(\spi_slave.n397 ),
-    .Q(\cfg_bram.di_a [24]),
-    .SR(1'h0)
-  );
-  CC_DFF #(
-    .CLK_INV(1'h0),
-    .EN_INV(1'h0),
-    .INIT(1'hx),
-    .SR_INV(1'h0),
-    .SR_VAL(1'h0)
-  ) _848_ (
-    .CLK(\spi_slave.i_spi_clk ),
-    .D(\spi_slave.n297 [24]),
-    .EN(\spi_slave.n397 ),
-    .Q(\cfg_bram.di_a [25]),
-    .SR(1'h0)
-  );
-  CC_DFF #(
-    .CLK_INV(1'h0),
-    .EN_INV(1'h0),
-    .INIT(1'hx),
-    .SR_INV(1'h0),
-    .SR_VAL(1'h0)
-  ) _849_ (
-    .CLK(\spi_slave.i_spi_clk ),
-    .D(\spi_slave.n297 [25]),
-    .EN(\spi_slave.n397 ),
-    .Q(\cfg_bram.di_a [26]),
-    .SR(1'h0)
-  );
-  CC_DFF #(
-    .CLK_INV(1'h0),
-    .EN_INV(1'h0),
-    .INIT(1'hx),
-    .SR_INV(1'h0),
-    .SR_VAL(1'h0)
-  ) _850_ (
-    .CLK(\spi_slave.i_spi_clk ),
-    .D(\spi_slave.n297 [26]),
-    .EN(\spi_slave.n397 ),
-    .Q(\cfg_bram.di_a [27]),
-    .SR(1'h0)
-  );
-  CC_DFF #(
-    .CLK_INV(1'h0),
-    .EN_INV(1'h0),
-    .INIT(1'hx),
-    .SR_INV(1'h0),
-    .SR_VAL(1'h0)
-  ) _851_ (
-    .CLK(\spi_slave.i_spi_clk ),
-    .D(\spi_slave.n297 [27]),
-    .EN(\spi_slave.n397 ),
-    .Q(\cfg_bram.di_a [28]),
-    .SR(1'h0)
-  );
-  CC_DFF #(
-    .CLK_INV(1'h0),
-    .EN_INV(1'h0),
-    .INIT(1'hx),
-    .SR_INV(1'h0),
-    .SR_VAL(1'h0)
-  ) _852_ (
-    .CLK(\spi_slave.i_spi_clk ),
-    .D(\spi_slave.n297 [28]),
-    .EN(\spi_slave.n397 ),
-    .Q(\cfg_bram.di_a [29]),
-    .SR(1'h0)
-  );
-  CC_DFF #(
-    .CLK_INV(1'h0),
-    .EN_INV(1'h0),
-    .INIT(1'hx),
-    .SR_INV(1'h0),
-    .SR_VAL(1'h0)
-  ) _853_ (
-    .CLK(\spi_slave.i_spi_clk ),
-    .D(\spi_slave.n297 [29]),
-    .EN(\spi_slave.n397 ),
-    .Q(\cfg_bram.di_a [30]),
-    .SR(1'h0)
-  );
-  CC_DFF #(
-    .CLK_INV(1'h0),
-    .EN_INV(1'h0),
-    .INIT(1'hx),
-    .SR_INV(1'h0),
-    .SR_VAL(1'h0)
-  ) _854_ (
-    .CLK(\spi_slave.i_spi_clk ),
-    .D(\spi_slave.n297 [30]),
-    .EN(\spi_slave.n397 ),
-    .Q(\cfg_bram.di_a [31]),
-    .SR(1'h0)
-  );
-  CC_DFF #(
-    .CLK_INV(1'h0),
-    .EN_INV(1'h0),
-    .INIT(1'hx),
-    .SR_INV(1'h0),
-    .SR_VAL(1'h1)
-  ) _855_ (
-    .CLK(\spi_slave.i_spi_clk ),
-    .D(1'h0),
-    .EN(\spi_slave.n237 ),
-    .Q(\spi_slave.n238 ),
-    .SR(\spi_slave.i_ncs )
-  );
-  CC_DFF #(
-    .CLK_INV(1'h0),
-    .EN_INV(1'h0),
-    .INIT(1'hx),
-    .SR_INV(1'h0),
-    .SR_VAL(1'h0)
-  ) _856_ (
-    .CLK(\spi_slave.i_spi_clk ),
-    .D(\spi_slave.n238 ),
-    .EN(\spi_slave.n237 ),
-    .Q(\spi_slave.addr_count [1]),
-    .SR(\spi_slave.i_ncs )
-  );
-  CC_DFF #(
-    .CLK_INV(1'h0),
-    .EN_INV(1'h0),
-    .INIT(1'hx),
-    .SR_INV(1'h0),
-    .SR_VAL(1'h0)
-  ) _857_ (
-    .CLK(\spi_slave.i_spi_clk ),
-    .D(\spi_slave.addr_count [1]),
-    .EN(\spi_slave.n237 ),
-    .Q(\spi_slave.addr_count [2]),
-    .SR(\spi_slave.i_ncs )
-  );
-  CC_DFF #(
-    .CLK_INV(1'h0),
-    .EN_INV(1'h0),
-    .INIT(1'hx),
-    .SR_INV(1'h0),
-    .SR_VAL(1'h0)
-  ) _858_ (
-    .CLK(\spi_slave.i_spi_clk ),
-    .D(\spi_slave.addr_count [2]),
-    .EN(\spi_slave.n237 ),
-    .Q(\spi_slave.addr_count [3]),
-    .SR(\spi_slave.i_ncs )
-  );
-  CC_DFF #(
-    .CLK_INV(1'h0),
-    .EN_INV(1'h0),
-    .INIT(1'hx),
-    .SR_INV(1'h0),
-    .SR_VAL(1'h0)
-  ) _859_ (
-    .CLK(\spi_slave.i_spi_clk ),
-    .D(\spi_slave.addr_count [3]),
-    .EN(\spi_slave.n237 ),
-    .Q(\spi_slave.addr_count [4]),
-    .SR(\spi_slave.i_ncs )
-  );
-  CC_DFF #(
-    .CLK_INV(1'h0),
-    .EN_INV(1'h0),
-    .INIT(1'hx),
-    .SR_INV(1'h0),
-    .SR_VAL(1'h0)
-  ) _860_ (
-    .CLK(\spi_slave.i_spi_clk ),
-    .D(\spi_slave.addr_count [4]),
-    .EN(\spi_slave.n237 ),
-    .Q(\spi_slave.addr_count [5]),
-    .SR(\spi_slave.i_ncs )
-  );
-  CC_DFF #(
-    .CLK_INV(1'h0),
-    .EN_INV(1'h0),
-    .INIT(1'hx),
-    .SR_INV(1'h0),
-    .SR_VAL(1'h0)
-  ) _861_ (
-    .CLK(\spi_slave.i_spi_clk ),
-    .D(\spi_slave.addr_count [5]),
-    .EN(\spi_slave.n237 ),
-    .Q(\spi_slave.addr_count [6]),
-    .SR(\spi_slave.i_ncs )
-  );
-  CC_DFF #(
-    .CLK_INV(1'h0),
-    .EN_INV(1'h0),
-    .INIT(1'hx),
-    .SR_INV(1'h0),
-    .SR_VAL(1'h0)
-  ) _862_ (
-    .CLK(\spi_slave.i_spi_clk ),
-    .D(\spi_slave.addr_count [6]),
-    .EN(\spi_slave.n237 ),
-    .Q(\spi_slave.n243 ),
-    .SR(\spi_slave.i_ncs )
-  );
-  CC_DFF #(
-    .CLK_INV(1'h0),
-    .EN_INV(1'h0),
-    .INIT(1'h0),
-    .SR_INV(1'h0),
-    .SR_VAL(1'h0)
-  ) _863_ (
-    .CLK(\spi_slave.i_spi_clk ),
-    .D(\spi_slave.n246 ),
-    .EN(\spi_slave.n426 ),
-    .Q(\spi_slave.addr_valid_tgl ),
-    .SR(1'h0)
-  );
-  CC_DFF #(
-    .CLK_INV(1'h0),
-    .EN_INV(1'h0),
-    .INIT(1'h0),
-    .SR_INV(1'h0),
-    .SR_VAL(1'h0)
-  ) _864_ (
-    .CLK(\spi_slave.i_spi_clk ),
-    .D(\spi_slave.n302 ),
-    .EN(\spi_slave.n397 ),
-    .Q(\spi_slave.n421 ),
-    .SR(1'h0)
-  );
-  CC_DFF #(
-    .CLK_INV(1'h1),
-    .EN_INV(1'h0),
-    .INIT(1'hx),
-    .SR_INV(1'h0),
-    .SR_VAL(1'h0)
-  ) _865_ (
-    .CLK(\spi_slave.i_spi_clk ),
-    .D(_024_),
-    .EN(\spi_slave.n376 ),
-    .Q(\spi_slave.n347 [1]),
-    .SR(1'h0)
-  );
-  CC_DFF #(
-    .CLK_INV(1'h1),
-    .EN_INV(1'h0),
-    .INIT(1'hx),
-    .SR_INV(1'h0),
-    .SR_VAL(1'h0)
-  ) _866_ (
-    .CLK(\spi_slave.i_spi_clk ),
-    .D(\spi_slave.n351 [2]),
-    .EN(\spi_slave.n376 ),
-    .Q(\spi_slave.n347 [2]),
-    .SR(1'h0)
-  );
-  CC_DFF #(
-    .CLK_INV(1'h1),
-    .EN_INV(1'h0),
-    .INIT(1'hx),
-    .SR_INV(1'h0),
-    .SR_VAL(1'h0)
-  ) _867_ (
-    .CLK(\spi_slave.i_spi_clk ),
-    .D(\spi_slave.n351 [3]),
-    .EN(\spi_slave.n376 ),
-    .Q(\spi_slave.n347 [3]),
-    .SR(1'h0)
-  );
-  CC_DFF #(
-    .CLK_INV(1'h1),
-    .EN_INV(1'h0),
-    .INIT(1'hx),
-    .SR_INV(1'h0),
-    .SR_VAL(1'h0)
-  ) _868_ (
-    .CLK(\spi_slave.i_spi_clk ),
-    .D(\spi_slave.n351 [4]),
-    .EN(\spi_slave.n376 ),
-    .Q(\spi_slave.n347 [4]),
-    .SR(1'h0)
-  );
-  CC_DFF #(
-    .CLK_INV(1'h1),
-    .EN_INV(1'h0),
-    .INIT(1'hx),
-    .SR_INV(1'h0),
-    .SR_VAL(1'h0)
-  ) _869_ (
-    .CLK(\spi_slave.i_spi_clk ),
-    .D(\spi_slave.n351 [5]),
-    .EN(\spi_slave.n376 ),
-    .Q(\spi_slave.n347 [5]),
-    .SR(1'h0)
-  );
-  CC_DFF #(
-    .CLK_INV(1'h1),
-    .EN_INV(1'h0),
-    .INIT(1'hx),
-    .SR_INV(1'h0),
-    .SR_VAL(1'h0)
-  ) _870_ (
-    .CLK(\spi_slave.i_spi_clk ),
-    .D(\spi_slave.n351 [6]),
-    .EN(\spi_slave.n376 ),
-    .Q(\spi_slave.n347 [6]),
-    .SR(1'h0)
-  );
-  CC_DFF #(
-    .CLK_INV(1'h1),
-    .EN_INV(1'h0),
-    .INIT(1'hx),
-    .SR_INV(1'h0),
-    .SR_VAL(1'h0)
-  ) _871_ (
-    .CLK(\spi_slave.i_spi_clk ),
-    .D(\spi_slave.n351 [7]),
-    .EN(\spi_slave.n376 ),
-    .Q(\spi_slave.n347 [7]),
-    .SR(1'h0)
-  );
-  CC_DFF #(
-    .CLK_INV(1'h1),
-    .EN_INV(1'h0),
-    .INIT(1'hx),
-    .SR_INV(1'h0),
-    .SR_VAL(1'h0)
-  ) _872_ (
-    .CLK(\spi_slave.i_spi_clk ),
-    .D(\spi_slave.n351 [8]),
-    .EN(\spi_slave.n376 ),
-    .Q(\spi_slave.n347 [8]),
-    .SR(1'h0)
-  );
-  CC_DFF #(
-    .CLK_INV(1'h1),
-    .EN_INV(1'h0),
-    .INIT(1'hx),
-    .SR_INV(1'h0),
-    .SR_VAL(1'h0)
-  ) _873_ (
-    .CLK(\spi_slave.i_spi_clk ),
-    .D(\spi_slave.n351 [9]),
-    .EN(\spi_slave.n376 ),
-    .Q(\spi_slave.n347 [9]),
-    .SR(1'h0)
-  );
-  CC_DFF #(
-    .CLK_INV(1'h1),
-    .EN_INV(1'h0),
-    .INIT(1'hx),
-    .SR_INV(1'h0),
-    .SR_VAL(1'h0)
-  ) _874_ (
-    .CLK(\spi_slave.i_spi_clk ),
-    .D(\spi_slave.n351 [10]),
-    .EN(\spi_slave.n376 ),
-    .Q(\spi_slave.n347 [10]),
-    .SR(1'h0)
-  );
-  CC_DFF #(
-    .CLK_INV(1'h1),
-    .EN_INV(1'h0),
-    .INIT(1'hx),
-    .SR_INV(1'h0),
-    .SR_VAL(1'h0)
-  ) _875_ (
-    .CLK(\spi_slave.i_spi_clk ),
-    .D(\spi_slave.n351 [11]),
-    .EN(\spi_slave.n376 ),
-    .Q(\spi_slave.n347 [11]),
-    .SR(1'h0)
-  );
-  CC_DFF #(
-    .CLK_INV(1'h1),
-    .EN_INV(1'h0),
-    .INIT(1'hx),
-    .SR_INV(1'h0),
-    .SR_VAL(1'h0)
-  ) _876_ (
-    .CLK(\spi_slave.i_spi_clk ),
-    .D(\spi_slave.n351 [12]),
-    .EN(\spi_slave.n376 ),
-    .Q(\spi_slave.n347 [12]),
-    .SR(1'h0)
-  );
-  CC_DFF #(
-    .CLK_INV(1'h1),
-    .EN_INV(1'h0),
-    .INIT(1'hx),
-    .SR_INV(1'h0),
-    .SR_VAL(1'h0)
-  ) _877_ (
-    .CLK(\spi_slave.i_spi_clk ),
-    .D(\spi_slave.n351 [13]),
-    .EN(\spi_slave.n376 ),
-    .Q(\spi_slave.n347 [13]),
-    .SR(1'h0)
-  );
-  CC_DFF #(
-    .CLK_INV(1'h1),
-    .EN_INV(1'h0),
-    .INIT(1'hx),
-    .SR_INV(1'h0),
-    .SR_VAL(1'h0)
-  ) _878_ (
-    .CLK(\spi_slave.i_spi_clk ),
-    .D(\spi_slave.n351 [14]),
-    .EN(\spi_slave.n376 ),
-    .Q(\spi_slave.n347 [14]),
-    .SR(1'h0)
-  );
-  CC_DFF #(
-    .CLK_INV(1'h1),
-    .EN_INV(1'h0),
-    .INIT(1'hx),
-    .SR_INV(1'h0),
-    .SR_VAL(1'h0)
-  ) _879_ (
-    .CLK(\spi_slave.i_spi_clk ),
-    .D(\spi_slave.n351 [15]),
-    .EN(\spi_slave.n376 ),
-    .Q(\spi_slave.n347 [15]),
-    .SR(1'h0)
-  );
-  CC_DFF #(
-    .CLK_INV(1'h1),
-    .EN_INV(1'h0),
-    .INIT(1'hx),
-    .SR_INV(1'h0),
-    .SR_VAL(1'h0)
-  ) _880_ (
-    .CLK(\spi_slave.i_spi_clk ),
-    .D(\spi_slave.n351 [16]),
-    .EN(\spi_slave.n376 ),
-    .Q(\spi_slave.n347 [16]),
-    .SR(1'h0)
-  );
-  CC_DFF #(
-    .CLK_INV(1'h1),
-    .EN_INV(1'h0),
-    .INIT(1'hx),
-    .SR_INV(1'h0),
-    .SR_VAL(1'h0)
-  ) _881_ (
-    .CLK(\spi_slave.i_spi_clk ),
-    .D(\spi_slave.n351 [17]),
-    .EN(\spi_slave.n376 ),
-    .Q(\spi_slave.n347 [17]),
-    .SR(1'h0)
-  );
-  CC_DFF #(
-    .CLK_INV(1'h1),
-    .EN_INV(1'h0),
-    .INIT(1'hx),
-    .SR_INV(1'h0),
-    .SR_VAL(1'h0)
-  ) _882_ (
-    .CLK(\spi_slave.i_spi_clk ),
-    .D(\spi_slave.n351 [18]),
-    .EN(\spi_slave.n376 ),
-    .Q(\spi_slave.n347 [18]),
-    .SR(1'h0)
-  );
-  CC_DFF #(
-    .CLK_INV(1'h1),
-    .EN_INV(1'h0),
-    .INIT(1'hx),
-    .SR_INV(1'h0),
-    .SR_VAL(1'h0)
-  ) _883_ (
-    .CLK(\spi_slave.i_spi_clk ),
-    .D(\spi_slave.n351 [19]),
-    .EN(\spi_slave.n376 ),
-    .Q(\spi_slave.n347 [19]),
-    .SR(1'h0)
-  );
-  CC_DFF #(
-    .CLK_INV(1'h1),
-    .EN_INV(1'h0),
-    .INIT(1'hx),
-    .SR_INV(1'h0),
-    .SR_VAL(1'h0)
-  ) _884_ (
-    .CLK(\spi_slave.i_spi_clk ),
-    .D(\spi_slave.n351 [20]),
-    .EN(\spi_slave.n376 ),
-    .Q(\spi_slave.n347 [20]),
-    .SR(1'h0)
-  );
-  CC_DFF #(
-    .CLK_INV(1'h1),
-    .EN_INV(1'h0),
-    .INIT(1'hx),
-    .SR_INV(1'h0),
-    .SR_VAL(1'h0)
-  ) _885_ (
-    .CLK(\spi_slave.i_spi_clk ),
-    .D(\spi_slave.n351 [21]),
-    .EN(\spi_slave.n376 ),
-    .Q(\spi_slave.n347 [21]),
-    .SR(1'h0)
-  );
-  CC_DFF #(
-    .CLK_INV(1'h1),
-    .EN_INV(1'h0),
-    .INIT(1'hx),
-    .SR_INV(1'h0),
-    .SR_VAL(1'h0)
-  ) _886_ (
-    .CLK(\spi_slave.i_spi_clk ),
-    .D(\spi_slave.n351 [22]),
-    .EN(\spi_slave.n376 ),
-    .Q(\spi_slave.n347 [22]),
-    .SR(1'h0)
-  );
-  CC_DFF #(
-    .CLK_INV(1'h1),
-    .EN_INV(1'h0),
-    .INIT(1'hx),
-    .SR_INV(1'h0),
-    .SR_VAL(1'h0)
-  ) _887_ (
-    .CLK(\spi_slave.i_spi_clk ),
-    .D(\spi_slave.n351 [23]),
-    .EN(\spi_slave.n376 ),
-    .Q(\spi_slave.n347 [23]),
-    .SR(1'h0)
-  );
-  CC_DFF #(
-    .CLK_INV(1'h1),
-    .EN_INV(1'h0),
-    .INIT(1'hx),
-    .SR_INV(1'h0),
-    .SR_VAL(1'h0)
-  ) _888_ (
-    .CLK(\spi_slave.i_spi_clk ),
-    .D(\spi_slave.n351 [24]),
-    .EN(\spi_slave.n376 ),
-    .Q(\spi_slave.n347 [24]),
-    .SR(1'h0)
-  );
-  CC_DFF #(
-    .CLK_INV(1'h1),
-    .EN_INV(1'h0),
-    .INIT(1'hx),
-    .SR_INV(1'h0),
-    .SR_VAL(1'h0)
-  ) _889_ (
-    .CLK(\spi_slave.i_spi_clk ),
-    .D(\spi_slave.n351 [25]),
-    .EN(\spi_slave.n376 ),
-    .Q(\spi_slave.n347 [25]),
-    .SR(1'h0)
-  );
-  CC_DFF #(
-    .CLK_INV(1'h1),
-    .EN_INV(1'h0),
-    .INIT(1'hx),
-    .SR_INV(1'h0),
-    .SR_VAL(1'h0)
-  ) _890_ (
-    .CLK(\spi_slave.i_spi_clk ),
-    .D(\spi_slave.n351 [26]),
-    .EN(\spi_slave.n376 ),
-    .Q(\spi_slave.n347 [26]),
-    .SR(1'h0)
-  );
-  CC_DFF #(
-    .CLK_INV(1'h1),
-    .EN_INV(1'h0),
-    .INIT(1'hx),
-    .SR_INV(1'h0),
-    .SR_VAL(1'h0)
-  ) _891_ (
-    .CLK(\spi_slave.i_spi_clk ),
-    .D(\spi_slave.n351 [27]),
-    .EN(\spi_slave.n376 ),
-    .Q(\spi_slave.n347 [27]),
-    .SR(1'h0)
-  );
-  CC_DFF #(
-    .CLK_INV(1'h1),
-    .EN_INV(1'h0),
-    .INIT(1'hx),
-    .SR_INV(1'h0),
-    .SR_VAL(1'h0)
-  ) _892_ (
-    .CLK(\spi_slave.i_spi_clk ),
-    .D(\spi_slave.n351 [28]),
-    .EN(\spi_slave.n376 ),
-    .Q(\spi_slave.n347 [28]),
-    .SR(1'h0)
-  );
-  CC_DFF #(
-    .CLK_INV(1'h1),
-    .EN_INV(1'h0),
-    .INIT(1'hx),
-    .SR_INV(1'h0),
-    .SR_VAL(1'h0)
-  ) _893_ (
-    .CLK(\spi_slave.i_spi_clk ),
-    .D(\spi_slave.n351 [29]),
-    .EN(\spi_slave.n376 ),
-    .Q(\spi_slave.n347 [29]),
-    .SR(1'h0)
-  );
-  CC_DFF #(
-    .CLK_INV(1'h1),
-    .EN_INV(1'h0),
-    .INIT(1'hx),
-    .SR_INV(1'h0),
-    .SR_VAL(1'h0)
-  ) _894_ (
-    .CLK(\spi_slave.i_spi_clk ),
-    .D(\spi_slave.n351 [30]),
-    .EN(\spi_slave.n376 ),
-    .Q(\spi_slave.n347 [30]),
-    .SR(1'h0)
-  );
-  CC_DFF #(
-    .CLK_INV(1'h1),
-    .EN_INV(1'h0),
-    .INIT(1'hx),
-    .SR_INV(1'h0),
-    .SR_VAL(1'h0)
-  ) _895_ (
-    .CLK(\spi_slave.i_spi_clk ),
-    .D(\spi_slave.n351 [31]),
-    .EN(\spi_slave.n376 ),
-    .Q(\spi_slave.n346 ),
-    .SR(1'h0)
-  );
-  CC_DFF #(
-    .CLK_INV(1'h0),
-    .EN_INV(1'h0),
-    .INIT(1'h0),
-    .SR_INV(1'h0),
-    .SR_VAL(1'h0)
-  ) _896_ (
+  ) _1118_ (
     .CLK(\cfg_bram.clk_a ),
-    .D(\spi_slave.addr_valid_sync ),
+    .D(\spi_slave.n250 ),
     .EN(1'h1),
-    .Q(\spi_slave.addr_valid_prev ),
+    .Q(\cfg_bram.en_a ),
     .SR(1'h0)
   );
   CC_DFF #(
@@ -9989,11 +12281,11 @@ module spi_slave_top(clk_10_MHz, spi_clk, spi_mosi, spi_ncs, spi_miso, dac_out);
     .INIT(1'h0),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _897_ (
+  ) _1119_ (
     .CLK(\cfg_bram.clk_a ),
-    .D(\spi_slave.addr_valid_meta ),
+    .D(\spi_slave.n460 ),
     .EN(1'h1),
-    .Q(\spi_slave.addr_valid_sync ),
+    .Q(\spi_slave.n461 ),
     .SR(1'h0)
   );
   CC_DFF #(
@@ -10002,7 +12294,33 @@ module spi_slave_top(clk_10_MHz, spi_clk, spi_mosi, spi_ncs, spi_miso, dac_out);
     .INIT(1'h0),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _898_ (
+  ) _1120_ (
+    .CLK(\cfg_bram.clk_a ),
+    .D(\spi_slave.n461 ),
+    .EN(1'h1),
+    .Q(\spi_slave.n462 ),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'h0),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _1121_ (
+    .CLK(\cfg_bram.clk_a ),
+    .D(\spi_slave.n462 ),
+    .EN(1'h1),
+    .Q(\spi_slave.n463 ),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'h0),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _1122_ (
     .CLK(\cfg_bram.clk_a ),
     .D(\spi_slave.addr_valid_tgl ),
     .EN(1'h1),
@@ -10015,11 +12333,11 @@ module spi_slave_top(clk_10_MHz, spi_clk, spi_mosi, spi_ncs, spi_miso, dac_out);
     .INIT(1'h0),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _899_ (
+  ) _1123_ (
     .CLK(\cfg_bram.clk_a ),
-    .D(\spi_slave.n423 ),
+    .D(\spi_slave.addr_valid_meta ),
     .EN(1'h1),
-    .Q(\spi_slave.n424 ),
+    .Q(\spi_slave.addr_valid_sync ),
     .SR(1'h0)
   );
   CC_DFF #(
@@ -10028,11 +12346,11 @@ module spi_slave_top(clk_10_MHz, spi_clk, spi_mosi, spi_ncs, spi_miso, dac_out);
     .INIT(1'h0),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _900_ (
+  ) _1124_ (
     .CLK(\cfg_bram.clk_a ),
-    .D(\spi_slave.n422 ),
+    .D(\spi_slave.addr_valid_sync ),
     .EN(1'h1),
-    .Q(\spi_slave.n423 ),
+    .Q(\spi_slave.addr_valid_prev ),
     .SR(1'h0)
   );
   CC_DFF #(
@@ -10041,11 +12359,11 @@ module spi_slave_top(clk_10_MHz, spi_clk, spi_mosi, spi_ncs, spi_miso, dac_out);
     .INIT(1'h0),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _901_ (
-    .CLK(\cfg_bram.clk_a ),
-    .D(\spi_slave.n421 ),
+  ) _1125_ (
+    .CLK(\bram_inst.clk_a ),
+    .D(\rfs_sch.n635 ),
     .EN(1'h1),
-    .Q(\spi_slave.n422 ),
+    .Q(\cfg_bram.we_b ),
     .SR(1'h0)
   );
   CC_DFF #(
@@ -10054,62 +12372,285 @@ module spi_slave_top(clk_10_MHz, spi_clk, spi_mosi, spi_ncs, spi_miso, dac_out);
     .INIT(1'h0),
     .SR_INV(1'h0),
     .SR_VAL(1'h0)
-  ) _902_ (
-    .CLK(\cfg_bram.clk_a ),
-    .D(\spi_slave.n211 ),
+  ) _1126_ (
+    .CLK(\bram_inst.clk_a ),
+    .D(\rfs_sch.n641 ),
     .EN(1'h1),
-    .Q(\cfg_bram.en_a ),
+    .Q(\cfg_bram.en_b ),
     .SR(1'h0)
   );
-  CC_IBUF _903_ (
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'h0),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _1127_ (
+    .CLK(\bram_inst.clk_a ),
+    .D(\rfs_sch.n693 [3]),
+    .EN(1'h1),
+    .Q(\rfs_sch.n722 [3]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'h0),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _1128_ (
+    .CLK(\bram_inst.clk_a ),
+    .D(\cfg_bank.n786 ),
+    .EN(1'h1),
+    .Q(\rfs_sch.i_sta_data_bank_0 [12]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'h0),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _1129_ (
+    .CLK(\bram_inst.clk_a ),
+    .D(_0017_),
+    .EN(1'h1),
+    .Q(\rfs_sch.i_sta_data_bank_0 [3]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'h0),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _1130_ (
+    .CLK(\bram_inst.clk_a ),
+    .D(_0016_),
+    .EN(1'h1),
+    .Q(\rfs_sch.i_sta_data_bank_0 [4]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'h0),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _1131_ (
+    .CLK(\bram_inst.clk_a ),
+    .D(_0015_),
+    .EN(1'h1),
+    .Q(\rfs_sch.i_sta_data_bank_0 [5]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'h0),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _1132_ (
+    .CLK(\bram_inst.clk_a ),
+    .D(_0014_),
+    .EN(1'h1),
+    .Q(\rfs_sch.i_sta_data_bank_0 [6]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'h0),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _1133_ (
+    .CLK(\bram_inst.clk_a ),
+    .D(_0013_),
+    .EN(1'h1),
+    .Q(\rfs_sch.i_sta_data_bank_0 [7]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'h0),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _1134_ (
+    .CLK(\bram_inst.clk_a ),
+    .D(1'h1),
+    .EN(1'h1),
+    .Q(\rfs_sch.i_sta_data_bank_0 [8]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'h0),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _1135_ (
+    .CLK(\bram_inst.clk_a ),
+    .D(\cfg_bank.n794 ),
+    .EN(1'h1),
+    .Q(\rfs_sch.i_sta_data_bank_0 [10]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'h0),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _1136_ (
+    .CLK(\bram_inst.clk_a ),
+    .D(\cfg_bank.n788 ),
+    .EN(1'h1),
+    .Q(\rfs_sch.i_sta_data_bank_0 [11]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'h0),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _1137_ (
+    .CLK(\bram_inst.clk_a ),
+    .D(_0010_),
+    .EN(1'h1),
+    .Q(\rfs_sch.n722 [0]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'h0),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _1138_ (
+    .CLK(\bram_inst.clk_a ),
+    .D(_0011_),
+    .EN(1'h1),
+    .Q(\rfs_sch.n722 [1]),
+    .SR(1'h0)
+  );
+  CC_DFF #(
+    .CLK_INV(1'h0),
+    .EN_INV(1'h0),
+    .INIT(1'h0),
+    .SR_INV(1'h0),
+    .SR_VAL(1'h0)
+  ) _1139_ (
+    .CLK(\bram_inst.clk_a ),
+    .D(_0012_),
+    .EN(1'h1),
+    .Q(\rfs_sch.n722 [2]),
+    .SR(1'h0)
+  );
+  CC_L2T4 #(
+    .INIT_L00(4'h9),
+    .INIT_L01(4'h9),
+    .INIT_L10(4'h7)
+  ) _1140_ (
+    .I0(\spi_slave.n462 ),
+    .I1(\spi_slave.n463 ),
+    .I2(\spi_slave.addr_valid_sync ),
+    .I3(\spi_slave.addr_valid_prev ),
+    .O(\spi_slave.n250 )
+  );
+  CC_LUT2 #(
+    .INIT(4'he)
+  ) _1141_ (
+    .I0(\cfg_bram.addr_b [3]),
+    .I1(\cfg_bram.addr_b [4]),
+    .O(\rfs_sch.n554 [0])
+  );
+  CC_MULT #(
+    .A_WIDTH(32'd11),
+    .B_WIDTH(32'd9),
+    .P_WIDTH(32'd18)
+  ) _1142_ (
+    .A({ 1'h0, \dds_inst.diff_reg [9:0] }),
+    .B({ 1'h0, \dds_inst.fraction_d1  }),
+    .P(\dds_inst.n123 [17:0])
+  );
+  CC_MULT #(
+    .A_WIDTH(32'd11),
+    .B_WIDTH(32'd9),
+    .P_WIDTH(32'd19)
+  ) _1143_ (
+    .A(\dds_inst.diff_reg [20:10]),
+    .B({ 1'h0, \dds_inst.fraction_d1  }),
+    .P(\dds_inst.n129 [18:0])
+  );
+  CC_MULT #(
+    .A_WIDTH(32'd21),
+    .B_WIDTH(32'd9),
+    .P_WIDTH(32'd30)
+  ) _1144_ (
+    .A(\dds_inst.interp_reg ),
+    .B({ 1'h0, \dds_inst.n136  }),
+    .P(\dds_inst.n141 )
+  );
+  CC_MULT #(
+    .A_WIDTH(32'd21),
+    .B_WIDTH(32'd8),
+    .P_WIDTH(32'd27)
+  ) _1145_ (
+    .A(\dds_inst.interp_reg ),
+    .B(\dds_inst.n142 ),
+    .P(\dds_inst.n145 [26:0])
+  );
+  CC_IBUF _1146_ (
     .I(clk_10_MHz),
-    .Y(\bram_inst.clk_a )
+    .Y(_0059_)
   );
-  CC_OBUF _904_ (
-    .A(\dds_inst.n130 [0]),
+  CC_OBUF _1147_ (
+    .A(\dds_inst.n169 [0]),
     .O(dac_out[0])
   );
-  CC_OBUF _905_ (
-    .A(\dds_inst.n130 [1]),
+  CC_OBUF _1148_ (
+    .A(\dds_inst.n169 [1]),
     .O(dac_out[1])
   );
-  CC_OBUF _906_ (
-    .A(\dds_inst.n130 [2]),
+  CC_OBUF _1149_ (
+    .A(\dds_inst.n169 [2]),
     .O(dac_out[2])
   );
-  CC_OBUF _907_ (
-    .A(\dds_inst.n130 [3]),
+  CC_OBUF _1150_ (
+    .A(\dds_inst.n169 [3]),
     .O(dac_out[3])
   );
-  CC_OBUF _908_ (
-    .A(\dds_inst.n130 [4]),
+  CC_OBUF _1151_ (
+    .A(\dds_inst.n169 [4]),
     .O(dac_out[4])
   );
-  CC_OBUF _909_ (
-    .A(\dds_inst.n130 [5]),
+  CC_OBUF _1152_ (
+    .A(\dds_inst.n169 [5]),
     .O(dac_out[5])
   );
-  CC_OBUF _910_ (
-    .A(\dds_inst.n130 [6]),
+  CC_OBUF _1153_ (
+    .A(\dds_inst.n169 [6]),
     .O(dac_out[6])
   );
-  CC_OBUF _911_ (
-    .A(\dds_inst.n130 [7]),
+  CC_OBUF _1154_ (
+    .A(\dds_inst.n169 [7]),
     .O(dac_out[7])
   );
-  CC_IBUF _912_ (
+  CC_IBUF _1155_ (
     .I(spi_clk),
     .Y(\spi_slave.i_spi_clk )
   );
-  CC_OBUF _913_ (
-    .A(\spi_slave.n378 ),
+  CC_OBUF _1156_ (
+    .A(\spi_slave.n417 ),
     .O(spi_miso)
   );
-  CC_IBUF _914_ (
+  CC_IBUF _1157_ (
     .I(spi_mosi),
     .Y(\spi_slave.i_mosi )
   );
-  CC_IBUF _915_ (
+  CC_IBUF _1158_ (
     .I(spi_ncs),
     .Y(\spi_slave.i_ncs )
   );
@@ -10187,7 +12728,7 @@ module spi_slave_top(clk_10_MHz, spi_clk, spi_mosi, spi_ncs, spi_miso, dac_out);
     .INIT_3E(320'hf2ac2f1e44f11c8f054eef8d6eec61edfefed37fec712ebaa9eae42ea1dfe957fe8923e7ccae7075),
     .INIT_3F(320'hff36ffe6defda4efcdbdfc12efb49efa810f9b82f8ef6f826af75e0f6957f5cd0f504af43c5f3743),
     .RAM_MODE("TDP")
-  ) \bram_inst.n171.0.0  (
+  ) \bram_inst.n210.0.0  (
     .A_ADDR({ \bram_inst.addr_b [9:1], 1'h0, \bram_inst.addr_b [0], 5'h00 }),
     .A_BM(20'h00000),
     .A_CLK(\bram_inst.clk_a ),
@@ -10222,13 +12763,13 @@ module spi_slave_top(clk_10_MHz, spi_clk, spi_mosi, spi_ncs, spi_miso, dac_out);
     .A_DO(bram_spi_data),
     .A_EN(\cfg_bram.en_a ),
     .A_WE(\cfg_bram.we_a ),
-    .B_ADDR({ 8'h00, \cfg_bram.addr_b [1:0], 6'h00 }),
+    .B_ADDR({ 4'h0, \rfs_sch.n563 , \cfg_bram.addr_b [4:3], \cfg_bank.n786 , \cfg_bank.n788 , \cfg_bank.n794 , 6'h00 }),
     .B_BM(40'hffffffffff),
     .B_CLK(\bram_inst.clk_a ),
-    .B_DI(40'h0000000000),
-    .B_DO(\cfg_bram.bram_inst.B_DO ),
+    .B_DI({ 8'h00, \cfg_bram.di_b [13], \cfg_bram.di_b [13], \cfg_bram.di_b [13], \cfg_bram.di_b [13], \cfg_bram.di_b [13], \cfg_bram.di_b [13], \cfg_bram.di_b [13], \cfg_bram.di_b [13], \cfg_bram.di_b [13], \cfg_bram.di_b [13], \cfg_bram.di_b [13], \cfg_bram.di_b [13], \cfg_bram.di_b [13], \cfg_bram.di_b [13], \cfg_bram.di_b [13], \cfg_bram.di_b [13], \cfg_bram.di_b [13], \cfg_bram.di_b [13], \cfg_bram.di_b [13:10], \cfg_bram.di_b [8], \cfg_bram.di_b [8:3], \cfg_bram.di_b [0], \cfg_bram.di_b [0], \cfg_bram.di_b [0] }),
+    .B_DO(bram_rfs_data),
     .B_EN(\cfg_bram.en_b ),
-    .B_WE(1'h0)
+    .B_WE(\cfg_bram.we_b )
   );
   CC_PLL #(
     .CI_FILTER_CONST(2),
@@ -10243,48 +12784,64 @@ module spi_slave_top(clk_10_MHz, spi_clk, spi_mosi, spi_ncs, spi_miso, dac_out);
   ) pll_inst (
     .CLK0(clk_100_mhz),
     .CLK_FEEDBACK(1'h0),
-    .CLK_REF(\bram_inst.clk_a ),
+    .CLK_REF(_0059_),
     .USR_CLK_REF(1'h0),
     .USR_LOCKED_STDY_RST(1'h0)
+  );
+  CC_BUFG sys_clock2_buffer (
+    .I(_0059_),
+    .O(\bram_inst.clk_a )
   );
   CC_BUFG sys_clock_buffer (
     .I(clk_100_mhz),
     .O(\cfg_bram.clk_a )
   );
-  assign \spi_slave.n355 [0] = \spi_slave.n341 ;
-  assign \dds_inst.interp_sum [7:0] = 8'hxx;
-  assign \dds_inst.dac_reg [7] = \dds_inst.n108 ;
-  assign \dds_inst.interp_lo_prod [7:0] = 8'hxx;
-  assign \dds_inst.n55 [31:22] = \bram_inst.addr_a ;
-  assign { \spi_slave.addr_count [7], \spi_slave.addr_count [0] } = { \spi_slave.n243 , \spi_slave.n238  };
-  assign { \dds_inst.n68 [34:27], \dds_inst.n68 [7:0] } = { \dds_inst.n107 , 8'hxx };
-  assign \spi_slave.addr_shift [6] = 1'hx;
-  assign \dds_inst.n95 [9:0] = { \dds_inst.interp_lo_prod [9:8], 8'hxx };
-  assign \dds_inst.n101 [29:8] = 22'h000000;
-  assign \cfg_bram.addr_b [9:2] = 8'h00;
-  assign \spi_slave.n347 [0] = 1'h0;
-  assign \cfg_bram.di_a [39:32] = 8'h00;
+  assign \spi_slave.n394 [0] = \spi_slave.n380 ;
+  assign { \dds_inst.n101 [29:28], \dds_inst.n101 [7:0] } = { \dds_inst.n101 [27], \dds_inst.n101 [27], 8'h00 };
+  assign \dds_inst.n103 [36:27] = 10'hxxx;
+  assign \spi_slave.n390 [1:0] = 2'bx0;
+  assign { \dds_inst.n106 [36:30], \dds_inst.n106 [7:0] } = { \dds_inst.n106 [29], \dds_inst.n106 [29], \dds_inst.n106 [29], \dds_inst.n106 [29], \dds_inst.n106 [29], \dds_inst.n106 [29], \dds_inst.n106 [29], 8'hxx };
+  assign { \dds_inst.n107 [36:35], \dds_inst.n107 [7:0] } = 10'hxxx;
+  assign \spi_slave.n386 [0] = 1'h0;
+  assign \rfs_sch.bram_read_data [39:32] = 8'hxx;
   assign \cfg_bram.addr_a [9:7] = 3'h0;
-  assign \dds_inst.n134 [20] = \dds_inst.n134 [19];
-  assign \dds_inst.n136 [7:0] = 8'hxx;
-  assign \dds_inst.n137 [20] = \dds_inst.n137 [19];
-  assign \dds_inst.n138 [20] = \dds_inst.n138 [19];
-  assign \dds_inst.n143 [7:0] = 8'hxx;
-  assign _007_[0] = 1'h0;
-  assign _004_[19:0] = _003_[20:1];
-  assign _000_[0] = 1'h0;
-  assign _009_[0] = 1'h0;
-  assign _013_[0] = 1'h0;
-  assign _006_[30:0] = _005_[31:1];
-  assign _003_[0] = 1'h1;
-  assign _012_[8:0] = _011_[9:1];
-  assign _002_[20] = _002_[19];
-  assign _001_[17:0] = _000_[18:1];
-  assign _008_[25:0] = _007_[26:1];
-  assign _014_[30:0] = _013_[31:1];
-  assign _005_[0] = 1'h0;
-  assign _011_[0] = 1'h0;
-  assign _010_[19:0] = _009_[20:1];
-  assign { \rfs_sch.n518 [9:2], \rfs_sch.n518 [0] } = 9'b00000000x;
-  assign \spi_slave.n351 [1:0] = 2'bx0;
+  assign \dds_inst.n123 [19:18] = 2'h0;
+  assign _0055_[0] = 1'h0;
+  assign \dds_inst.n129 [19] = 1'hx;
+  assign { \dds_inst.n134 [29], \dds_inst.n134 [9:0] } = { 1'hx, \dds_inst.interp_lo_prod [9:8], 8'hxx };
+  assign { \cfg_bram.addr_b [9:5], \cfg_bram.addr_b [2:0] } = { 4'h0, \rfs_sch.n563 , \cfg_bank.n786 , \cfg_bank.n788 , \cfg_bank.n794  };
+  assign \dds_inst.n145 [28:27] = 2'hx;
+  assign \dds_inst.n173 [20] = \dds_inst.n173 [19];
+  assign { \dds_inst.n175 [29], \dds_inst.n175 [7:0] } = 9'hxxx;
+  assign \dds_inst.n176 [20] = \dds_inst.n176 [19];
+  assign \rfs_sch.n554 [31:1] = { \rfs_sch.n554 [0], \rfs_sch.n554 [0], \rfs_sch.n554 [0], \rfs_sch.n554 [0], \rfs_sch.n554 [0], \rfs_sch.n554 [0], \rfs_sch.n554 [0], \rfs_sch.n554 [0], \rfs_sch.n554 [0], \rfs_sch.n554 [0], \rfs_sch.n554 [0], \rfs_sch.n554 [0], \rfs_sch.n554 [0], \rfs_sch.n554 [0], \rfs_sch.n554 [0], \rfs_sch.n554 [0], \rfs_sch.n554 [0], \rfs_sch.n554 [0], \rfs_sch.n554 [0], 10'hxxx, \rfs_sch.n554 [0], \rfs_sch.n554 [0] };
+  assign { \cfg_bram.di_b [39:14], \cfg_bram.di_b [9], \cfg_bram.di_b [2:1] } = { 8'h00, \cfg_bram.di_b [13], \cfg_bram.di_b [13], \cfg_bram.di_b [13], \cfg_bram.di_b [13], \cfg_bram.di_b [13], \cfg_bram.di_b [13], \cfg_bram.di_b [13], \cfg_bram.di_b [13], \cfg_bram.di_b [13], \cfg_bram.di_b [13], \cfg_bram.di_b [13], \cfg_bram.di_b [13], \cfg_bram.di_b [13], \cfg_bram.di_b [13], \cfg_bram.di_b [13], \cfg_bram.di_b [13], \cfg_bram.di_b [13], \cfg_bram.di_b [13], \cfg_bram.di_b [8], \cfg_bram.di_b [0], \cfg_bram.di_b [0] };
+  assign _0053_[0] = 1'h1;
+  assign _0052_[20] = _0052_[19];
+  assign { \spi_slave.addr_count [7], \spi_slave.addr_count [0] } = { \spi_slave.n282 , \spi_slave.n277  };
+  assign _0046_[0] = 1'h0;
+  assign _0054_[19:0] = _0053_[20:1];
+  assign _0045_[8:0] = _0044_[9:1];
+  assign _0047_[19:0] = _0046_[20:1];
+  assign \spi_slave.addr_shift [6] = 1'hx;
+  assign _0051_[30:0] = _0050_[31:1];
+  assign \cfg_bram.di_a [39:32] = 8'h00;
+  assign _0042_[0] = 1'h0;
+  assign _0044_[0] = 1'h0;
+  assign _0043_[4:0] = _0042_[5:1];
+  assign { \cfg_bank.n782 [191:176], \cfg_bank.n782 [159:0] } = 176'hxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx;
+  assign _0048_[0] = 1'h0;
+  assign { \rfs_sch.i_sta_data_bank_0 [31:13], \rfs_sch.i_sta_data_bank_0 [9], \rfs_sch.i_sta_data_bank_0 [2:0] } = { 19'h00000, \rfs_sch.i_sta_data_bank_0 [8], 3'h0 };
+  assign \rfs_sch.n693 [2:0] = 3'hx;
+  assign { \dds_inst.interp_sum [29], \dds_inst.interp_sum [7:0] } = 9'hxxx;
+  assign \dds_inst.dac_reg [7] = \dds_inst.n147 ;
+  assign { \dds_inst.interp_lo_prod [19:18], \dds_inst.interp_lo_prod [7:0] } = 10'h0xx;
+  assign bank_0_reg_2[31:16] = 16'hxxxx;
+  assign \dds_inst.interp_hi_prod [19] = 1'hx;
+  assign _0050_[0] = 1'h0;
+  assign _0049_[25:0] = _0048_[26:1];
+  assign _0057_[0] = 1'h0;
+  assign \dds_inst.n94 [31:14] = { \bram_inst.addr_a , \dds_inst.n111  };
+  assign _0058_[30:0] = _0057_[31:1];
+  assign _0056_[17:0] = _0055_[18:1];
 endmodule

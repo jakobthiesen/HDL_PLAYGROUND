@@ -1,7 +1,7 @@
 {
-  "sram_uploads": 27,
+  "sram_uploads": 1,
   "flash_uploads": 0,
-  "total_uploads": 27,
-  "last_upload": "spi_slave_top (SRAM) - 21:02:28",
-  "last_upload_time": "2026-11-26T21:02:28.503555"
+  "total_uploads": 1,
+  "last_upload": "spi_slave_top (SRAM) - 20:28:42",
+  "last_upload_time": "2026-11-30T20:28:42.643845"
 }

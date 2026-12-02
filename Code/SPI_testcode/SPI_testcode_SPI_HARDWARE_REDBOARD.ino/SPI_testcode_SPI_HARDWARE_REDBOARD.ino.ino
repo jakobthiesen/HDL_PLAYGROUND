@@ -1,6 +1,14 @@
 
 #include "SPI.h"
 #include "turboSPOT.h"
+#include "am_bsp.h"
+#include "Apollo3_ADC_LIB.h"
+
+
+#define ADC_SMPL_BUF_SIZE 512
+#define ResolutionBits 14
+
+#define trigger_lvl 0
 
 // Apollo3 SPI0 pin assignments
 #define SPI_MISO_PIN D6
@@ -27,85 +35,18 @@ MbedSPI fpgaSPI(
     D13
 );
 
-// -------------------------------------------------
-// Write 32-bit data to FPGA register
-// Protocol: [R/W = 0][ADDR 7-bit][DATA 32-bit]
-// -------------------------------------------------
-int8_t tx_spi(uint8_t addr, uint32_t data)
-{
-    if (addr > 127)
-        return -1;
 
-    uint8_t header = addr & 0x7F;
-
-    fpgaSPI.beginTransaction(
-        SPISettings(SPI_FREQ, SPI_ORDER, SPI_MODE)
-    );
-
-    digitalWrite(FPGA_nCS, LOW);
-
-    // 8-bit header, MSB first
-    fpgaSPI.transfer(header);
-
-    // 32-bit data, MSB first
-    fpgaSPI.transfer((uint8_t)(data >> 24));
-    fpgaSPI.transfer((uint8_t)(data >> 16));
-    fpgaSPI.transfer((uint8_t)(data >> 8));
-    fpgaSPI.transfer((uint8_t)data);
-
-    digitalWrite(FPGA_nCS, HIGH);
-
-    fpgaSPI.endTransaction();
-
-    return 1;
-}
-
-// -------------------------------------------------
-// Read 32-bit data from FPGA register
-// Protocol: [R/W = 1][ADDR 7-bit][DATA 32-bit]
-// -------------------------------------------------
-int8_t rx_spi(uint8_t addr, uint32_t *data)
-{
-    if (addr > 127 || data == nullptr)
-        return -1;
-
-    uint8_t header = addr | 0x80;
-    uint32_t rx_data = 0;
-
-    fpgaSPI.beginTransaction(
-        SPISettings(SPI_FREQ, SPI_ORDER, SPI_MODE)
-    );
-
-    digitalWrite(FPGA_nCS, LOW);
-
-    // Transmit read header
-    fpgaSPI.transfer(header);
-
-    // Receive 32-bit response
-    // Dummy bytes generate the required SPI clocks
-    for (uint8_t i = 0; i < 4; i++)
-    {
-        uint8_t received = fpgaSPI.transfer(0x00);
-
-        if (INVERT_MISO)
-            received = (uint8_t)~received;
-            // received = (uint8_t)received;
-
-        rx_data = (rx_data << 8) | received;
-    }
-
-    digitalWrite(FPGA_nCS, HIGH);
-
-    fpgaSPI.endTransaction();
-    // rx_data = ~rx_data;
-    *data = rx_data;  
-
-    return 1;
-}
+int32_t smpl_buf[ADC_SMPL_BUF_SIZE];
+adc_handle_t* adc_handle = adc_get_handle();
 
 void setup()
 {
     Serial.begin(500000);
+
+    adc_config(adc_handle, 1000E3, ADC_SMPL_BUF_SIZE, BURST_SCAN, ADC_A1, OSR_4, ADC_14BIT);
+    adc_arm_burst_scan(adc_handle, smpl_buf);
+    adc_setup(adc_handle, smpl_buf);
+    delay(100);
 
     pinMode(FPGA_nCS, OUTPUT);
     digitalWrite(FPGA_nCS, HIGH);
@@ -117,37 +58,14 @@ void setup()
 
     delay(100);
 
-    // Configure FPGA registers
-    // tx_spi(0, 429496);
-
     tx_spi(0, 4294960);
     tx_spi(1, 0);
-    tx_spi(2, 5000);
-  
-  // for(uint8_t i = 0; i <= 127; i++) {
-  //   tx_spi(i,32767-3*i);
-  // }
-  // for(uint8_t i = 0; i<= 127; i++) {
-  //   rx_spi(i, &rx_data);
-  //   Serial.print("Register ");
-  //   Serial.print(i);
-  //   Serial.print(" | TX_DATA: ");
-  //   Serial.print(32767-3*i);
-  //   Serial.print(" | RX_DATA: ");
-  //   Serial.print(rx_data);
-  //   Serial.print(" | Error: ");
-  //   Serial.println(32767-3*i-rx_data);
-  // }
+    tx_spi(2, 20000);
 
-
-    
-
-
-
-
+    tx_spi(60, 150);
 
     // Read back FPGA registers
-    for (uint8_t addr = 0; addr < 4; addr++)
+    for (uint8_t addr = 0; addr < 64; addr++)
     {
         if (rx_spi(addr, &rx_data) == 1)
         {
@@ -159,9 +77,33 @@ void setup()
     }
 
     STOP_TURBO_SPOT();
+
+
 }
 
 void loop()
 {
-    // Empty for now
+    // adc_software_burst_trigger(adc_handle, smpl_buf);
+    // delay(1000);
+    // if(adc_smpl_status(adc_handle)) {
+    //     adc_transfer_data(adc_handle, smpl_buf);
+    //     adc_arm_burst_scan(adc_handle, smpl_buf);
+    //     adc_clear_status(adc_handle);
+    //     int32_t y_d1 = 0;
+    //     int32_t y_d0 = 0;
+    //     int32_t slope = 0;
+    //     for(uint16_t i=1; i<ADC_SMPL_BUF_SIZE-100; i++) {
+    //         y_d1 = smpl_buf[i-1]-10240;
+    //         y_d0 = smpl_buf[i]-10240;
+    //         slope = y_d0-y_d1;
+    //         if ((y_d1 < trigger_lvl) && (y_d0 >= trigger_lvl)) {
+    //             for(uint16_t k=0; k<50; k++) {
+    //                 Serial.println(smpl_buf[i+k]-10240);
+    //             }
+    //             break;
+    //         } 
+
+
+    //     }
+    // }
 }

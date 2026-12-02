@@ -84,25 +84,62 @@ architecture rtl of spi_slave_top is
 
     -- signal rfs_bram_we      : std_logic;
     signal rfs_bram_en      : std_logic;
+    signal rfs_bram_we      : std_logic;
     signal rfs_bram_addr    : std_logic_vector(9 downto 0);
     signal rfs_bram_data    : std_logic_vector(39 downto 0);
+    signal bram_rfs_data    : std_logic_vector(39 downto 0) := (others => '0');
 
-    signal rfs_cfg_we       : std_logic;
-    signal rfs_cfg_addr     : std_logic_vector(6 downto 0);
-    signal rfs_cfg_data     : std_logic_vector(31 downto 0);
+    -- signal rfs_cfg_we       : std_logic;
+    -- signal rfs_cfg_addr     : std_logic_vector(6 downto 0);
+    -- signal rfs_cfg_data     : std_logic_vector(31 downto 0);
 
-    signal cfg_regs : reg_array_t(0 to 15)(31 downto 0);
+    signal rfs_cfg_data_0   : std_logic_vector(31 downto 0);
+    signal rfs_cfg_data_1   : std_logic_vector(31 downto 0);
+    signal rfs_cfg_data_2   : std_logic_vector(31 downto 0);
+    signal rfs_cfg_data_3   : std_logic_vector(31 downto 0);
+
+    signal rfs_sta_data_0   : std_logic_vector(31 downto 0);
+    signal rfs_sta_data_1   : std_logic_vector(31 downto 0);
+    signal rfs_sta_data_2   : std_logic_vector(31 downto 0);
+    signal rfs_sta_data_3   : std_logic_vector(31 downto 0);
+
+    signal rfs_cfg_addr_0   : std_logic_vector(2 downto 0);
+    signal rfs_cfg_addr_1   : std_logic_vector(2 downto 0);
+    signal rfs_cfg_addr_2   : std_logic_vector(2 downto 0);
+    signal rfs_cfg_addr_3   : std_logic_vector(2 downto 0);
+
+    signal rfs_sta_addr_0   : std_logic_vector(2 downto 0);
+    signal rfs_sta_addr_1   : std_logic_vector(2 downto 0);
+    signal rfs_sta_addr_2   : std_logic_vector(2 downto 0);
+    signal rfs_sta_addr_3   : std_logic_vector(2 downto 0);
+
+    signal rfs_cfg_bank_en_0: std_logic;
+    signal rfs_cfg_bank_en_1: std_logic;
+    signal rfs_cfg_bank_en_2: std_logic;
+    signal rfs_cfg_bank_en_3: std_logic;
+
+    signal rfs_cfg_reg_rfs_0: std_logic;
+    signal rfs_cfg_reg_rfs_1: std_logic;
+    signal rfs_cfg_reg_rfs_2: std_logic;
+    signal rfs_cfg_reg_rfs_3: std_logic;
 
     signal w_spi_mosi       : std_logic;
     signal w_spi_clk        : std_logic;
     signal w_spi_ncs        : std_logic;
 
+    signal sys_clk_2        : std_logic;
     signal sys_clk          : std_logic;
     signal clk_100_MHz      : std_logic;
 
-    signal data_reg_0       : std_logic_vector(31 downto 0) := (others => '0');
-    signal data_reg_1       : std_logic_vector(31 downto 0) := (others => '0');
-    signal data_reg_2       : std_logic_vector(31 downto 0) := (others => '0');
+    signal bank_0_reg_0     : std_logic_vector(31 downto 0) := (others => '0');
+    signal bank_0_reg_1     : std_logic_vector(31 downto 0) := (others => '0');
+    signal bank_0_reg_2     : std_logic_vector(31 downto 0) := (others => '0');
+    signal bank_0_reg_3     : std_logic_vector(31 downto 0) := (others => '0');
+    signal bank_0_reg_4     : std_logic_vector(31 downto 0) := (others => '0');
+    signal bank_0_reg_5     : std_logic_vector(31 downto 0) := (others => '0');
+    signal bank_0_reg_6     : std_logic_vector(31 downto 0) := (others => '0');
+    signal bank_0_reg_7     : std_logic_vector(31 downto 0) := (others => '0');
+
     
 
 begin
@@ -139,6 +176,13 @@ begin
             I => clk_100_MHz,
             O => sys_clk
         );
+
+    SYS_CLOCK2_BUFFER : CC_BUFG
+        port map (
+            I => clk_10_MHz,
+            O => sys_clk_2
+        );
+
 
     -- IO_FF_SPI_CLK : CC_IBUF
     --     generic map(
@@ -187,7 +231,7 @@ begin
             OUTPUT_WIDTH => 8
         )
         port map(
-            clk         => clk_10_MHz,
+            clk         => sys_clk_2,
             lut_di_0    => lut_data_a,
             lut_di_1    => lut_data_b,
 
@@ -195,9 +239,9 @@ begin
             -- phase       => signed(cfg_regs(1)),
             -- scale       => signed(cfg_regs(2)(15 downto 0)),
 
-            M => unsigned(data_reg_0),
-            phase => signed(data_reg_1),
-            scale => signed(data_reg_2(15 downto 0)),
+            M => unsigned(bank_0_reg_0),
+            phase => signed(bank_0_reg_1),
+            scale => signed(bank_0_reg_2(15 downto 0)),
 
             -- scale => to_signed(5000, 16),
             -- M => to_unsigned(429496, 32),
@@ -215,8 +259,8 @@ begin
             ADDR_WIDTH  => 10
         )
         port map(
-            clk_a       => clk_10_MHz,
-            clk_b       => clk_10_MHz,
+            clk_a       => sys_clk_2,
+            clk_b       => sys_clk_2,
             we_a        => '0',
             we_b        => '0',
             di_a        => (others => '0'),
@@ -256,7 +300,7 @@ begin
         )
         port map(
             clk_a   => sys_clk,
-            clk_b   => clk_10_MHz,
+            clk_b   => sys_clk_2,
 
             -- Port A:
             en_a    => spi_bram_en,
@@ -269,61 +313,113 @@ begin
 
             -- Port B: 
             en_b    => rfs_bram_en,
-            we_b    => '0',
+            we_b    => rfs_bram_we,
             addr_b  => rfs_bram_addr,
-            di_b    => (others => '0'),
-            do_b    => rfs_bram_data
+            di_b    => rfs_bram_data,
+            -- di_b    => x"00000000FF",
+            do_b    => bram_rfs_data
         );
 
 
-    RFS_SCH : entity work.RFS_SCH_TEST
+    -- RFS_SCH : entity work.RFS_SCH_TEST
+    --     port map(
+    --         i_clk       => clk_10_MHz,
+
+    --         o_en_bram   => rfs_bram_en,
+    --         o_we_cfg    => rfs_cfg_we,
+
+    --         i_di        => rfs_bram_data(31 downto 0),
+    --         o_do_0      => data_reg_0,
+    --         o_do_1      => data_reg_1,
+    --         o_do_2      => data_reg_2,
+
+    --         o_addr_bram => rfs_bram_addr,
+    --         o_addr_cfg  => rfs_cfg_addr
+    --     );
+
+        RFS_SCH : entity work.RFS_SCH_IP
         port map(
-            i_clk       => clk_10_MHz,
+        i_clk => sys_clk_2,
 
-            o_en_bram   => rfs_bram_en,
-            o_we_cfg    => rfs_cfg_we,
+        i_bram_data => bram_rfs_data,
+        o_bram_data => rfs_bram_data,
+        o_bram_addr => rfs_bram_addr,
 
-            i_di        => rfs_bram_data(31 downto 0),
-            o_do_0      => data_reg_0,
-            o_do_1      => data_reg_1,
-            o_do_2      => data_reg_2,
+        o_bram_we => rfs_bram_we,
+        o_bram_en => rfs_bram_en,
 
-            o_addr_bram => rfs_bram_addr,
-            o_addr_cfg  => rfs_cfg_addr
+        o_cfg_data_bank_0 => rfs_cfg_data_0,
+        o_cfg_data_bank_1 => rfs_cfg_data_1,
+        o_cfg_data_bank_2 => rfs_cfg_data_2,
+        o_cfg_data_bank_3 => rfs_cfg_data_3,
+        i_sta_data_bank_0 => rfs_sta_data_0,
+        i_sta_data_bank_1 => rfs_sta_data_1,
+        i_sta_data_bank_2 => rfs_sta_data_2,
+        i_sta_data_bank_3 => rfs_sta_data_3,
+
+        o_cfg_addr_bank_0 => rfs_cfg_addr_0,
+        o_cfg_addr_bank_1 => rfs_cfg_addr_1,
+        o_cfg_addr_bank_2 => rfs_cfg_addr_2,
+        o_cfg_addr_bank_3 => rfs_cfg_addr_3,
+        o_sta_addr_bank_0 => rfs_sta_addr_0,
+        o_sta_addr_bank_1 => rfs_sta_addr_1,
+        o_sta_addr_bank_2 => rfs_sta_addr_2,
+        o_sta_addr_bank_3 => rfs_sta_addr_3,
+
+        o_en_bank_0       => rfs_cfg_bank_en_0,
+        o_en_bank_1       => rfs_cfg_bank_en_1,
+        o_en_bank_2       => rfs_cfg_bank_en_2,
+        o_en_bank_3       => rfs_cfg_bank_en_3,
+
+        o_rfs_bank_0      => rfs_cfg_reg_rfs_0,
+        o_rfs_bank_1      => rfs_cfg_reg_rfs_1,
+        o_rfs_bank_2      => rfs_cfg_reg_rfs_2,
+        o_rfs_bank_3      => rfs_cfg_reg_rfs_3
         );
 
-        -- RFS_SCH : entity work.RFS_SCH_IP
-        -- port map(
-        --     i_clk       => clk_10_MHz,
 
-        --     o_en_bram   => rfs_bram_en,
-        --     o_we_cfg    => rfs_cfg_we,
+        STA_BANK : entity work.STA_BANK_IP
+        port map(
+            i_clk   => sys_clk_2,
 
-        --     i_di        => rfs_bram_data(31 downto 0),
-        --     o_do        => rfs_cfg_data,
+            o_data  => rfs_sta_data_0,
+            i_addr  => rfs_sta_addr_0,
 
-        --     o_addr_bram => rfs_bram_addr,
-        --     o_addr_cfg  => rfs_cfg_addr
-        -- );
+            i_reg_0 => std_logic_vector(to_unsigned(1000, 32)),
+            i_reg_1 => std_logic_vector(to_unsigned(2000, 32)),
+            i_reg_2 => std_logic_vector(to_unsigned(3000, 32)),
+            i_reg_3 => std_logic_vector(to_unsigned(4000, 32)),
+            i_reg_4 => std_logic_vector(to_unsigned(5000, 32)),
+            i_reg_5 => std_logic_vector(to_unsigned(6000, 32)),
+            i_reg_6 => std_logic_vector(to_unsigned(7000, 32)),
+            i_reg_7 => std_logic_vector(to_unsigned(8000, 32))
+        );
 
-        -- CFG_REGISTER : entity work.Zector_CFG_REGISTERS_IP
-        -- generic map(
-        --     DATA_WIDTH => 32,
-        --     ADDR_WIDTH => 7
-        -- )
-        --     port map(
-        --         i_clk       => clk_10_MHz,
-        --         i_we        => rfs_cfg_we,
-        --         i_addr      => rfs_cfg_addr,
-        --         i_di        => rfs_cfg_data,
+        CFG_BANK : entity work.CFG_BANK_IP
+        port map(
+            i_clk => sys_clk_2,
 
-        --         o_reg_0     => cfg_regs(0),
-        --         o_reg_1     => cfg_regs(1),
-        --         o_reg_2     => cfg_regs(2)
-        --     );
+            i_data => rfs_cfg_data_0,
+            i_addr => rfs_cfg_addr_0,
+            i_en_bank => rfs_cfg_bank_en_0,
+            i_rfs_reg => rfs_cfg_reg_rfs_0,
 
+            o_reg_0 => bank_0_reg_0,
+            o_reg_1 => bank_0_reg_1,
+            o_reg_2 => bank_0_reg_2,
+            o_reg_3 => bank_0_reg_3,
+            o_reg_4 => bank_0_reg_4,
+            o_reg_5 => bank_0_reg_5,
+            o_reg_6 => bank_0_reg_6,
+            o_reg_7 => bank_0_reg_7
+        );
+        -- rfs_sta_data_0 <= x"00000000";
+        rfs_sta_data_1 <= x"FFFFFFFF";
+        rfs_sta_data_2 <= x"FFFFFFFF";
+        rfs_sta_data_3 <= x"FFFFFFFF";
         -- dac_out <= cfg_regs(0)(7 downto 0);
         -- dac_out <= data_reg_2(7 downto 0);
+        -- dac_out <= bank_0_reg_4(7 downto 0);
         dac_out <= dds_out;
 
 end architecture;

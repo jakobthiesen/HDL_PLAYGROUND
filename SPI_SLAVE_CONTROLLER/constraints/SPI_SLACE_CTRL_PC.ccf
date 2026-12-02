@@ -72,6 +72,9 @@ Net "dac_out[1]" Loc = "IO_SA_A8";
 Net "dac_out[0]" Loc = "IO_SA_B8";
 
 start floorplanning
-top spi_slave; pB:x120y0x140y15
-top dds_inst; pB:x0y30x25y100
+top cfg_bank; pB:x32y30x130y89
+top dds_inst; pB:x0y11x33y49
+top rfs_sch; pB:x123y19x150y60
+top spi_slave; pB:x124y0x149y18
+top sta_bank; pB:x32y31x131y89
 end floorplanning

@@ -34,6 +34,24 @@ SPI_SLAVE_CTRL_IP:
   strategy: balanced
   timestamp: '2026-11-24 21:33:25'
   use_gatemate: true
+STA_BANK_IP:
+  gatemate_abc_new: false
+  gatemate_dff: false
+  gatemate_late_flatten: false
+  gatemate_noaddf: false
+  gatemate_nobram: false
+  gatemate_noclkbuf: false
+  gatemate_noflatten: false
+  gatemate_noiopad: false
+  gatemate_nomult: false
+  gatemate_nomx4: false
+  gatemate_retime: false
+  gatemate_scopename: false
+  rtl_diagram: false
+  source_file: C:\Users\TK32FF\Desktop\GIT_FOLDER\HDL_PLAYGROUND\SPI_SLAVE_CONTROLLER\src\STA_BANK_IP.vhdl
+  strategy: balanced
+  timestamp: '2026-11-30 20:26:14'
+  use_gatemate: true
 Zector_40K_DP_BRAM_IP:
   gatemate_abc_new: false
   gatemate_dff: false
@@ -54,7 +72,7 @@ Zector_40K_DP_BRAM_IP:
 spi_slave_top:
   gatemate_abc_new: false
   gatemate_dff: false
-  gatemate_late_flatten: true
+  gatemate_late_flatten: false
   gatemate_noaddf: false
   gatemate_nobram: false
   gatemate_noclkbuf: true
@@ -63,9 +81,9 @@ spi_slave_top:
   gatemate_nomult: false
   gatemate_nomx4: false
   gatemate_retime: false
-  gatemate_scopename: false
+  gatemate_scopename: true
   rtl_diagram: false
   source_file: C:\Users\TK32FF\Desktop\GIT_FOLDER\HDL_PLAYGROUND\SPI_SLAVE_CONTROLLER\src\spi_slave_top.vhdl
   strategy: balanced
-  timestamp: '2026-11-27 15:43:45'
+  timestamp: '2026-11-30 20:27:20'
   use_gatemate: true
