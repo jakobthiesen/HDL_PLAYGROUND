@@ -1,0 +1,2908 @@
+{
+  "cells": {
+    "$abc$697$blif$697$10": {
+      "I0": [],
+      "I1": [
+        {
+          "name": "spi_slave.tx_done_flag",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_TEST_LOGIC_1V3\\src\\SPI_SLAVE_CTRL_tmp.vhd",
+          "line": 73,
+          "kind": "alias"
+        }
+      ],
+      "I2": [
+        {
+          "name": "spi_slave.tx_begin_flag",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_TEST_LOGIC_1V3\\src\\SPI_SLAVE_CTRL_tmp.vhd",
+          "line": 71,
+          "kind": "alias"
+        }
+      ],
+      "I3": [],
+      "O": []
+    },
+    "$abc$697$blif$697$11": {
+      "I0": [
+        {
+          "name": "spi_slave.rx_begin_flag",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_TEST_LOGIC_1V3\\src\\SPI_SLAVE_CTRL_tmp.vhd",
+          "line": 70,
+          "kind": "alias"
+        }
+      ],
+      "I1": [
+        {
+          "name": "spi_slave.tx_begin_flag",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_TEST_LOGIC_1V3\\src\\SPI_SLAVE_CTRL_tmp.vhd",
+          "line": 71,
+          "kind": "alias"
+        }
+      ],
+      "O": []
+    },
+    "$abc$697$blif$697$12": {
+      "I0": [],
+      "I1": [
+        {
+          "name": "spi_slave.addr_count",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_TEST_LOGIC_1V3\\src\\SPI_SLAVE_CTRL_tmp.vhd",
+          "line": 63,
+          "kind": "alias"
+        }
+      ],
+      "I2": [
+        {
+          "name": "spi_slave.rx_begin_flag",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_TEST_LOGIC_1V3\\src\\SPI_SLAVE_CTRL_tmp.vhd",
+          "line": 70,
+          "kind": "alias"
+        }
+      ],
+      "I3": [
+        {
+          "name": "spi_slave.tx_begin_flag",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_TEST_LOGIC_1V3\\src\\SPI_SLAVE_CTRL_tmp.vhd",
+          "line": 71,
+          "kind": "alias"
+        }
+      ],
+      "O": []
+    },
+    "$abc$697$blif$697$13": {
+      "I0": [
+        {
+          "name": "spi_slave.addr_count",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_TEST_LOGIC_1V3\\src\\SPI_SLAVE_CTRL_tmp.vhd",
+          "line": 63,
+          "kind": "alias"
+        }
+      ],
+      "I1": [
+        {
+          "name": "spi_slave.read_mode_flag",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_TEST_LOGIC_1V3\\src\\SPI_SLAVE_CTRL_tmp.vhd",
+          "line": 74,
+          "kind": "alias"
+        }
+      ],
+      "I2": [
+        {
+          "name": "spi_slave.rx_begin_flag",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_TEST_LOGIC_1V3\\src\\SPI_SLAVE_CTRL_tmp.vhd",
+          "line": 70,
+          "kind": "alias"
+        }
+      ],
+      "I3": [
+        {
+          "name": "spi_slave.tx_begin_flag",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_TEST_LOGIC_1V3\\src\\SPI_SLAVE_CTRL_tmp.vhd",
+          "line": 71,
+          "kind": "alias"
+        }
+      ],
+      "O": []
+    },
+    "$abc$697$blif$697$14": {
+      "I0": [],
+      "I1": [
+        {
+          "name": "spi_slave.addr_count",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_TEST_LOGIC_1V3\\src\\SPI_SLAVE_CTRL_tmp.vhd",
+          "line": 63,
+          "kind": "alias"
+        }
+      ],
+      "I2": [
+        {
+          "name": "spi_slave.rx_begin_flag",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_TEST_LOGIC_1V3\\src\\SPI_SLAVE_CTRL_tmp.vhd",
+          "line": 70,
+          "kind": "alias"
+        }
+      ],
+      "I3": [
+        {
+          "name": "spi_slave.tx_begin_flag",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_TEST_LOGIC_1V3\\src\\SPI_SLAVE_CTRL_tmp.vhd",
+          "line": 71,
+          "kind": "alias"
+        }
+      ],
+      "O": []
+    },
+    "$abc$697$blif$697$15": {
+      "I0": [
+        {
+          "name": "spi_slave.addr_count",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_TEST_LOGIC_1V3\\src\\SPI_SLAVE_CTRL_tmp.vhd",
+          "line": 63,
+          "kind": "alias"
+        }
+      ],
+      "I1": [
+        {
+          "name": "spi_slave.read_mode_flag",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_TEST_LOGIC_1V3\\src\\SPI_SLAVE_CTRL_tmp.vhd",
+          "line": 74,
+          "kind": "alias"
+        }
+      ],
+      "I2": [
+        {
+          "name": "spi_slave.rx_begin_flag",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_TEST_LOGIC_1V3\\src\\SPI_SLAVE_CTRL_tmp.vhd",
+          "line": 70,
+          "kind": "alias"
+        }
+      ],
+      "I3": [
+        {
+          "name": "spi_slave.tx_begin_flag",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_TEST_LOGIC_1V3\\src\\SPI_SLAVE_CTRL_tmp.vhd",
+          "line": 71,
+          "kind": "alias"
+        }
+      ],
+      "I4": [],
+      "O": []
+    },
+    "$abc$697$blif$697$16": {
+      "I0": [
+        {
+          "name": "spi_slave.addr_count",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_TEST_LOGIC_1V3\\src\\SPI_SLAVE_CTRL_tmp.vhd",
+          "line": 63,
+          "kind": "alias"
+        }
+      ],
+      "I1": [
+        {
+          "name": "spi_slave.read_mode_flag",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_TEST_LOGIC_1V3\\src\\SPI_SLAVE_CTRL_tmp.vhd",
+          "line": 74,
+          "kind": "alias"
+        }
+      ],
+      "I2": [
+        {
+          "name": "spi_slave.rx_begin_flag",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_TEST_LOGIC_1V3\\src\\SPI_SLAVE_CTRL_tmp.vhd",
+          "line": 70,
+          "kind": "alias"
+        }
+      ],
+      "I3": [
+        {
+          "name": "spi_slave.tx_begin_flag",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_TEST_LOGIC_1V3\\src\\SPI_SLAVE_CTRL_tmp.vhd",
+          "line": 71,
+          "kind": "alias"
+        }
+      ],
+      "O": []
+    },
+    "$abc$697$blif$697$17": {
+      "I0": [],
+      "I1": [
+        {
+          "name": "spi_slave.addr_count",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_TEST_LOGIC_1V3\\src\\SPI_SLAVE_CTRL_tmp.vhd",
+          "line": 63,
+          "kind": "alias"
+        }
+      ],
+      "I2": [
+        {
+          "name": "spi_slave.rx_begin_flag",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_TEST_LOGIC_1V3\\src\\SPI_SLAVE_CTRL_tmp.vhd",
+          "line": 70,
+          "kind": "alias"
+        }
+      ],
+      "I3": [
+        {
+          "name": "spi_slave.tx_begin_flag",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_TEST_LOGIC_1V3\\src\\SPI_SLAVE_CTRL_tmp.vhd",
+          "line": 71,
+          "kind": "alias"
+        }
+      ],
+      "O": []
+    },
+    "$abc$697$blif$697$18": {
+      "I0": [
+        {
+          "name": "spi_slave.rx_done_flag",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_TEST_LOGIC_1V3\\src\\SPI_SLAVE_CTRL_tmp.vhd",
+          "line": 72,
+          "kind": "alias"
+        }
+      ],
+      "I1": [
+        {
+          "name": "spi_slave.rx_begin_flag",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_TEST_LOGIC_1V3\\src\\SPI_SLAVE_CTRL_tmp.vhd",
+          "line": 70,
+          "kind": "alias"
+        }
+      ],
+      "O": []
+    },
+    "$abc$697$blif$697$19": {
+      "I0": [
+        {
+          "name": "spi_slave.rx_done_flag",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_TEST_LOGIC_1V3\\src\\SPI_SLAVE_CTRL_tmp.vhd",
+          "line": 72,
+          "kind": "alias"
+        }
+      ],
+      "I1": [
+        {
+          "name": "spi_slave.rx_begin_flag",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_TEST_LOGIC_1V3\\src\\SPI_SLAVE_CTRL_tmp.vhd",
+          "line": 70,
+          "kind": "alias"
+        }
+      ],
+      "I2": [],
+      "I3": [],
+      "O": []
+    },
+    "$abc$697$blif$697$2": {
+      "I0": [
+        {
+          "name": "spi_slave.read_mode_flag",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_TEST_LOGIC_1V3\\src\\SPI_SLAVE_CTRL_tmp.vhd",
+          "line": 74,
+          "kind": "alias"
+        }
+      ],
+      "O": []
+    },
+    "$abc$697$blif$697$20": {
+      "I0": [
+        {
+          "name": "spi_slave.addr_valid_sync",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_TEST_LOGIC_1V3\\src\\SPI_SLAVE_CTRL_tmp.vhd",
+          "line": 83,
+          "kind": "alias"
+        }
+      ],
+      "I1": [
+        {
+          "name": "spi_slave.addr_valid_prev",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_TEST_LOGIC_1V3\\src\\SPI_SLAVE_CTRL_tmp.vhd",
+          "line": 84,
+          "kind": "alias"
+        }
+      ],
+      "O": []
+    },
+    "$abc$697$blif$697$21": {
+      "I0": [],
+      "I1": [],
+      "I2": [
+        {
+          "name": "spi_slave.rx_valid_prev",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_TEST_LOGIC_1V3\\src\\SPI_SLAVE_CTRL_tmp.vhd",
+          "line": 79,
+          "kind": "alias"
+        }
+      ],
+      "I3": [
+        {
+          "name": "spi_slave.rx_valid_sync",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_TEST_LOGIC_1V3\\src\\SPI_SLAVE_CTRL_tmp.vhd",
+          "line": 78,
+          "kind": "alias"
+        }
+      ],
+      "O": []
+    },
+    "$abc$697$blif$697$22": {
+      "I0": [],
+      "I1": [
+        {
+          "name": "spi_slave.rx_done_flag",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_TEST_LOGIC_1V3\\src\\SPI_SLAVE_CTRL_tmp.vhd",
+          "line": 72,
+          "kind": "alias"
+        }
+      ],
+      "I2": [
+        {
+          "name": "spi_slave.rx_begin_flag",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_TEST_LOGIC_1V3\\src\\SPI_SLAVE_CTRL_tmp.vhd",
+          "line": 70,
+          "kind": "alias"
+        }
+      ],
+      "I3": [],
+      "O": []
+    },
+    "$abc$697$blif$697$23": {
+      "I0": [],
+      "I1": [
+        {
+          "name": "spi_slave.rx_done_flag",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_TEST_LOGIC_1V3\\src\\SPI_SLAVE_CTRL_tmp.vhd",
+          "line": 72,
+          "kind": "alias"
+        }
+      ],
+      "I2": [
+        {
+          "name": "spi_slave.rx_begin_flag",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_TEST_LOGIC_1V3\\src\\SPI_SLAVE_CTRL_tmp.vhd",
+          "line": 70,
+          "kind": "alias"
+        }
+      ],
+      "I3": [],
+      "O": []
+    },
+    "$abc$697$blif$697$24": {
+      "D0": [],
+      "D1": [
+        {
+          "name": "bram_spi_data",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_TEST_LOGIC_1V3\\src\\spi_test_logic_1v3_top.vhdl",
+          "line": 80,
+          "kind": "exact"
+        }
+      ],
+      "S0": [],
+      "Y": []
+    },
+    "$abc$697$blif$697$25": {
+      "I0": [],
+      "I1": [
+        {
+          "name": "spi_slave.tx_done_flag",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_TEST_LOGIC_1V3\\src\\SPI_SLAVE_CTRL_tmp.vhd",
+          "line": 73,
+          "kind": "alias"
+        }
+      ],
+      "I2": [
+        {
+          "name": "spi_slave.tx_begin_flag",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_TEST_LOGIC_1V3\\src\\SPI_SLAVE_CTRL_tmp.vhd",
+          "line": 71,
+          "kind": "alias"
+        }
+      ],
+      "I3": [],
+      "O": []
+    },
+    "$abc$697$blif$697$26": {
+      "D0": [],
+      "D1": [
+        {
+          "name": "bram_spi_data",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_TEST_LOGIC_1V3\\src\\spi_test_logic_1v3_top.vhdl",
+          "line": 80,
+          "kind": "exact"
+        }
+      ],
+      "S0": [],
+      "Y": []
+    },
+    "$abc$697$blif$697$27": {
+      "I0": [],
+      "I1": [
+        {
+          "name": "bram_spi_data",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_TEST_LOGIC_1V3\\src\\spi_test_logic_1v3_top.vhdl",
+          "line": 80,
+          "kind": "exact"
+        }
+      ],
+      "O": []
+    },
+    "$abc$697$blif$697$28": {
+      "D0": [],
+      "D1": [
+        {
+          "name": "bram_spi_data",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_TEST_LOGIC_1V3\\src\\spi_test_logic_1v3_top.vhdl",
+          "line": 80,
+          "kind": "exact"
+        }
+      ],
+      "S0": [],
+      "Y": []
+    },
+    "$abc$697$blif$697$29": {
+      "D0": [],
+      "D1": [
+        {
+          "name": "bram_spi_data",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_TEST_LOGIC_1V3\\src\\spi_test_logic_1v3_top.vhdl",
+          "line": 80,
+          "kind": "exact"
+        }
+      ],
+      "S0": [],
+      "Y": []
+    },
+    "$abc$697$blif$697$30": {
+      "D0": [],
+      "D1": [
+        {
+          "name": "bram_spi_data",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_TEST_LOGIC_1V3\\src\\spi_test_logic_1v3_top.vhdl",
+          "line": 80,
+          "kind": "exact"
+        }
+      ],
+      "S0": [],
+      "Y": []
+    },
+    "$abc$697$blif$697$31": {
+      "D0": [],
+      "D1": [
+        {
+          "name": "bram_spi_data",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_TEST_LOGIC_1V3\\src\\spi_test_logic_1v3_top.vhdl",
+          "line": 80,
+          "kind": "exact"
+        }
+      ],
+      "S0": [],
+      "Y": []
+    },
+    "$abc$697$blif$697$32": {
+      "D0": [],
+      "D1": [
+        {
+          "name": "bram_spi_data",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_TEST_LOGIC_1V3\\src\\spi_test_logic_1v3_top.vhdl",
+          "line": 80,
+          "kind": "exact"
+        }
+      ],
+      "S0": [],
+      "Y": []
+    },
+    "$abc$697$blif$697$33": {
+      "D0": [],
+      "D1": [
+        {
+          "name": "bram_spi_data",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_TEST_LOGIC_1V3\\src\\spi_test_logic_1v3_top.vhdl",
+          "line": 80,
+          "kind": "exact"
+        }
+      ],
+      "S0": [],
+      "Y": []
+    },
+    "$abc$697$blif$697$34": {
+      "D0": [],
+      "D1": [
+        {
+          "name": "bram_spi_data",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_TEST_LOGIC_1V3\\src\\spi_test_logic_1v3_top.vhdl",
+          "line": 80,
+          "kind": "exact"
+        }
+      ],
+      "S0": [],
+      "Y": []
+    },
+    "$abc$697$blif$697$35": {
+      "D0": [],
+      "D1": [
+        {
+          "name": "bram_spi_data",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_TEST_LOGIC_1V3\\src\\spi_test_logic_1v3_top.vhdl",
+          "line": 80,
+          "kind": "exact"
+        }
+      ],
+      "S0": [],
+      "Y": []
+    },
+    "$abc$697$blif$697$36": {
+      "D0": [],
+      "D1": [
+        {
+          "name": "bram_spi_data",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_TEST_LOGIC_1V3\\src\\spi_test_logic_1v3_top.vhdl",
+          "line": 80,
+          "kind": "exact"
+        }
+      ],
+      "S0": [],
+      "Y": []
+    },
+    "$abc$697$blif$697$37": {
+      "D0": [],
+      "D1": [
+        {
+          "name": "bram_spi_data",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_TEST_LOGIC_1V3\\src\\spi_test_logic_1v3_top.vhdl",
+          "line": 80,
+          "kind": "exact"
+        }
+      ],
+      "S0": [],
+      "Y": []
+    },
+    "$abc$697$blif$697$38": {
+      "D0": [],
+      "D1": [
+        {
+          "name": "bram_spi_data",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_TEST_LOGIC_1V3\\src\\spi_test_logic_1v3_top.vhdl",
+          "line": 80,
+          "kind": "exact"
+        }
+      ],
+      "S0": [],
+      "Y": []
+    },
+    "$abc$697$blif$697$39": {
+      "D0": [],
+      "D1": [
+        {
+          "name": "bram_spi_data",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_TEST_LOGIC_1V3\\src\\spi_test_logic_1v3_top.vhdl",
+          "line": 80,
+          "kind": "exact"
+        }
+      ],
+      "S0": [],
+      "Y": []
+    },
+    "$abc$697$blif$697$40": {
+      "D0": [],
+      "D1": [
+        {
+          "name": "bram_spi_data",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_TEST_LOGIC_1V3\\src\\spi_test_logic_1v3_top.vhdl",
+          "line": 80,
+          "kind": "exact"
+        }
+      ],
+      "S0": [],
+      "Y": []
+    },
+    "$abc$697$blif$697$41": {
+      "D0": [],
+      "D1": [
+        {
+          "name": "bram_spi_data",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_TEST_LOGIC_1V3\\src\\spi_test_logic_1v3_top.vhdl",
+          "line": 80,
+          "kind": "exact"
+        }
+      ],
+      "S0": [],
+      "Y": []
+    },
+    "$abc$697$blif$697$42": {
+      "D0": [],
+      "D1": [
+        {
+          "name": "bram_spi_data",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_TEST_LOGIC_1V3\\src\\spi_test_logic_1v3_top.vhdl",
+          "line": 80,
+          "kind": "exact"
+        }
+      ],
+      "S0": [],
+      "Y": []
+    },
+    "$abc$697$blif$697$43": {
+      "D0": [],
+      "D1": [
+        {
+          "name": "bram_spi_data",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_TEST_LOGIC_1V3\\src\\spi_test_logic_1v3_top.vhdl",
+          "line": 80,
+          "kind": "exact"
+        }
+      ],
+      "S0": [],
+      "Y": []
+    },
+    "$abc$697$blif$697$44": {
+      "D0": [],
+      "D1": [
+        {
+          "name": "bram_spi_data",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_TEST_LOGIC_1V3\\src\\spi_test_logic_1v3_top.vhdl",
+          "line": 80,
+          "kind": "exact"
+        }
+      ],
+      "S0": [],
+      "Y": []
+    },
+    "$abc$697$blif$697$45": {
+      "D0": [],
+      "D1": [
+        {
+          "name": "bram_spi_data",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_TEST_LOGIC_1V3\\src\\spi_test_logic_1v3_top.vhdl",
+          "line": 80,
+          "kind": "exact"
+        }
+      ],
+      "S0": [],
+      "Y": []
+    },
+    "$abc$697$blif$697$46": {
+      "D0": [],
+      "D1": [
+        {
+          "name": "bram_spi_data",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_TEST_LOGIC_1V3\\src\\spi_test_logic_1v3_top.vhdl",
+          "line": 80,
+          "kind": "exact"
+        }
+      ],
+      "S0": [],
+      "Y": []
+    },
+    "$abc$697$blif$697$47": {
+      "D0": [],
+      "D1": [
+        {
+          "name": "bram_spi_data",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_TEST_LOGIC_1V3\\src\\spi_test_logic_1v3_top.vhdl",
+          "line": 80,
+          "kind": "exact"
+        }
+      ],
+      "S0": [],
+      "Y": []
+    },
+    "$abc$697$blif$697$48": {
+      "D0": [],
+      "D1": [
+        {
+          "name": "bram_spi_data",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_TEST_LOGIC_1V3\\src\\spi_test_logic_1v3_top.vhdl",
+          "line": 80,
+          "kind": "exact"
+        }
+      ],
+      "S0": [],
+      "Y": []
+    },
+    "$abc$697$blif$697$49": {
+      "D0": [],
+      "D1": [
+        {
+          "name": "bram_spi_data",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_TEST_LOGIC_1V3\\src\\spi_test_logic_1v3_top.vhdl",
+          "line": 80,
+          "kind": "exact"
+        }
+      ],
+      "S0": [],
+      "Y": []
+    },
+    "$abc$697$blif$697$5": {
+      "I0": [
+        {
+          "name": "spi_slave.rx_valid_tgl",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_TEST_LOGIC_1V3\\src\\SPI_SLAVE_CTRL_tmp.vhd",
+          "line": 76,
+          "kind": "alias"
+        }
+      ],
+      "O": []
+    },
+    "$abc$697$blif$697$50": {
+      "D0": [],
+      "D1": [
+        {
+          "name": "bram_spi_data",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_TEST_LOGIC_1V3\\src\\spi_test_logic_1v3_top.vhdl",
+          "line": 80,
+          "kind": "exact"
+        }
+      ],
+      "S0": [],
+      "Y": []
+    },
+    "$abc$697$blif$697$51": {
+      "D0": [],
+      "D1": [
+        {
+          "name": "bram_spi_data",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_TEST_LOGIC_1V3\\src\\spi_test_logic_1v3_top.vhdl",
+          "line": 80,
+          "kind": "exact"
+        }
+      ],
+      "S0": [],
+      "Y": []
+    },
+    "$abc$697$blif$697$52": {
+      "D0": [],
+      "D1": [
+        {
+          "name": "bram_spi_data",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_TEST_LOGIC_1V3\\src\\spi_test_logic_1v3_top.vhdl",
+          "line": 80,
+          "kind": "exact"
+        }
+      ],
+      "S0": [],
+      "Y": []
+    },
+    "$abc$697$blif$697$53": {
+      "D0": [],
+      "D1": [
+        {
+          "name": "bram_spi_data",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_TEST_LOGIC_1V3\\src\\spi_test_logic_1v3_top.vhdl",
+          "line": 80,
+          "kind": "exact"
+        }
+      ],
+      "S0": [],
+      "Y": []
+    },
+    "$abc$697$blif$697$54": {
+      "D0": [],
+      "D1": [
+        {
+          "name": "bram_spi_data",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_TEST_LOGIC_1V3\\src\\spi_test_logic_1v3_top.vhdl",
+          "line": 80,
+          "kind": "exact"
+        }
+      ],
+      "S0": [],
+      "Y": []
+    },
+    "$abc$697$blif$697$55": {
+      "D0": [],
+      "D1": [
+        {
+          "name": "bram_spi_data",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_TEST_LOGIC_1V3\\src\\spi_test_logic_1v3_top.vhdl",
+          "line": 80,
+          "kind": "exact"
+        }
+      ],
+      "S0": [],
+      "Y": []
+    },
+    "$abc$697$blif$697$56": {
+      "D0": [],
+      "D1": [
+        {
+          "name": "bram_spi_data",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_TEST_LOGIC_1V3\\src\\spi_test_logic_1v3_top.vhdl",
+          "line": 80,
+          "kind": "exact"
+        }
+      ],
+      "S0": [],
+      "Y": []
+    },
+    "$abc$697$blif$697$6": {
+      "I0": [
+        {
+          "name": "spi_slave.addr_valid_tgl",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_TEST_LOGIC_1V3\\src\\SPI_SLAVE_CTRL_tmp.vhd",
+          "line": 81,
+          "kind": "alias"
+        }
+      ],
+      "O": []
+    },
+    "$abc$697$blif$697$9": {
+      "I0": [
+        {
+          "name": "spi_slave.tx_done_flag",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_TEST_LOGIC_1V3\\src\\SPI_SLAVE_CTRL_tmp.vhd",
+          "line": 73,
+          "kind": "alias"
+        }
+      ],
+      "I1": [
+        {
+          "name": "spi_slave.tx_begin_flag",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_TEST_LOGIC_1V3\\src\\SPI_SLAVE_CTRL_tmp.vhd",
+          "line": 71,
+          "kind": "alias"
+        }
+      ],
+      "O": []
+    },
+    "$auto$ff.cc:337:slice$211": {
+      "CLK": [],
+      "D": [],
+      "EN": [],
+      "Q": [
+        {
+          "name": "spi_slave.addr_count",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_TEST_LOGIC_1V3\\src\\SPI_SLAVE_CTRL_tmp.vhd",
+          "line": 63,
+          "kind": "alias"
+        }
+      ],
+      "SR": []
+    },
+    "$auto$ff.cc:337:slice$212": {
+      "CLK": [],
+      "D": [
+        {
+          "name": "spi_slave.addr_count",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_TEST_LOGIC_1V3\\src\\SPI_SLAVE_CTRL_tmp.vhd",
+          "line": 63,
+          "kind": "alias"
+        }
+      ],
+      "EN": [],
+      "Q": [
+        {
+          "name": "spi_slave.addr_count",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_TEST_LOGIC_1V3\\src\\SPI_SLAVE_CTRL_tmp.vhd",
+          "line": 63,
+          "kind": "alias"
+        }
+      ],
+      "SR": []
+    },
+    "$auto$ff.cc:337:slice$213": {
+      "CLK": [],
+      "D": [
+        {
+          "name": "spi_slave.addr_count",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_TEST_LOGIC_1V3\\src\\SPI_SLAVE_CTRL_tmp.vhd",
+          "line": 63,
+          "kind": "alias"
+        }
+      ],
+      "EN": [],
+      "Q": [
+        {
+          "name": "spi_slave.addr_count",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_TEST_LOGIC_1V3\\src\\SPI_SLAVE_CTRL_tmp.vhd",
+          "line": 63,
+          "kind": "alias"
+        }
+      ],
+      "SR": []
+    },
+    "$auto$ff.cc:337:slice$214": {
+      "CLK": [],
+      "D": [
+        {
+          "name": "spi_slave.addr_count",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_TEST_LOGIC_1V3\\src\\SPI_SLAVE_CTRL_tmp.vhd",
+          "line": 63,
+          "kind": "alias"
+        }
+      ],
+      "EN": [],
+      "Q": [
+        {
+          "name": "spi_slave.addr_count",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_TEST_LOGIC_1V3\\src\\SPI_SLAVE_CTRL_tmp.vhd",
+          "line": 63,
+          "kind": "alias"
+        }
+      ],
+      "SR": []
+    },
+    "$auto$ff.cc:337:slice$215": {
+      "CLK": [],
+      "D": [
+        {
+          "name": "spi_slave.addr_count",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_TEST_LOGIC_1V3\\src\\SPI_SLAVE_CTRL_tmp.vhd",
+          "line": 63,
+          "kind": "alias"
+        }
+      ],
+      "EN": [],
+      "Q": [
+        {
+          "name": "spi_slave.addr_count",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_TEST_LOGIC_1V3\\src\\SPI_SLAVE_CTRL_tmp.vhd",
+          "line": 63,
+          "kind": "alias"
+        }
+      ],
+      "SR": []
+    },
+    "$auto$ff.cc:337:slice$216": {
+      "CLK": [],
+      "D": [
+        {
+          "name": "spi_slave.addr_count",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_TEST_LOGIC_1V3\\src\\SPI_SLAVE_CTRL_tmp.vhd",
+          "line": 63,
+          "kind": "alias"
+        }
+      ],
+      "EN": [],
+      "Q": [
+        {
+          "name": "spi_slave.addr_count",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_TEST_LOGIC_1V3\\src\\SPI_SLAVE_CTRL_tmp.vhd",
+          "line": 63,
+          "kind": "alias"
+        }
+      ],
+      "SR": []
+    },
+    "$auto$ff.cc:337:slice$217": {
+      "CLK": [],
+      "D": [
+        {
+          "name": "spi_slave.addr_count",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_TEST_LOGIC_1V3\\src\\SPI_SLAVE_CTRL_tmp.vhd",
+          "line": 63,
+          "kind": "alias"
+        }
+      ],
+      "EN": [],
+      "Q": [
+        {
+          "name": "spi_slave.addr_count",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_TEST_LOGIC_1V3\\src\\SPI_SLAVE_CTRL_tmp.vhd",
+          "line": 63,
+          "kind": "alias"
+        }
+      ],
+      "SR": []
+    },
+    "$auto$ff.cc:337:slice$218": {
+      "CLK": [],
+      "D": [
+        {
+          "name": "spi_slave.addr_count",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_TEST_LOGIC_1V3\\src\\SPI_SLAVE_CTRL_tmp.vhd",
+          "line": 63,
+          "kind": "alias"
+        }
+      ],
+      "EN": [],
+      "Q": [
+        {
+          "name": "spi_slave.addr_count",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_TEST_LOGIC_1V3\\src\\SPI_SLAVE_CTRL_tmp.vhd",
+          "line": 63,
+          "kind": "alias"
+        }
+      ],
+      "SR": []
+    },
+    "$auto$ff.cc:337:slice$219": {
+      "CLK": [],
+      "D": [],
+      "EN": [],
+      "Q": [],
+      "SR": []
+    },
+    "$auto$ff.cc:337:slice$220": {
+      "CLK": [],
+      "D": [],
+      "EN": [],
+      "Q": [],
+      "SR": []
+    },
+    "$auto$ff.cc:337:slice$221": {
+      "CLK": [],
+      "D": [],
+      "EN": [],
+      "Q": [],
+      "SR": []
+    },
+    "$auto$ff.cc:337:slice$222": {
+      "CLK": [],
+      "D": [],
+      "EN": [],
+      "Q": [],
+      "SR": []
+    },
+    "$auto$ff.cc:337:slice$223": {
+      "CLK": [],
+      "D": [],
+      "EN": [],
+      "Q": [],
+      "SR": []
+    },
+    "$auto$ff.cc:337:slice$224": {
+      "CLK": [],
+      "D": [],
+      "EN": [],
+      "Q": [],
+      "SR": []
+    },
+    "$auto$ff.cc:337:slice$225": {
+      "CLK": [],
+      "D": [],
+      "EN": [],
+      "Q": [],
+      "SR": []
+    },
+    "$auto$ff.cc:337:slice$226": {
+      "CLK": [],
+      "D": [],
+      "EN": [],
+      "Q": [],
+      "SR": []
+    },
+    "$auto$ff.cc:337:slice$227": {
+      "CLK": [],
+      "D": [],
+      "EN": [],
+      "Q": [],
+      "SR": []
+    },
+    "$auto$ff.cc:337:slice$228": {
+      "CLK": [],
+      "D": [],
+      "EN": [],
+      "Q": [],
+      "SR": []
+    },
+    "$auto$ff.cc:337:slice$229": {
+      "CLK": [],
+      "D": [],
+      "EN": [],
+      "Q": [],
+      "SR": []
+    },
+    "$auto$ff.cc:337:slice$230": {
+      "CLK": [],
+      "D": [],
+      "EN": [],
+      "Q": [],
+      "SR": []
+    },
+    "$auto$ff.cc:337:slice$231": {
+      "CLK": [],
+      "D": [],
+      "EN": [],
+      "Q": [],
+      "SR": []
+    },
+    "$auto$ff.cc:337:slice$232": {
+      "CLK": [],
+      "D": [],
+      "EN": [],
+      "Q": [],
+      "SR": []
+    },
+    "$auto$ff.cc:337:slice$233": {
+      "CLK": [],
+      "D": [],
+      "EN": [],
+      "Q": [],
+      "SR": []
+    },
+    "$auto$ff.cc:337:slice$234": {
+      "CLK": [],
+      "D": [],
+      "EN": [],
+      "Q": [],
+      "SR": []
+    },
+    "$auto$ff.cc:337:slice$235": {
+      "CLK": [],
+      "D": [],
+      "EN": [],
+      "Q": [],
+      "SR": []
+    },
+    "$auto$ff.cc:337:slice$236": {
+      "CLK": [],
+      "D": [],
+      "EN": [],
+      "Q": [],
+      "SR": []
+    },
+    "$auto$ff.cc:337:slice$237": {
+      "CLK": [],
+      "D": [],
+      "EN": [],
+      "Q": [],
+      "SR": []
+    },
+    "$auto$ff.cc:337:slice$238": {
+      "CLK": [],
+      "D": [],
+      "EN": [],
+      "Q": [],
+      "SR": []
+    },
+    "$auto$ff.cc:337:slice$239": {
+      "CLK": [],
+      "D": [],
+      "EN": [],
+      "Q": [],
+      "SR": []
+    },
+    "$auto$ff.cc:337:slice$240": {
+      "CLK": [],
+      "D": [],
+      "EN": [],
+      "Q": [],
+      "SR": []
+    },
+    "$auto$ff.cc:337:slice$241": {
+      "CLK": [],
+      "D": [],
+      "EN": [],
+      "Q": [],
+      "SR": []
+    },
+    "$auto$ff.cc:337:slice$242": {
+      "CLK": [],
+      "D": [],
+      "EN": [],
+      "Q": [],
+      "SR": []
+    },
+    "$auto$ff.cc:337:slice$243": {
+      "CLK": [],
+      "D": [],
+      "EN": [],
+      "Q": [],
+      "SR": []
+    },
+    "$auto$ff.cc:337:slice$244": {
+      "CLK": [],
+      "D": [],
+      "EN": [],
+      "Q": [],
+      "SR": []
+    },
+    "$auto$ff.cc:337:slice$245": {
+      "CLK": [],
+      "D": [],
+      "EN": [],
+      "Q": [],
+      "SR": []
+    },
+    "$auto$ff.cc:337:slice$246": {
+      "CLK": [],
+      "D": [],
+      "EN": [],
+      "Q": [],
+      "SR": []
+    },
+    "$auto$ff.cc:337:slice$247": {
+      "CLK": [],
+      "D": [],
+      "EN": [],
+      "Q": [],
+      "SR": []
+    },
+    "$auto$ff.cc:337:slice$248": {
+      "CLK": [],
+      "D": [],
+      "EN": [],
+      "Q": [],
+      "SR": []
+    },
+    "$auto$ff.cc:337:slice$249": {
+      "CLK": [],
+      "D": [],
+      "EN": [],
+      "Q": [],
+      "SR": []
+    },
+    "$auto$ff.cc:337:slice$250": {
+      "CLK": [],
+      "D": [],
+      "EN": [],
+      "Q": [],
+      "SR": []
+    },
+    "$auto$ff.cc:337:slice$251": {
+      "CLK": [],
+      "D": [],
+      "EN": [],
+      "Q": [],
+      "SR": []
+    },
+    "$auto$ff.cc:337:slice$252": {
+      "CLK": [],
+      "D": [],
+      "EN": [],
+      "Q": [],
+      "SR": []
+    },
+    "$auto$ff.cc:337:slice$253": {
+      "CLK": [],
+      "D": [],
+      "EN": [],
+      "Q": [],
+      "SR": []
+    },
+    "$auto$ff.cc:337:slice$254": {
+      "CLK": [],
+      "D": [],
+      "EN": [],
+      "Q": [],
+      "SR": []
+    },
+    "$auto$ff.cc:337:slice$255": {
+      "CLK": [],
+      "D": [],
+      "EN": [],
+      "Q": [],
+      "SR": []
+    },
+    "$auto$ff.cc:337:slice$256": {
+      "CLK": [],
+      "D": [],
+      "EN": [],
+      "Q": [],
+      "SR": []
+    },
+    "$auto$ff.cc:337:slice$257": {
+      "CLK": [],
+      "D": [],
+      "EN": [],
+      "Q": [],
+      "SR": []
+    },
+    "$auto$ff.cc:337:slice$258": {
+      "CLK": [],
+      "D": [],
+      "EN": [],
+      "Q": [],
+      "SR": []
+    },
+    "$auto$ff.cc:337:slice$259": {
+      "CLK": [],
+      "D": [],
+      "EN": [],
+      "Q": [],
+      "SR": []
+    },
+    "$auto$ff.cc:337:slice$260": {
+      "CLK": [],
+      "D": [],
+      "EN": [],
+      "Q": [],
+      "SR": []
+    },
+    "$auto$ff.cc:337:slice$261": {
+      "CLK": [],
+      "D": [],
+      "EN": [],
+      "Q": [],
+      "SR": []
+    },
+    "$auto$ff.cc:337:slice$262": {
+      "CLK": [],
+      "D": [],
+      "EN": [],
+      "Q": [],
+      "SR": []
+    },
+    "$auto$ff.cc:337:slice$263": {
+      "CLK": [],
+      "D": [],
+      "EN": [],
+      "Q": [],
+      "SR": []
+    },
+    "$auto$ff.cc:337:slice$264": {
+      "CLK": [],
+      "D": [],
+      "EN": [],
+      "Q": [],
+      "SR": []
+    },
+    "$auto$ff.cc:337:slice$265": {
+      "CLK": [],
+      "D": [],
+      "EN": [],
+      "Q": [],
+      "SR": []
+    },
+    "$auto$ff.cc:337:slice$266": {
+      "CLK": [],
+      "D": [],
+      "EN": [],
+      "Q": [],
+      "SR": []
+    },
+    "$auto$ff.cc:337:slice$267": {
+      "CLK": [],
+      "D": [],
+      "EN": [],
+      "Q": [],
+      "SR": []
+    },
+    "$auto$ff.cc:337:slice$268": {
+      "CLK": [],
+      "D": [],
+      "EN": [],
+      "Q": [],
+      "SR": []
+    },
+    "$auto$ff.cc:337:slice$269": {
+      "CLK": [],
+      "D": [],
+      "EN": [],
+      "Q": [],
+      "SR": []
+    },
+    "$auto$ff.cc:337:slice$270": {
+      "CLK": [],
+      "D": [],
+      "EN": [],
+      "Q": [],
+      "SR": []
+    },
+    "$auto$ff.cc:337:slice$271": {
+      "CLK": [],
+      "D": [],
+      "EN": [],
+      "Q": [],
+      "SR": []
+    },
+    "$auto$ff.cc:337:slice$272": {
+      "CLK": [],
+      "D": [],
+      "EN": [],
+      "Q": [],
+      "SR": []
+    },
+    "$auto$ff.cc:337:slice$273": {
+      "CLK": [],
+      "D": [],
+      "EN": [],
+      "Q": [],
+      "SR": []
+    },
+    "$auto$ff.cc:337:slice$274": {
+      "CLK": [],
+      "D": [],
+      "EN": [],
+      "Q": [],
+      "SR": []
+    },
+    "$auto$ff.cc:337:slice$275": {
+      "CLK": [],
+      "D": [],
+      "EN": [],
+      "Q": [],
+      "SR": []
+    },
+    "$auto$ff.cc:337:slice$276": {
+      "CLK": [],
+      "D": [],
+      "EN": [],
+      "Q": [],
+      "SR": []
+    },
+    "$auto$ff.cc:337:slice$277": {
+      "CLK": [],
+      "D": [],
+      "EN": [],
+      "Q": [],
+      "SR": []
+    },
+    "$auto$ff.cc:337:slice$278": {
+      "CLK": [],
+      "D": [],
+      "EN": [],
+      "Q": [],
+      "SR": []
+    },
+    "$auto$ff.cc:337:slice$279": {
+      "CLK": [],
+      "D": [],
+      "EN": [],
+      "Q": [],
+      "SR": []
+    },
+    "$auto$ff.cc:337:slice$280": {
+      "CLK": [],
+      "D": [],
+      "EN": [],
+      "Q": [],
+      "SR": []
+    },
+    "$auto$ff.cc:337:slice$281": {
+      "CLK": [],
+      "D": [],
+      "EN": [],
+      "Q": [],
+      "SR": []
+    },
+    "$auto$ff.cc:337:slice$282": {
+      "CLK": [],
+      "D": [],
+      "EN": [],
+      "Q": [],
+      "SR": []
+    },
+    "$auto$ff.cc:337:slice$283": {
+      "CLK": [],
+      "D": [],
+      "EN": [],
+      "Q": [],
+      "SR": []
+    },
+    "$auto$ff.cc:337:slice$284": {
+      "CLK": [],
+      "D": [
+        {
+          "name": "spi_slave.addr_shift",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_TEST_LOGIC_1V3\\src\\SPI_SLAVE_CTRL_tmp.vhd",
+          "line": 56,
+          "kind": "alias"
+        }
+      ],
+      "EN": [],
+      "Q": [],
+      "SR": []
+    },
+    "$auto$ff.cc:337:slice$285": {
+      "CLK": [],
+      "D": [
+        {
+          "name": "spi_slave.addr_shift",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_TEST_LOGIC_1V3\\src\\SPI_SLAVE_CTRL_tmp.vhd",
+          "line": 56,
+          "kind": "alias"
+        }
+      ],
+      "EN": [],
+      "Q": [],
+      "SR": []
+    },
+    "$auto$ff.cc:337:slice$286": {
+      "CLK": [],
+      "D": [
+        {
+          "name": "spi_slave.addr_shift",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_TEST_LOGIC_1V3\\src\\SPI_SLAVE_CTRL_tmp.vhd",
+          "line": 56,
+          "kind": "alias"
+        }
+      ],
+      "EN": [],
+      "Q": [],
+      "SR": []
+    },
+    "$auto$ff.cc:337:slice$287": {
+      "CLK": [],
+      "D": [
+        {
+          "name": "spi_slave.addr_shift",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_TEST_LOGIC_1V3\\src\\SPI_SLAVE_CTRL_tmp.vhd",
+          "line": 56,
+          "kind": "alias"
+        }
+      ],
+      "EN": [],
+      "Q": [],
+      "SR": []
+    },
+    "$auto$ff.cc:337:slice$288": {
+      "CLK": [],
+      "D": [
+        {
+          "name": "spi_slave.addr_shift",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_TEST_LOGIC_1V3\\src\\SPI_SLAVE_CTRL_tmp.vhd",
+          "line": 56,
+          "kind": "alias"
+        }
+      ],
+      "EN": [],
+      "Q": [],
+      "SR": []
+    },
+    "$auto$ff.cc:337:slice$289": {
+      "CLK": [],
+      "D": [
+        {
+          "name": "spi_slave.addr_shift",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_TEST_LOGIC_1V3\\src\\SPI_SLAVE_CTRL_tmp.vhd",
+          "line": 56,
+          "kind": "alias"
+        }
+      ],
+      "EN": [],
+      "Q": [],
+      "SR": []
+    },
+    "$auto$ff.cc:337:slice$290": {
+      "CLK": [],
+      "D": [],
+      "EN": [],
+      "Q": [],
+      "SR": []
+    },
+    "$auto$ff.cc:337:slice$291": {
+      "CLK": [],
+      "D": [],
+      "EN": [],
+      "Q": [],
+      "SR": []
+    },
+    "$auto$ff.cc:337:slice$292": {
+      "CLK": [],
+      "D": [],
+      "EN": [],
+      "Q": [],
+      "SR": []
+    },
+    "$auto$ff.cc:337:slice$293": {
+      "CLK": [],
+      "D": [],
+      "EN": [],
+      "Q": [],
+      "SR": []
+    },
+    "$auto$ff.cc:337:slice$294": {
+      "CLK": [],
+      "D": [],
+      "EN": [],
+      "Q": [],
+      "SR": []
+    },
+    "$auto$ff.cc:337:slice$295": {
+      "CLK": [],
+      "D": [],
+      "EN": [],
+      "Q": [],
+      "SR": []
+    },
+    "$auto$ff.cc:337:slice$296": {
+      "CLK": [],
+      "D": [],
+      "EN": [],
+      "Q": [],
+      "SR": []
+    },
+    "$auto$ff.cc:337:slice$297": {
+      "CLK": [],
+      "D": [],
+      "EN": [],
+      "Q": [],
+      "SR": []
+    },
+    "$auto$ff.cc:337:slice$298": {
+      "CLK": [],
+      "D": [],
+      "EN": [],
+      "Q": [],
+      "SR": []
+    },
+    "$auto$ff.cc:337:slice$299": {
+      "CLK": [],
+      "D": [],
+      "EN": [],
+      "Q": [],
+      "SR": []
+    },
+    "$auto$ff.cc:337:slice$300": {
+      "CLK": [],
+      "D": [],
+      "EN": [],
+      "Q": [],
+      "SR": []
+    },
+    "$auto$ff.cc:337:slice$301": {
+      "CLK": [],
+      "D": [],
+      "EN": [],
+      "Q": [],
+      "SR": []
+    },
+    "$auto$ff.cc:337:slice$302": {
+      "CLK": [],
+      "D": [],
+      "EN": [],
+      "Q": [],
+      "SR": []
+    },
+    "$auto$ff.cc:337:slice$303": {
+      "CLK": [],
+      "D": [],
+      "EN": [],
+      "Q": [],
+      "SR": []
+    },
+    "$auto$ff.cc:337:slice$304": {
+      "CLK": [],
+      "D": [],
+      "EN": [],
+      "Q": [],
+      "SR": []
+    },
+    "$auto$ff.cc:337:slice$305": {
+      "CLK": [],
+      "D": [],
+      "EN": [],
+      "Q": [],
+      "SR": []
+    },
+    "$auto$ff.cc:337:slice$306": {
+      "CLK": [],
+      "D": [],
+      "EN": [],
+      "Q": [],
+      "SR": []
+    },
+    "$auto$ff.cc:337:slice$307": {
+      "CLK": [],
+      "D": [],
+      "EN": [],
+      "Q": [],
+      "SR": []
+    },
+    "$auto$ff.cc:337:slice$308": {
+      "CLK": [],
+      "D": [],
+      "EN": [],
+      "Q": [],
+      "SR": []
+    },
+    "$auto$ff.cc:337:slice$309": {
+      "CLK": [],
+      "D": [],
+      "EN": [],
+      "Q": [],
+      "SR": []
+    },
+    "$auto$ff.cc:337:slice$310": {
+      "CLK": [],
+      "D": [],
+      "EN": [],
+      "Q": [],
+      "SR": []
+    },
+    "$auto$ff.cc:337:slice$311": {
+      "CLK": [],
+      "D": [],
+      "EN": [],
+      "Q": [],
+      "SR": []
+    },
+    "$auto$ff.cc:337:slice$312": {
+      "CLK": [],
+      "D": [],
+      "EN": [],
+      "Q": [],
+      "SR": []
+    },
+    "$auto$ff.cc:337:slice$313": {
+      "CLK": [],
+      "D": [],
+      "EN": [],
+      "Q": [],
+      "SR": []
+    },
+    "$auto$ff.cc:337:slice$314": {
+      "CLK": [],
+      "D": [],
+      "EN": [],
+      "Q": [],
+      "SR": []
+    },
+    "$auto$ff.cc:337:slice$315": {
+      "CLK": [],
+      "D": [],
+      "EN": [],
+      "Q": [],
+      "SR": []
+    },
+    "$auto$ff.cc:337:slice$316": {
+      "CLK": [],
+      "D": [],
+      "EN": [],
+      "Q": [],
+      "SR": []
+    },
+    "$auto$ff.cc:337:slice$317": {
+      "CLK": [],
+      "D": [],
+      "EN": [],
+      "Q": [],
+      "SR": []
+    },
+    "$auto$ff.cc:337:slice$318": {
+      "CLK": [],
+      "D": [],
+      "EN": [],
+      "Q": [],
+      "SR": []
+    },
+    "$auto$ff.cc:337:slice$319": {
+      "CLK": [],
+      "D": [],
+      "EN": [],
+      "Q": [],
+      "SR": []
+    },
+    "$auto$ff.cc:337:slice$320": {
+      "CLK": [],
+      "D": [],
+      "EN": [],
+      "Q": [],
+      "SR": []
+    },
+    "$auto$ff.cc:337:slice$321": {
+      "CLK": [],
+      "D": [],
+      "EN": [],
+      "Q": [],
+      "SR": []
+    },
+    "$auto$ff.cc:337:slice$322": {
+      "CLK": [],
+      "D": [],
+      "EN": [],
+      "Q": [
+        {
+          "name": "spi_slave.rx_begin_flag",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_TEST_LOGIC_1V3\\src\\SPI_SLAVE_CTRL_tmp.vhd",
+          "line": 70,
+          "kind": "alias"
+        }
+      ],
+      "SR": []
+    },
+    "$auto$ff.cc:337:slice$326": {
+      "CLK": [],
+      "D": [],
+      "EN": [],
+      "Q": [],
+      "SR": []
+    },
+    "$auto$ff.cc:337:slice$327": {
+      "CLK": [],
+      "D": [],
+      "EN": [],
+      "Q": [],
+      "SR": []
+    },
+    "$auto$ff.cc:337:slice$328": {
+      "CLK": [],
+      "D": [],
+      "EN": [],
+      "Q": [],
+      "SR": []
+    },
+    "$auto$ff.cc:337:slice$329": {
+      "CLK": [],
+      "D": [],
+      "EN": [],
+      "Q": [],
+      "SR": []
+    },
+    "$auto$ff.cc:337:slice$330": {
+      "CLK": [],
+      "D": [],
+      "EN": [],
+      "Q": [],
+      "SR": []
+    },
+    "$auto$ff.cc:337:slice$331": {
+      "CLK": [],
+      "D": [],
+      "EN": [],
+      "Q": [],
+      "SR": []
+    },
+    "$auto$ff.cc:337:slice$332": {
+      "CLK": [],
+      "D": [],
+      "EN": [],
+      "Q": [],
+      "SR": []
+    },
+    "$auto$ff.cc:337:slice$333": {
+      "CLK": [],
+      "D": [],
+      "EN": [],
+      "Q": [],
+      "SR": []
+    },
+    "$auto$ff.cc:337:slice$334": {
+      "CLK": [],
+      "D": [],
+      "EN": [],
+      "Q": [],
+      "SR": []
+    },
+    "$auto$ff.cc:337:slice$335": {
+      "CLK": [],
+      "D": [],
+      "EN": [],
+      "Q": [],
+      "SR": []
+    },
+    "$auto$ff.cc:337:slice$336": {
+      "CLK": [],
+      "D": [],
+      "EN": [],
+      "Q": [],
+      "SR": []
+    },
+    "$auto$ff.cc:337:slice$337": {
+      "CLK": [],
+      "D": [],
+      "EN": [],
+      "Q": [],
+      "SR": []
+    },
+    "$auto$ff.cc:337:slice$338": {
+      "CLK": [],
+      "D": [],
+      "EN": [],
+      "Q": [],
+      "SR": []
+    },
+    "$auto$ff.cc:337:slice$339": {
+      "CLK": [],
+      "D": [],
+      "EN": [],
+      "Q": [],
+      "SR": []
+    },
+    "$auto$ff.cc:337:slice$340": {
+      "CLK": [],
+      "D": [],
+      "EN": [],
+      "Q": [],
+      "SR": []
+    },
+    "$auto$ff.cc:337:slice$341": {
+      "CLK": [],
+      "D": [],
+      "EN": [],
+      "Q": [],
+      "SR": []
+    },
+    "$auto$ff.cc:337:slice$342": {
+      "CLK": [],
+      "D": [],
+      "EN": [],
+      "Q": [],
+      "SR": []
+    },
+    "$auto$ff.cc:337:slice$343": {
+      "CLK": [],
+      "D": [],
+      "EN": [],
+      "Q": [],
+      "SR": []
+    },
+    "$auto$ff.cc:337:slice$344": {
+      "CLK": [],
+      "D": [],
+      "EN": [],
+      "Q": [],
+      "SR": []
+    },
+    "$auto$ff.cc:337:slice$345": {
+      "CLK": [],
+      "D": [],
+      "EN": [],
+      "Q": [],
+      "SR": []
+    },
+    "$auto$ff.cc:337:slice$346": {
+      "CLK": [],
+      "D": [],
+      "EN": [],
+      "Q": [],
+      "SR": []
+    },
+    "$auto$ff.cc:337:slice$347": {
+      "CLK": [],
+      "D": [],
+      "EN": [],
+      "Q": [],
+      "SR": []
+    },
+    "$auto$ff.cc:337:slice$348": {
+      "CLK": [],
+      "D": [],
+      "EN": [],
+      "Q": [],
+      "SR": []
+    },
+    "$auto$ff.cc:337:slice$349": {
+      "CLK": [],
+      "D": [],
+      "EN": [],
+      "Q": [],
+      "SR": []
+    },
+    "$auto$ff.cc:337:slice$350": {
+      "CLK": [],
+      "D": [],
+      "EN": [],
+      "Q": [],
+      "SR": []
+    },
+    "$auto$ff.cc:337:slice$351": {
+      "CLK": [],
+      "D": [],
+      "EN": [],
+      "Q": [],
+      "SR": []
+    },
+    "$auto$ff.cc:337:slice$352": {
+      "CLK": [],
+      "D": [],
+      "EN": [],
+      "Q": [],
+      "SR": []
+    },
+    "$auto$ff.cc:337:slice$353": {
+      "CLK": [],
+      "D": [],
+      "EN": [],
+      "Q": [],
+      "SR": []
+    },
+    "$auto$ff.cc:337:slice$354": {
+      "CLK": [],
+      "D": [],
+      "EN": [],
+      "Q": [],
+      "SR": []
+    },
+    "$auto$ff.cc:337:slice$355": {
+      "CLK": [],
+      "D": [],
+      "EN": [],
+      "Q": [],
+      "SR": []
+    },
+    "$auto$ff.cc:337:slice$356": {
+      "CLK": [],
+      "D": [],
+      "EN": [],
+      "Q": [],
+      "SR": []
+    },
+    "$auto$ff.cc:337:slice$357": {
+      "CLK": [],
+      "D": [],
+      "EN": [],
+      "Q": [
+        {
+          "name": "spi_slave.tx_begin_flag",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_TEST_LOGIC_1V3\\src\\SPI_SLAVE_CTRL_tmp.vhd",
+          "line": 71,
+          "kind": "alias"
+        }
+      ],
+      "SR": []
+    },
+    "$auto$ff.cc:337:slice$358": {
+      "CLK": [],
+      "D": [],
+      "EN": [],
+      "Q": [
+        {
+          "name": "spi_slave.addr_shift",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_TEST_LOGIC_1V3\\src\\SPI_SLAVE_CTRL_tmp.vhd",
+          "line": 56,
+          "kind": "alias"
+        }
+      ],
+      "SR": []
+    },
+    "$auto$ff.cc:337:slice$359": {
+      "CLK": [],
+      "D": [
+        {
+          "name": "spi_slave.addr_shift",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_TEST_LOGIC_1V3\\src\\SPI_SLAVE_CTRL_tmp.vhd",
+          "line": 56,
+          "kind": "alias"
+        }
+      ],
+      "EN": [],
+      "Q": [
+        {
+          "name": "spi_slave.addr_shift",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_TEST_LOGIC_1V3\\src\\SPI_SLAVE_CTRL_tmp.vhd",
+          "line": 56,
+          "kind": "alias"
+        }
+      ],
+      "SR": []
+    },
+    "$auto$ff.cc:337:slice$360": {
+      "CLK": [],
+      "D": [
+        {
+          "name": "spi_slave.addr_shift",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_TEST_LOGIC_1V3\\src\\SPI_SLAVE_CTRL_tmp.vhd",
+          "line": 56,
+          "kind": "alias"
+        }
+      ],
+      "EN": [],
+      "Q": [
+        {
+          "name": "spi_slave.addr_shift",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_TEST_LOGIC_1V3\\src\\SPI_SLAVE_CTRL_tmp.vhd",
+          "line": 56,
+          "kind": "alias"
+        }
+      ],
+      "SR": []
+    },
+    "$auto$ff.cc:337:slice$361": {
+      "CLK": [],
+      "D": [
+        {
+          "name": "spi_slave.addr_shift",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_TEST_LOGIC_1V3\\src\\SPI_SLAVE_CTRL_tmp.vhd",
+          "line": 56,
+          "kind": "alias"
+        }
+      ],
+      "EN": [],
+      "Q": [
+        {
+          "name": "spi_slave.addr_shift",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_TEST_LOGIC_1V3\\src\\SPI_SLAVE_CTRL_tmp.vhd",
+          "line": 56,
+          "kind": "alias"
+        }
+      ],
+      "SR": []
+    },
+    "$auto$ff.cc:337:slice$362": {
+      "CLK": [],
+      "D": [
+        {
+          "name": "spi_slave.addr_shift",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_TEST_LOGIC_1V3\\src\\SPI_SLAVE_CTRL_tmp.vhd",
+          "line": 56,
+          "kind": "alias"
+        }
+      ],
+      "EN": [],
+      "Q": [
+        {
+          "name": "spi_slave.addr_shift",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_TEST_LOGIC_1V3\\src\\SPI_SLAVE_CTRL_tmp.vhd",
+          "line": 56,
+          "kind": "alias"
+        }
+      ],
+      "SR": []
+    },
+    "$auto$ff.cc:337:slice$363": {
+      "CLK": [],
+      "D": [
+        {
+          "name": "spi_slave.addr_shift",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_TEST_LOGIC_1V3\\src\\SPI_SLAVE_CTRL_tmp.vhd",
+          "line": 56,
+          "kind": "alias"
+        }
+      ],
+      "EN": [],
+      "Q": [
+        {
+          "name": "spi_slave.addr_shift",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_TEST_LOGIC_1V3\\src\\SPI_SLAVE_CTRL_tmp.vhd",
+          "line": 56,
+          "kind": "alias"
+        }
+      ],
+      "SR": []
+    },
+    "$auto$ff.cc:337:slice$367": {
+      "CLK": [],
+      "D": [],
+      "EN": [],
+      "Q": [
+        {
+          "name": "spi_slave.rx_done_flag",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_TEST_LOGIC_1V3\\src\\SPI_SLAVE_CTRL_tmp.vhd",
+          "line": 72,
+          "kind": "alias"
+        }
+      ],
+      "SR": []
+    },
+    "$auto$ff.cc:337:slice$368": {
+      "CLK": [],
+      "D": [],
+      "EN": [],
+      "Q": [
+        {
+          "name": "spi_slave.tx_done_flag",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_TEST_LOGIC_1V3\\src\\SPI_SLAVE_CTRL_tmp.vhd",
+          "line": 73,
+          "kind": "alias"
+        }
+      ],
+      "SR": []
+    },
+    "$auto$ff.cc:337:slice$369": {
+      "CLK": [],
+      "D": [],
+      "EN": [],
+      "Q": [],
+      "SR": []
+    },
+    "$auto$ff.cc:337:slice$370": {
+      "CLK": [],
+      "D": [],
+      "EN": [],
+      "Q": [
+        {
+          "name": "spi_slave.read_mode_flag",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_TEST_LOGIC_1V3\\src\\SPI_SLAVE_CTRL_tmp.vhd",
+          "line": 74,
+          "kind": "alias"
+        }
+      ],
+      "SR": []
+    },
+    "$auto$ff.cc:337:slice$371": {
+      "CLK": [],
+      "D": [],
+      "EN": [],
+      "Q": [
+        {
+          "name": "spi_slave.rx_valid_tgl",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_TEST_LOGIC_1V3\\src\\SPI_SLAVE_CTRL_tmp.vhd",
+          "line": 76,
+          "kind": "alias"
+        }
+      ],
+      "SR": []
+    },
+    "$auto$ff.cc:337:slice$372": {
+      "CLK": [],
+      "D": [],
+      "EN": [],
+      "Q": [
+        {
+          "name": "spi_slave.addr_valid_tgl",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_TEST_LOGIC_1V3\\src\\SPI_SLAVE_CTRL_tmp.vhd",
+          "line": 81,
+          "kind": "alias"
+        }
+      ],
+      "SR": []
+    },
+    "$auto$ff.cc:337:slice$373": {
+      "CLK": [],
+      "D": [],
+      "EN": [],
+      "Q": [],
+      "SR": []
+    },
+    "$auto$ff.cc:337:slice$374": {
+      "CLK": [],
+      "D": [],
+      "EN": [],
+      "Q": [],
+      "SR": []
+    },
+    "$auto$ff.cc:337:slice$375": {
+      "CLK": [],
+      "D": [],
+      "EN": [],
+      "Q": [],
+      "SR": []
+    },
+    "$auto$ff.cc:337:slice$376": {
+      "CLK": [],
+      "D": [],
+      "EN": [],
+      "Q": [],
+      "SR": []
+    },
+    "$auto$ff.cc:337:slice$377": {
+      "CLK": [],
+      "D": [],
+      "EN": [],
+      "Q": [],
+      "SR": []
+    },
+    "$auto$ff.cc:337:slice$378": {
+      "CLK": [],
+      "D": [],
+      "EN": [],
+      "Q": [],
+      "SR": []
+    },
+    "$auto$ff.cc:337:slice$379": {
+      "CLK": [],
+      "D": [],
+      "EN": [],
+      "Q": [],
+      "SR": []
+    },
+    "$auto$ff.cc:337:slice$380": {
+      "CLK": [],
+      "D": [],
+      "EN": [],
+      "Q": [],
+      "SR": []
+    },
+    "$auto$ff.cc:337:slice$381": {
+      "CLK": [],
+      "D": [],
+      "EN": [],
+      "Q": [],
+      "SR": []
+    },
+    "$auto$ff.cc:337:slice$382": {
+      "CLK": [],
+      "D": [],
+      "EN": [],
+      "Q": [],
+      "SR": []
+    },
+    "$auto$ff.cc:337:slice$383": {
+      "CLK": [],
+      "D": [],
+      "EN": [],
+      "Q": [],
+      "SR": []
+    },
+    "$auto$ff.cc:337:slice$384": {
+      "CLK": [],
+      "D": [],
+      "EN": [],
+      "Q": [],
+      "SR": []
+    },
+    "$auto$ff.cc:337:slice$385": {
+      "CLK": [],
+      "D": [],
+      "EN": [],
+      "Q": [],
+      "SR": []
+    },
+    "$auto$ff.cc:337:slice$386": {
+      "CLK": [],
+      "D": [],
+      "EN": [],
+      "Q": [],
+      "SR": []
+    },
+    "$auto$ff.cc:337:slice$387": {
+      "CLK": [],
+      "D": [],
+      "EN": [],
+      "Q": [],
+      "SR": []
+    },
+    "$auto$ff.cc:337:slice$388": {
+      "CLK": [],
+      "D": [],
+      "EN": [],
+      "Q": [],
+      "SR": []
+    },
+    "$auto$ff.cc:337:slice$389": {
+      "CLK": [],
+      "D": [],
+      "EN": [],
+      "Q": [],
+      "SR": []
+    },
+    "$auto$ff.cc:337:slice$390": {
+      "CLK": [],
+      "D": [],
+      "EN": [],
+      "Q": [],
+      "SR": []
+    },
+    "$auto$ff.cc:337:slice$391": {
+      "CLK": [],
+      "D": [],
+      "EN": [],
+      "Q": [],
+      "SR": []
+    },
+    "$auto$ff.cc:337:slice$392": {
+      "CLK": [],
+      "D": [],
+      "EN": [],
+      "Q": [],
+      "SR": []
+    },
+    "$auto$ff.cc:337:slice$393": {
+      "CLK": [],
+      "D": [],
+      "EN": [],
+      "Q": [],
+      "SR": []
+    },
+    "$auto$ff.cc:337:slice$394": {
+      "CLK": [],
+      "D": [],
+      "EN": [],
+      "Q": [],
+      "SR": []
+    },
+    "$auto$ff.cc:337:slice$395": {
+      "CLK": [],
+      "D": [],
+      "EN": [],
+      "Q": [],
+      "SR": []
+    },
+    "$auto$ff.cc:337:slice$396": {
+      "CLK": [],
+      "D": [],
+      "EN": [],
+      "Q": [],
+      "SR": []
+    },
+    "$auto$ff.cc:337:slice$397": {
+      "CLK": [],
+      "D": [],
+      "EN": [],
+      "Q": [],
+      "SR": []
+    },
+    "$auto$ff.cc:337:slice$398": {
+      "CLK": [],
+      "D": [],
+      "EN": [],
+      "Q": [],
+      "SR": []
+    },
+    "$auto$ff.cc:337:slice$399": {
+      "CLK": [],
+      "D": [],
+      "EN": [],
+      "Q": [],
+      "SR": []
+    },
+    "$auto$ff.cc:337:slice$400": {
+      "CLK": [],
+      "D": [],
+      "EN": [],
+      "Q": [],
+      "SR": []
+    },
+    "$auto$ff.cc:337:slice$401": {
+      "CLK": [],
+      "D": [],
+      "EN": [],
+      "Q": [],
+      "SR": []
+    },
+    "$auto$ff.cc:337:slice$402": {
+      "CLK": [],
+      "D": [],
+      "EN": [],
+      "Q": [],
+      "SR": []
+    },
+    "$auto$ff.cc:337:slice$403": {
+      "CLK": [],
+      "D": [],
+      "EN": [],
+      "Q": [],
+      "SR": []
+    },
+    "$auto$ff.cc:337:slice$430": {
+      "CLK": [],
+      "D": [],
+      "EN": [],
+      "Q": [],
+      "SR": []
+    },
+    "$auto$ff.cc:337:slice$431": {
+      "CLK": [],
+      "D": [
+        {
+          "name": "spi_slave.rx_valid_tgl",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_TEST_LOGIC_1V3\\src\\SPI_SLAVE_CTRL_tmp.vhd",
+          "line": 76,
+          "kind": "alias"
+        }
+      ],
+      "EN": [],
+      "Q": [
+        {
+          "name": "spi_slave.rx_valid_meta",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_TEST_LOGIC_1V3\\src\\SPI_SLAVE_CTRL_tmp.vhd",
+          "line": 77,
+          "kind": "alias"
+        }
+      ],
+      "SR": []
+    },
+    "$auto$ff.cc:337:slice$432": {
+      "CLK": [],
+      "D": [
+        {
+          "name": "spi_slave.rx_valid_meta",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_TEST_LOGIC_1V3\\src\\SPI_SLAVE_CTRL_tmp.vhd",
+          "line": 77,
+          "kind": "alias"
+        }
+      ],
+      "EN": [],
+      "Q": [
+        {
+          "name": "spi_slave.rx_valid_sync",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_TEST_LOGIC_1V3\\src\\SPI_SLAVE_CTRL_tmp.vhd",
+          "line": 78,
+          "kind": "alias"
+        }
+      ],
+      "SR": []
+    },
+    "$auto$ff.cc:337:slice$433": {
+      "CLK": [],
+      "D": [
+        {
+          "name": "spi_slave.rx_valid_sync",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_TEST_LOGIC_1V3\\src\\SPI_SLAVE_CTRL_tmp.vhd",
+          "line": 78,
+          "kind": "alias"
+        }
+      ],
+      "EN": [],
+      "Q": [
+        {
+          "name": "spi_slave.rx_valid_prev",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_TEST_LOGIC_1V3\\src\\SPI_SLAVE_CTRL_tmp.vhd",
+          "line": 79,
+          "kind": "alias"
+        }
+      ],
+      "SR": []
+    },
+    "$auto$ff.cc:337:slice$434": {
+      "CLK": [],
+      "D": [
+        {
+          "name": "spi_slave.addr_valid_tgl",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_TEST_LOGIC_1V3\\src\\SPI_SLAVE_CTRL_tmp.vhd",
+          "line": 81,
+          "kind": "alias"
+        }
+      ],
+      "EN": [],
+      "Q": [
+        {
+          "name": "spi_slave.addr_valid_meta",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_TEST_LOGIC_1V3\\src\\SPI_SLAVE_CTRL_tmp.vhd",
+          "line": 82,
+          "kind": "alias"
+        }
+      ],
+      "SR": []
+    },
+    "$auto$ff.cc:337:slice$435": {
+      "CLK": [],
+      "D": [
+        {
+          "name": "spi_slave.addr_valid_meta",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_TEST_LOGIC_1V3\\src\\SPI_SLAVE_CTRL_tmp.vhd",
+          "line": 82,
+          "kind": "alias"
+        }
+      ],
+      "EN": [],
+      "Q": [
+        {
+          "name": "spi_slave.addr_valid_sync",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_TEST_LOGIC_1V3\\src\\SPI_SLAVE_CTRL_tmp.vhd",
+          "line": 83,
+          "kind": "alias"
+        }
+      ],
+      "SR": []
+    },
+    "$auto$ff.cc:337:slice$436": {
+      "CLK": [],
+      "D": [
+        {
+          "name": "spi_slave.addr_valid_sync",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_TEST_LOGIC_1V3\\src\\SPI_SLAVE_CTRL_tmp.vhd",
+          "line": 83,
+          "kind": "alias"
+        }
+      ],
+      "EN": [],
+      "Q": [
+        {
+          "name": "spi_slave.addr_valid_prev",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_TEST_LOGIC_1V3\\src\\SPI_SLAVE_CTRL_tmp.vhd",
+          "line": 84,
+          "kind": "alias"
+        }
+      ],
+      "SR": []
+    },
+    "$iopadmap$spi_slave_top.clk_10_MHz": {
+      "I": [],
+      "Y": []
+    },
+    "$iopadmap$spi_slave_top.spi_clk": {
+      "I": [
+        {
+          "name": "w_spi_clk",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_TEST_LOGIC_1V3\\src\\spi_test_logic_1v3_top.vhdl",
+          "line": 72,
+          "kind": "alias"
+        },
+        {
+          "name": "spi_clk",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_TEST_LOGIC_1V3\\src\\spi_test_logic_1v3_top.vhdl",
+          "line": 10,
+          "kind": "exact"
+        }
+      ],
+      "Y": []
+    },
+    "$iopadmap$spi_slave_top.spi_miso": {
+      "A": [],
+      "O": [
+        {
+          "name": "spi_miso",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_TEST_LOGIC_1V3\\src\\spi_test_logic_1v3_top.vhdl",
+          "line": 13,
+          "kind": "exact"
+        }
+      ]
+    },
+    "$iopadmap$spi_slave_top.spi_mosi": {
+      "I": [
+        {
+          "name": "w_spi_mosi",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_TEST_LOGIC_1V3\\src\\spi_test_logic_1v3_top.vhdl",
+          "line": 73,
+          "kind": "alias"
+        },
+        {
+          "name": "spi_mosi",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_TEST_LOGIC_1V3\\src\\spi_test_logic_1v3_top.vhdl",
+          "line": 11,
+          "kind": "exact"
+        }
+      ],
+      "Y": []
+    },
+    "$iopadmap$spi_slave_top.spi_ncs": {
+      "I": [
+        {
+          "name": "w_spi_ncs",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_TEST_LOGIC_1V3\\src\\spi_test_logic_1v3_top.vhdl",
+          "line": 74,
+          "kind": "alias"
+        },
+        {
+          "name": "spi_ncs",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_TEST_LOGIC_1V3\\src\\spi_test_logic_1v3_top.vhdl",
+          "line": 12,
+          "kind": "exact"
+        }
+      ],
+      "Y": []
+    },
+    "pll_inst": {
+      "CLK0": [
+        {
+          "name": "clk_100_MHz",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_TEST_LOGIC_1V3\\src\\spi_test_logic_1v3_top.vhdl",
+          "line": 84,
+          "kind": "exact"
+        }
+      ],
+      "CLK180": [],
+      "CLK270": [],
+      "CLK90": [],
+      "CLK_FEEDBACK": [],
+      "CLK_REF": [],
+      "CLK_REF_OUT": [],
+      "USR_CLK_REF": [],
+      "USR_LOCKED_STDY_RST": [],
+      "USR_PLL_LOCKED": [],
+      "USR_PLL_LOCKED_STDY": []
+    },
+    "spi_bram.bram_inst": {
+      "A_ADDR": [],
+      "A_BM": [],
+      "A_CLK": [],
+      "A_CO": [],
+      "A_DI": [],
+      "A_DO": [
+        {
+          "name": "bram_spi_data",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_TEST_LOGIC_1V3\\src\\spi_test_logic_1v3_top.vhdl",
+          "line": 80,
+          "kind": "exact"
+        }
+      ],
+      "A_ECC_1B_ERR": [],
+      "A_ECC_2B_ERR": [],
+      "A_EN": [],
+      "A_WE": [],
+      "B_ADDR": [],
+      "B_BM": [],
+      "B_CLK": [],
+      "B_CO": [],
+      "B_DI": [],
+      "B_DO": [],
+      "B_ECC_1B_ERR": [],
+      "B_ECC_2B_ERR": [],
+      "B_EN": [],
+      "B_WE": []
+    },
+    "sys_clock2_buffer": {
+      "I": [],
+      "O": []
+    },
+    "sys_clock_buffer": {
+      "I": [
+        {
+          "name": "clk_100_MHz",
+          "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_TEST_LOGIC_1V3\\src\\spi_test_logic_1v3_top.vhdl",
+          "line": 84,
+          "kind": "exact"
+        }
+      ],
+      "O": []
+    }
+  },
+  "version": 1,
+  "top": "spi_slave_top",
+  "nets": {
+    "bram_spi_data": [
+      {
+        "name": "bram_spi_data",
+        "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_TEST_LOGIC_1V3\\src\\spi_test_logic_1v3_top.vhdl",
+        "line": 80,
+        "kind": "exact"
+      }
+    ],
+    "clk_100_mhz": [
+      {
+        "name": "clk_100_MHz",
+        "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_TEST_LOGIC_1V3\\src\\spi_test_logic_1v3_top.vhdl",
+        "line": 84,
+        "kind": "exact"
+      }
+    ],
+    "spi_clk": [
+      {
+        "name": "w_spi_clk",
+        "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_TEST_LOGIC_1V3\\src\\spi_test_logic_1v3_top.vhdl",
+        "line": 72,
+        "kind": "alias"
+      },
+      {
+        "name": "spi_clk",
+        "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_TEST_LOGIC_1V3\\src\\spi_test_logic_1v3_top.vhdl",
+        "line": 10,
+        "kind": "exact"
+      }
+    ],
+    "spi_miso": [
+      {
+        "name": "spi_miso",
+        "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_TEST_LOGIC_1V3\\src\\spi_test_logic_1v3_top.vhdl",
+        "line": 13,
+        "kind": "exact"
+      }
+    ],
+    "spi_mosi": [
+      {
+        "name": "w_spi_mosi",
+        "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_TEST_LOGIC_1V3\\src\\spi_test_logic_1v3_top.vhdl",
+        "line": 73,
+        "kind": "alias"
+      },
+      {
+        "name": "spi_mosi",
+        "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_TEST_LOGIC_1V3\\src\\spi_test_logic_1v3_top.vhdl",
+        "line": 11,
+        "kind": "exact"
+      }
+    ],
+    "spi_ncs": [
+      {
+        "name": "w_spi_ncs",
+        "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_TEST_LOGIC_1V3\\src\\spi_test_logic_1v3_top.vhdl",
+        "line": 74,
+        "kind": "alias"
+      },
+      {
+        "name": "spi_ncs",
+        "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_TEST_LOGIC_1V3\\src\\spi_test_logic_1v3_top.vhdl",
+        "line": 12,
+        "kind": "exact"
+      }
+    ],
+    "spi_slave.addr_count": [
+      {
+        "name": "spi_slave.addr_count",
+        "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_TEST_LOGIC_1V3\\src\\SPI_SLAVE_CTRL_tmp.vhd",
+        "line": 63,
+        "kind": "alias"
+      }
+    ],
+    "spi_slave.addr_shift": [
+      {
+        "name": "spi_slave.addr_shift",
+        "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_TEST_LOGIC_1V3\\src\\SPI_SLAVE_CTRL_tmp.vhd",
+        "line": 56,
+        "kind": "alias"
+      }
+    ],
+    "spi_slave.addr_valid_meta": [
+      {
+        "name": "spi_slave.addr_valid_meta",
+        "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_TEST_LOGIC_1V3\\src\\SPI_SLAVE_CTRL_tmp.vhd",
+        "line": 82,
+        "kind": "alias"
+      }
+    ],
+    "spi_slave.addr_valid_prev": [
+      {
+        "name": "spi_slave.addr_valid_prev",
+        "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_TEST_LOGIC_1V3\\src\\SPI_SLAVE_CTRL_tmp.vhd",
+        "line": 84,
+        "kind": "alias"
+      }
+    ],
+    "spi_slave.addr_valid_sync": [
+      {
+        "name": "spi_slave.addr_valid_sync",
+        "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_TEST_LOGIC_1V3\\src\\SPI_SLAVE_CTRL_tmp.vhd",
+        "line": 83,
+        "kind": "alias"
+      }
+    ],
+    "spi_slave.addr_valid_tgl": [
+      {
+        "name": "spi_slave.addr_valid_tgl",
+        "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_TEST_LOGIC_1V3\\src\\SPI_SLAVE_CTRL_tmp.vhd",
+        "line": 81,
+        "kind": "alias"
+      }
+    ],
+    "spi_slave.n252": [
+      {
+        "name": "spi_slave.rx_begin_flag",
+        "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_TEST_LOGIC_1V3\\src\\SPI_SLAVE_CTRL_tmp.vhd",
+        "line": 70,
+        "kind": "alias"
+      }
+    ],
+    "spi_slave.n254": [
+      {
+        "name": "spi_slave.tx_begin_flag",
+        "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_TEST_LOGIC_1V3\\src\\SPI_SLAVE_CTRL_tmp.vhd",
+        "line": 71,
+        "kind": "alias"
+      }
+    ],
+    "spi_slave.n256": [
+      {
+        "name": "spi_slave.rx_done_flag",
+        "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_TEST_LOGIC_1V3\\src\\SPI_SLAVE_CTRL_tmp.vhd",
+        "line": 72,
+        "kind": "alias"
+      }
+    ],
+    "spi_slave.n258": [
+      {
+        "name": "spi_slave.tx_done_flag",
+        "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_TEST_LOGIC_1V3\\src\\SPI_SLAVE_CTRL_tmp.vhd",
+        "line": 73,
+        "kind": "alias"
+      }
+    ],
+    "spi_slave.n262": [
+      {
+        "name": "spi_slave.read_mode_flag",
+        "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_TEST_LOGIC_1V3\\src\\SPI_SLAVE_CTRL_tmp.vhd",
+        "line": 74,
+        "kind": "alias"
+      }
+    ],
+    "spi_slave.n266": [
+      {
+        "name": "spi_slave.rx_valid_tgl",
+        "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_TEST_LOGIC_1V3\\src\\SPI_SLAVE_CTRL_tmp.vhd",
+        "line": 76,
+        "kind": "alias"
+      }
+    ],
+    "spi_slave.n267": [
+      {
+        "name": "spi_slave.rx_valid_meta",
+        "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_TEST_LOGIC_1V3\\src\\SPI_SLAVE_CTRL_tmp.vhd",
+        "line": 77,
+        "kind": "alias"
+      }
+    ],
+    "spi_slave.n268": [
+      {
+        "name": "spi_slave.rx_valid_sync",
+        "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_TEST_LOGIC_1V3\\src\\SPI_SLAVE_CTRL_tmp.vhd",
+        "line": 78,
+        "kind": "alias"
+      }
+    ],
+    "spi_slave.n269": [
+      {
+        "name": "spi_slave.rx_valid_prev",
+        "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_TEST_LOGIC_1V3\\src\\SPI_SLAVE_CTRL_tmp.vhd",
+        "line": 79,
+        "kind": "alias"
+      }
+    ],
+    "spi_slave.n83": [
+      {
+        "name": "spi_slave.addr_count",
+        "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_TEST_LOGIC_1V3\\src\\SPI_SLAVE_CTRL_tmp.vhd",
+        "line": 63,
+        "kind": "alias"
+      }
+    ],
+    "spi_slave.n88": [
+      {
+        "name": "spi_slave.addr_count",
+        "file": "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_TEST_LOGIC_1V3\\src\\SPI_SLAVE_CTRL_tmp.vhd",
+        "line": 63,
+        "kind": "alias"
+      }
+    ]
+  },
+  "sources": [
+    "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_TEST_LOGIC_1V3\\src\\SPI_SLAVE_CTRL_tmp.vhd",
+    "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_TEST_LOGIC_1V3\\src\\Zector_40K_DP_BRAM_IP.vhdl",
+    "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_TEST_LOGIC_1V3\\src\\ZI_TYPES_PKG.vhdl",
+    "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_TEST_LOGIC_1V3\\src\\spi_test_logic_1v3_top.vhdl"
+  ],
+  "mapped_sha256": "d0f06b834302f1ee8752fe86cf8f1959c3d1a8205dc098ef37fe78768558be38",
+  "source_sha256": {
+    "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_TEST_LOGIC_1V3\\src\\SPI_SLAVE_CTRL_tmp.vhd": "c9c0a802ab977e215abfbce585f997f6cdc511fb3e2c5a6ca3a7af3ec06c5685",
+    "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_TEST_LOGIC_1V3\\src\\Zector_40K_DP_BRAM_IP.vhdl": "41bd923ed8bb8939cc71840afb89477262200282838e7f949869371c507d1978",
+    "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_TEST_LOGIC_1V3\\src\\ZI_TYPES_PKG.vhdl": "3ed3719a7b431f8f2894d706562cdf268f18b6749147e94ee597447e16b00c14",
+    "C:\\Users\\TK32FF\\Desktop\\GIT_FOLDER\\HDL_PLAYGROUND\\SPI_TEST_LOGIC_1V3\\src\\spi_test_logic_1v3_top.vhdl": "cd1ad329449460de354143866662fc47d1ee4a99ffbdb21eee3caa75f166422e"
+  }
+}

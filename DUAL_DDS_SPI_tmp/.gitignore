@@ -1,0 +1,11 @@
+# Generated tool and project-manager logs
+/logs/*.log
+# Generated timing diagrams and images
+/timing/**/*.svg
+/timing/**/*.png
+/timing/**/*.jpg
+/timing/**/*.jpeg
+/timing/**/*.bmp
+# Generated optimization trial archives
+/timing/afo_runs/
+/timing/ato_runs/

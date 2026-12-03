@@ -1,5 +1,13 @@
 cologne_chip_gatemate_tool_preferences:
   ghdl: PATH
+  gmpack: PATH
+  gtkwave: DIRECT
+  iverilog: PATH
+  nextpnr_himbaechel: PATH
+  openfpgaloader: PATH
+  verilator: PATH
+  vvp: PATH
+  yosys: PATH
 cologne_chip_gatemate_toolchain_paths:
   ghdl: C:\Users\TK32FF\Desktop\GMPM_DIR\ghdl\bin\ghdl.exe
   gmpack: C:\Users\TK32FF\Desktop\GMPM_DIR\oss-cad-suite\bin\gmpack.exe
@@ -10,6 +18,7 @@ cologne_chip_gatemate_toolchain_paths:
   vvp: C:\Users\TK32FF\Desktop\GMPM_DIR\oss-cad-suite\bin\vvp.exe
   yosys: C:\Users\TK32FF\Desktop\GMPM_DIR\oss-cad-suite\bin\yosys.exe
 cologne_chip_gatemate_toolchain_preference: PATH
+gtkwave_preference: DIRECT
 gtkwave_tool_path:
   gtkwave: C:\Users\TK32FF\Desktop\GMPM_DIR\oss-cad-suite\bin\gtkwave.exe
 hdl_project_hierarchy:

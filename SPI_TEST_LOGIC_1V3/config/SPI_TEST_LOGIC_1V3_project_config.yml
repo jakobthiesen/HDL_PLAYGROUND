@@ -1,0 +1,172 @@
+cologne_chip_gatemate_tool_preferences:
+  ghdl: PATH
+  gmpack: PATH
+  gtkwave: DIRECT
+  iverilog: PATH
+  nextpnr_himbaechel: PATH
+  openfpgaloader: PATH
+  verilator: PATH
+  vvp: PATH
+  yosys: PATH
+cologne_chip_gatemate_toolchain_paths:
+  ghdl: C:\Users\TK32FF\Desktop\GMPM_DIR\ghdl\bin\ghdl.exe
+  gmpack: C:\Users\TK32FF\Desktop\GMPM_DIR\oss-cad-suite\bin\gmpack.exe
+  iverilog: C:\Users\TK32FF\Desktop\GMPM_DIR\oss-cad-suite\bin\iverilog.exe
+  nextpnr_himbaechel: C:\Users\TK32FF\Desktop\GMPM_DIR\oss-cad-suite\bin\nextpnr-himbaechel.exe
+  openfpgaloader: C:\Users\TK32FF\Desktop\GMPM_DIR\oss-cad-suite\bin\openFPGALoader.exe
+  verilator: ''
+  vvp: C:\Users\TK32FF\Desktop\GMPM_DIR\oss-cad-suite\bin\vvp.exe
+  yosys: C:\Users\TK32FF\Desktop\GMPM_DIR\oss-cad-suite\bin\yosys.exe
+cologne_chip_gatemate_toolchain_preference: PATH
+gtkwave_preference: DIRECT
+gtkwave_tool_path:
+  gtkwave: C:\Users\TK32FF\Desktop\GMPM_DIR\oss-cad-suite\bin\gtkwave.exe
+hdl_project_hierarchy:
+  src:
+    CFG_BANK_IP.vhdl: C:\Users\TK32FF\Desktop\GIT_FOLDER\HDL_PLAYGROUND\SPI_TEST_LOGIC_1V3\src\CFG_BANK_IP.vhdl
+    RFS_SCH_IP.vhdl: C:\Users\TK32FF\Desktop\GIT_FOLDER\HDL_PLAYGROUND\SPI_TEST_LOGIC_1V3\src\RFS_SCH_IP.vhdl
+    RFS_SCH_TEMP.vhdl: C:\Users\TK32FF\Desktop\GIT_FOLDER\HDL_PLAYGROUND\SPI_TEST_LOGIC_1V3\src\RFS_SCH_TEMP.vhdl
+    SPI_SLAVE_CTRL2_IP.vhdl: C:\Users\TK32FF\Desktop\GIT_FOLDER\HDL_PLAYGROUND\SPI_TEST_LOGIC_1V3\src\SPI_SLAVE_CTRL2_IP.vhdl
+    SPI_SLAVE_CTRL3_IP.vhdl: C:\Users\TK32FF\Desktop\GIT_FOLDER\HDL_PLAYGROUND\SPI_TEST_LOGIC_1V3\src\SPI_SLAVE_CTRL3_IP.vhdl
+    SPI_SLAVE_CTRL_IP.vhdl: C:\Users\TK32FF\Desktop\GIT_FOLDER\HDL_PLAYGROUND\SPI_TEST_LOGIC_1V3\src\SPI_SLAVE_CTRL_IP.vhdl
+    SPI_SLAVE_CTRL_tmp.vhd: C:\Users\TK32FF\Desktop\GIT_FOLDER\HDL_PLAYGROUND\SPI_TEST_LOGIC_1V3\src\SPI_SLAVE_CTRL_tmp.vhd
+    STA_BANK_IP.vhdl: C:\Users\TK32FF\Desktop\GIT_FOLDER\HDL_PLAYGROUND\SPI_TEST_LOGIC_1V3\src\STA_BANK_IP.vhdl
+    ZI_TYPES_PKG.vhdl: C:\Users\TK32FF\Desktop\GIT_FOLDER\HDL_PLAYGROUND\SPI_TEST_LOGIC_1V3\src\ZI_TYPES_PKG.vhdl
+    Zector_40K_DP_BRAM_IP.vhdl: C:\Users\TK32FF\Desktop\GIT_FOLDER\HDL_PLAYGROUND\SPI_TEST_LOGIC_1V3\src\Zector_40K_DP_BRAM_IP.vhdl
+    Zector_CFG_REGISTERS_IP.vhdl: C:\Users\TK32FF\Desktop\GIT_FOLDER\HDL_PLAYGROUND\SPI_TEST_LOGIC_1V3\src\Zector_CFG_REGISTERS_IP.vhdl
+    Zector_DDS_IP.vhdl: C:\Users\TK32FF\Desktop\GIT_FOLDER\HDL_PLAYGROUND\SPI_TEST_LOGIC_1V3\src\Zector_DDS_IP.vhdl
+    bram_dp_sin_lut.vhdl: C:\Users\TK32FF\Desktop\GIT_FOLDER\HDL_PLAYGROUND\SPI_TEST_LOGIC_1V3\src\bram_dp_sin_lut.vhdl
+    bram_sp_sin_lut.vhdl: C:\Users\TK32FF\Desktop\GIT_FOLDER\HDL_PLAYGROUND\SPI_TEST_LOGIC_1V3\src\bram_sp_sin_lut.vhdl
+  testbench:
+    SPI_SLAVE_CTRL3_IP_tb.vhdl: C:\Users\TK32FF\Desktop\GIT_FOLDER\HDL_PLAYGROUND\SPI_TEST_LOGIC_1V3\src\SPI_SLAVE_CTRL3_IP_tb.vhdl
+  testbench_systemverilog: {}
+  testbench_verilog: {}
+  top:
+    spi_test_logic_1v3_top.vhdl: C:\Users\TK32FF\Desktop\GIT_FOLDER\HDL_PLAYGROUND\SPI_TEST_LOGIC_1V3\src\spi_test_logic_1v3_top.vhdl
+logs:
+  ghdl_commands:
+    ghdl_commands.log: C:\Users\TK32FF\Desktop\GIT_FOLDER\HDL_PLAYGROUND\SPI_TEST_LOGIC_1V3\logs\ghdl_commands.log
+  nextpnr_commands:
+    nextpnr_commands.log: C:\Users\TK32FF\Desktop\GIT_FOLDER\HDL_PLAYGROUND\SPI_TEST_LOGIC_1V3\logs\nextpnr_commands.log
+  project_manager:
+    project_manager.log: C:\Users\TK32FF\Desktop\GIT_FOLDER\HDL_PLAYGROUND\SPI_TEST_LOGIC_1V3\logs\project_manager.log
+  yosys_commands:
+    yosys_commands.log: C:\Users\TK32FF\Desktop\GIT_FOLDER\HDL_PLAYGROUND\SPI_TEST_LOGIC_1V3\logs\yosys_commands.log
+nextpnr_place_and_route_settings:
+  allow_timing_failure: false
+  allow_unconstrained: false
+  ato_convergence_enabled: false
+  ato_convergence_percent: 1.0
+  ato_convergence_window: 20
+  ato_enabled: false
+  ato_exploration_seeds: 2
+  ato_external_profile: ''
+  ato_first_seed: 1
+  ato_known_good_enabled: false
+  ato_known_good_seed: 2
+  ato_known_good_weight: 80
+  ato_max_trials: 40
+  ato_objective: highest_feasible
+  ato_path_rules: ''
+  ato_refinement_seeds: 4
+  ato_time_budget_min: 120
+  ato_time_limit_enabled: true
+  auto_kill_process: false
+  auto_kill_timeout_s: 600
+  clock_strategy: auto
+  debug: false
+  detailed_timing_report: false
+  device: CCGM1A1
+  fallback_frequency_mhz: 10.0
+  first_seed: 1
+  fixed_seed: 1
+  force_die: false
+  fpga_mode: speed
+  generate_bitstream: true
+  generate_placed_svg: true
+  generate_report: true
+  generate_routed_svg: true
+  generate_sdf: false
+  generate_sim_netlist: false
+  heap_alpha: ''
+  heap_beta: ''
+  heap_critexp: ''
+  heap_timingweight: ''
+  iterations: 20
+  keep_log: true
+  no_bridges: false
+  no_cpe_cp: false
+  open_gui: false
+  parallel_jobs: 1
+  placer: heap
+  preset: Custom
+  prune_unused_trials: false
+  router: router2
+  router2_alt_weights: false
+  run_timing_analysis: false
+  sdc_path: C:/Users/TK32FF/Desktop/GIT_FOLDER/HDL_PLAYGROUND/SPI_TEST_LOGIC_1V3/constraints/DUAL_SPI_DDS_tmp_TC.sdc
+  seed_mode: fixed
+  selection: best_worst_slack
+  stop_when_timing_met: false
+  time_mode: worst
+  timing_driven_ripup: false
+  use_fallback_frequency: false
+  verbose: false
+project_name: SPI_TEST_LOGIC_1V3
+project_path: C:\Users\TK32FF\Desktop\GIT_FOLDER\HDL_PLAYGROUND\SPI_TEST_LOGIC_1V3
+project_structure:
+  build:
+  - C:\Users\TK32FF\Desktop\GIT_FOLDER\HDL_PLAYGROUND\SPI_TEST_LOGIC_1V3\build
+  config:
+  - C:\Users\TK32FF\Desktop\GIT_FOLDER\HDL_PLAYGROUND\SPI_TEST_LOGIC_1V3\config
+  constraints:
+  - C:\Users\TK32FF\Desktop\GIT_FOLDER\HDL_PLAYGROUND\SPI_TEST_LOGIC_1V3\constraints
+  env:
+  - C:\Users\TK32FF\Desktop\GIT_FOLDER\HDL_PLAYGROUND\SPI_TEST_LOGIC_1V3\env
+  impl:
+    bitstream:
+    - C:\Users\TK32FF\Desktop\GIT_FOLDER\HDL_PLAYGROUND\SPI_TEST_LOGIC_1V3\bitstream
+    logs:
+    - C:\Users\TK32FF\Desktop\GIT_FOLDER\HDL_PLAYGROUND\SPI_TEST_LOGIC_1V3\logs
+    netlist:
+    - C:\Users\TK32FF\Desktop\GIT_FOLDER\HDL_PLAYGROUND\SPI_TEST_LOGIC_1V3\netlist
+    timing:
+    - C:\Users\TK32FF\Desktop\GIT_FOLDER\HDL_PLAYGROUND\SPI_TEST_LOGIC_1V3\timing
+  logs:
+  - C:\Users\TK32FF\Desktop\GIT_FOLDER\HDL_PLAYGROUND\SPI_TEST_LOGIC_1V3\logs
+  sim:
+    behavioral:
+    - C:\Users\TK32FF\Desktop\GIT_FOLDER\HDL_PLAYGROUND\SPI_TEST_LOGIC_1V3\sim\behavioral
+    post-implementation:
+    - C:\Users\TK32FF\Desktop\GIT_FOLDER\HDL_PLAYGROUND\SPI_TEST_LOGIC_1V3\sim\post-implementation
+    post-synthesis:
+    - C:\Users\TK32FF\Desktop\GIT_FOLDER\HDL_PLAYGROUND\SPI_TEST_LOGIC_1V3\sim\post-synthesis
+  src:
+  - C:\Users\TK32FF\Desktop\GIT_FOLDER\HDL_PLAYGROUND\SPI_TEST_LOGIC_1V3\src
+  synth:
+  - C:\Users\TK32FF\Desktop\GIT_FOLDER\HDL_PLAYGROUND\SPI_TEST_LOGIC_1V3\synth
+  testbench:
+  - C:\Users\TK32FF\Desktop\GIT_FOLDER\HDL_PLAYGROUND\SPI_TEST_LOGIC_1V3\testbench\vhdl
+  testbench_systemverilog:
+  - C:\Users\TK32FF\Desktop\GIT_FOLDER\HDL_PLAYGROUND\SPI_TEST_LOGIC_1V3\testbench\systemverilog
+  testbench_verilog:
+  - C:\Users\TK32FF\Desktop\GIT_FOLDER\HDL_PLAYGROUND\SPI_TEST_LOGIC_1V3\testbench\verilog
+setup_files_initial:
+  config_file:
+  - C:\Users\TK32FF\Desktop\GIT_FOLDER\HDL_PLAYGROUND\SPI_TEST_LOGIC_1V3\SPI_TEST_LOGIC_1V3_project_config.yml
+  - C:\Users\TK32FF\Desktop\GIT_FOLDER\HDL_PLAYGROUND\SPI_TEST_LOGIC_1V3\config
+  log_file:
+  - C:\Users\TK32FF\Desktop\GIT_FOLDER\HDL_PLAYGROUND\SPI_TEST_LOGIC_1V3\logs\project_manager.log
+  - C:\Users\TK32FF\Desktop\GIT_FOLDER\HDL_PLAYGROUND\SPI_TEST_LOGIC_1V3\logs
+  synthesis_options_file:
+  - C:\Users\TK32FF\Desktop\GIT_FOLDER\HDL_PLAYGROUND\SPI_TEST_LOGIC_1V3\config\synthesis_options.yml
+  - C:\Users\TK32FF\Desktop\GIT_FOLDER\HDL_PLAYGROUND\SPI_TEST_LOGIC_1V3\config
+simulation_settings:
+  gtkw_file: ''
+  simulation_time: 1000
+  time_prefix: ns
+  waveform_format: ghw
+synthesis_configuration:
+  ieee_library: synopsys
+  strategy: balanced
+  vhdl_standard: VHDL-2008

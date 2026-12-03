@@ -1,0 +1,109 @@
+## zi-0001-0001 Constraint File
+#
+# Date: 25/6-2026
+#
+# Syntax:
+# NET "<pin-name>" Loc = "<pin-location>" | <opt.-constraints>;
+#
+# Backward compatible legacy syntax:
+# <pin-direction> "<pin-name>" Loc = "<pin-location>" | <opt.-constraints>;
+#
+# Additional constraints can be appended using the pipe symbol.
+# Files are read line by line. Text after the hash symbol is ignored.
+#
+# Available legacy pin directions:
+#
+# Pin_in
+#   defines an input pin
+# Pin_out
+#   defines an output pin
+# Pin_triout
+#   defines a tristate output pin
+# Pin_inout
+#   defines a bidirectional pin
+#
+# Available pin constraints:
+#
+# SCHMITT_TRIGGER={true,false}
+#   enables or disables schmitt trigger (hysteresis) option
+# PULLUP={true,false}
+#   enables or disables I/O pullup resistor of nominal 50kOhm
+# PULLDOWN={true,false}
+#   enables or disables I/O pulldown resistor of nominal 50kOhm
+# KEEPER={true,false}
+#   enables or disables I/O keeper option
+# SLEW={slow,fast}
+#   sets slew rate to slow or fast
+# DRIVE={3,6,9,12}
+#   sets output drive strength to 3mA..12mA
+# DELAY_OBF={0..15}
+#   adds an additional delay of n * nominal 50ps to output signal
+# DELAY_IBF={0..15}
+#   adds an additional delay of n * nominal 50ps to input signal
+# FF_IBF={true,false}
+#   enables or disables placing of FF in input buffer, if possible
+# FF_OBF={true,false}
+#   enables or disables placing of FF in output buffer, if possible
+# LVDS_BOOST={true,false}
+#   enables increased LVDS output current of 6.4mA (default: 3.2mA)
+# LVDS_RTERM={true,false}
+#   enables on-chip LVDS termination resistor of nominal 100Ohm, in input mode only
+#
+# Global IO constraints can be set with the default_GPIO statement. It can be
+# overwritten by individual settings for specific GPIOs, e.g.:
+#   default_GPIO | DRIVE=3; # sets all output strengths to 3mA, unless overwritten
+#
+
+Net   "clk_10_MHz"  Loc = "IO_SB_A8" | SCHMITT_TRIGGER=true;
+
+Net "spi_clk" Loc = "IO_EA_B0"; 
+Net "spi_mosi" Loc = "IO_EA_A0";
+Net "spi_miso" Loc = "IO_EA_B1" | FF_OBF=false | DELAY_OBF=0 | SLEW=fast | DRIVE=3;
+Net "spi_ncs" Loc = "IO_EA_A1";
+
+
+# ############## For VSG board with Logic version 3
+NET "dac_1_clk" Loc = "IO_NB_A8" | FF_OBF=false | DELAY_OBF=0 | SLEW=fast | DRIVE=3;
+NET "dac_2_clk" Loc = "IO_NA_A8" | FF_OBF=false | DELAY_OBF=0 | SLEW=fast | DRIVE=3;
+
+Net "Y[0]" Loc = "IO_NB_B8" | FF_OBF=false | DELAY_OBF=0 | SLEW=fast | DRIVE=3;
+Net "Y[1]" Loc = "IO_NB_A7" | FF_OBF=false | DELAY_OBF=0 | SLEW=fast | DRIVE=3;
+Net "Y[2]" Loc = "IO_NB_B7" | FF_OBF=false | DELAY_OBF=0 | SLEW=fast | DRIVE=3;
+Net "Y[3]" Loc = "IO_NB_A6" | FF_OBF=false | DELAY_OBF=0 | SLEW=fast | DRIVE=3;
+Net "Y[4]" Loc = "IO_NB_B6" | FF_OBF=false | DELAY_OBF=0 | SLEW=fast | DRIVE=3;
+Net "Y[5]" Loc = "IO_NB_A5" | FF_OBF=false | DELAY_OBF=0 | SLEW=fast | DRIVE=3;
+Net "Y[6]" Loc = "IO_NB_B5" | FF_OBF=false | DELAY_OBF=0 | SLEW=fast | DRIVE=3;
+Net "Y[7]" Loc = "IO_NB_A4" | FF_OBF=false | DELAY_OBF=0 | SLEW=fast | DRIVE=3;
+Net "Y[8]" Loc = "IO_NB_B4" | FF_OBF=false | DELAY_OBF=0 | SLEW=fast | DRIVE=3;
+Net "Y[9]" Loc = "IO_NB_A3" | FF_OBF=false | DELAY_OBF=0 | SLEW=fast | DRIVE=3;
+Net "Y[10]" Loc = "IO_NB_B3" | FF_OBF=false | DELAY_OBF=0 | SLEW=fast | DRIVE=3;
+Net "Y[11]" Loc = "IO_NB_A2" | FF_OBF=false | DELAY_OBF=0 | SLEW=fast | DRIVE=3;
+Net "Y[12]" Loc = "IO_NB_B2" | FF_OBF=false | DELAY_OBF=0 | SLEW=fast | DRIVE=3;
+Net "Y[13]" Loc = "IO_NB_A1" | FF_OBF=false | DELAY_OBF=0 | SLEW=fast | DRIVE=3;
+Net "Y[14]" Loc = "IO_NB_B1" | FF_OBF=false | DELAY_OBF=0 | SLEW=fast | DRIVE=3;
+Net "Y[15]" Loc = "IO_NB_A0" | FF_OBF=false | DELAY_OBF=0 | SLEW=fast | DRIVE=3;
+
+Net "Y2[15]" Loc = "IO_NA_B8" | FF_OBF=false | DELAY_OBF=0 | SLEW=fast | DRIVE=3;
+Net "Y2[14]" Loc = "IO_NA_A7" | FF_OBF=false | DELAY_OBF=0 | SLEW=fast | DRIVE=3;
+Net "Y2[13]" Loc = "IO_NA_B7" | FF_OBF=false | DELAY_OBF=0 | SLEW=fast | DRIVE=3;
+Net "Y2[12]" Loc = "IO_NA_A6" | FF_OBF=false | DELAY_OBF=0 | SLEW=fast | DRIVE=3;
+Net "Y2[11]" Loc = "IO_NA_B6" | FF_OBF=false | DELAY_OBF=0 | SLEW=fast | DRIVE=3;
+Net "Y2[10]" Loc = "IO_NA_A5" | FF_OBF=false | DELAY_OBF=0 | SLEW=fast | DRIVE=3;
+Net "Y2[9]" Loc = "IO_NA_B5" | FF_OBF=false | DELAY_OBF=0 | SLEW=fast | DRIVE=3;
+Net "Y2[8]" Loc = "IO_NA_A4" | FF_OBF=false | DELAY_OBF=0 | SLEW=fast | DRIVE=3;
+Net "Y2[7]" Loc = "IO_NA_B4" | FF_OBF=false | DELAY_OBF=0 | SLEW=fast | DRIVE=3;
+Net "Y2[6]" Loc = "IO_NA_A3" | FF_OBF=false | DELAY_OBF=0 | SLEW=fast | DRIVE=3;
+Net "Y2[5]" Loc = "IO_NA_B3" | FF_OBF=false | DELAY_OBF=0 | SLEW=fast | DRIVE=3;
+Net "Y2[4]" Loc = "IO_NA_A2" | FF_OBF=false | DELAY_OBF=0 | SLEW=fast | DRIVE=3;
+Net "Y2[3]" Loc = "IO_NA_B2" | FF_OBF=false | DELAY_OBF=0 | SLEW=fast | DRIVE=3;
+Net "Y2[2]" Loc = "IO_NA_A1" | FF_OBF=false | DELAY_OBF=0 | SLEW=fast | DRIVE=3;
+Net "Y2[1]" Loc = "IO_NA_B1" | FF_OBF=false | DELAY_OBF=0 | SLEW=fast | DRIVE=3;
+Net "Y2[0]" Loc = "IO_NA_A0" | FF_OBF=false | DELAY_OBF=0 | SLEW=fast | DRIVE=3;
+start floorplanning
+top cfg_bank; pB:x41y22x139y99
+top dds_1_inst; pB:x139y20x160y99
+top dds_2_inst; pB:x139y21x160y99
+top rfs_sch; pB:x41y22x90y50
+top spi_slave; pB:x41y0x70y21
+top sta_bank; pB:x40y23x139y98
+end floorplanning

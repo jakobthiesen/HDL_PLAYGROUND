@@ -1,0 +1,18 @@
+spi_slave_top:
+  gatemate_abc_new: false
+  gatemate_dff: false
+  gatemate_late_flatten: false
+  gatemate_noaddf: false
+  gatemate_nobram: false
+  gatemate_noclkbuf: true
+  gatemate_noflatten: false
+  gatemate_noiopad: false
+  gatemate_nomult: false
+  gatemate_nomx4: false
+  gatemate_retime: false
+  gatemate_scopename: true
+  rtl_diagram: false
+  source_file: C:\Users\TK32FF\Desktop\GIT_FOLDER\HDL_PLAYGROUND\DUAL_DDS_SPI_tmp\src\spi_slave_top.vhdl
+  strategy: balanced
+  timestamp: '2026-12-03 19:02:38'
+  use_gatemate: true

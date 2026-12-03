@@ -2,13 +2,6 @@
 #include "SPI.h"
 #include "turboSPOT.h"
 #include "am_bsp.h"
-#include "Apollo3_ADC_LIB.h"
-
-
-#define ADC_SMPL_BUF_SIZE 512
-#define ResolutionBits 14
-
-#define trigger_lvl 0
 
 // Apollo3 SPI0 pin assignments
 #define SPI_MISO_PIN D6
@@ -35,18 +28,9 @@ MbedSPI fpgaSPI(
     D13
 );
 
-
-int32_t smpl_buf[ADC_SMPL_BUF_SIZE];
-adc_handle_t* adc_handle = adc_get_handle();
-
 void setup()
 {
     Serial.begin(500000);
-
-    adc_config(adc_handle, 1000E3, ADC_SMPL_BUF_SIZE, BURST_SCAN, ADC_A1, OSR_4, ADC_14BIT);
-    adc_arm_burst_scan(adc_handle, smpl_buf);
-    adc_setup(adc_handle, smpl_buf);
-    delay(100);
 
     pinMode(FPGA_nCS, OUTPUT);
     digitalWrite(FPGA_nCS, HIGH);
@@ -54,21 +38,42 @@ void setup()
     // Initialize hardware SPI
     fpgaSPI.begin();
     uint32_t rx_data = 0;
-    REQUEST_TURBO_SPOT();
+    // REQUEST_TURBO_SPOT();
 
-    delay(100);
+    // delay(1000);
+    // tx_spi(8, 127);
+    // delay(1000);
+    tx_spi(8, 255);
+    // delay(1000);
+    // tx_spi(2, 245);
+    
+    delay(2);
+    // rx_spi(8, &rx_data);
+    // Serial.println(rx_data);
+    // delay(1000);
+    rx_spi(8, &rx_data);
+    Serial.println(rx_data);
+    // delay(1000);
+    // rx_spi(2, &rx_data);
+    // Serial.println(rx_data);
+
 
     tx_spi(0, 4294960);
     tx_spi(1, 0);
-    tx_spi(2, 20000);
+    tx_spi(2, 25000);
 
-    tx_spi(60, 150);
+    tx_spi(3, 4294960);
+    tx_spi(4, 1147239452);
+    tx_spi(5, 19311);
+
+    // tx_spi(60, 150);
 
     // Read back FPGA registers
     for (uint8_t addr = 0; addr < 64; addr++)
     {
         if (rx_spi(addr, &rx_data) == 1)
         {
+            digitalWrite(FPGA_nCS, HIGH);
             Serial.print("Register ");
             Serial.print(addr);
             Serial.print(": ");
@@ -76,34 +81,12 @@ void setup()
         }
     }
 
-    STOP_TURBO_SPOT();
+    // STOP_TURBO_SPOT();
 
 
 }
 
 void loop()
 {
-    // adc_software_burst_trigger(adc_handle, smpl_buf);
-    // delay(1000);
-    // if(adc_smpl_status(adc_handle)) {
-    //     adc_transfer_data(adc_handle, smpl_buf);
-    //     adc_arm_burst_scan(adc_handle, smpl_buf);
-    //     adc_clear_status(adc_handle);
-    //     int32_t y_d1 = 0;
-    //     int32_t y_d0 = 0;
-    //     int32_t slope = 0;
-    //     for(uint16_t i=1; i<ADC_SMPL_BUF_SIZE-100; i++) {
-    //         y_d1 = smpl_buf[i-1]-10240;
-    //         y_d0 = smpl_buf[i]-10240;
-    //         slope = y_d0-y_d1;
-    //         if ((y_d1 < trigger_lvl) && (y_d0 >= trigger_lvl)) {
-    //             for(uint16_t k=0; k<50; k++) {
-    //                 Serial.println(smpl_buf[i+k]-10240);
-    //             }
-    //             break;
-    //         } 
 
-
-    //     }
-    // }
 }

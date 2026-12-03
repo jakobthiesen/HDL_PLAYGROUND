@@ -63,14 +63,19 @@ void setup() {
   uint32_t rx_data = 0;
 
   REQUEST_TURBO_SPOT();
-  delay(100);
-  tx_spi(0, 104);
+  // delay(100);
+  // tx_spi(0, 104);
   // tx_spi(1, 0);
   // tx_spi(2, 15000);
   // tx_spi(3, 0);
   
+  tx_spi(8, 255);
+  delay(1);
 
-  
+  rx_spi(8,&rx_data);
+  Serial.print("Data Read: ");
+  Serial.println(rx_data);
+
   // rx_spi(0,&rx_data);
   // Serial.print("Data Read: ");
   // Serial.println(rx_data);

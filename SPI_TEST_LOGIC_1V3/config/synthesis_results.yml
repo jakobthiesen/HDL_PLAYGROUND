@@ -1,0 +1,18 @@
+spi_slave_top:
+  gatemate_abc_new: false
+  gatemate_dff: false
+  gatemate_late_flatten: false
+  gatemate_noaddf: false
+  gatemate_nobram: false
+  gatemate_noclkbuf: true
+  gatemate_noflatten: false
+  gatemate_noiopad: false
+  gatemate_nomult: false
+  gatemate_nomx4: false
+  gatemate_retime: false
+  gatemate_scopename: true
+  rtl_diagram: false
+  source_file: C:\Users\TK32FF\Desktop\GIT_FOLDER\HDL_PLAYGROUND\SPI_TEST_LOGIC_1V3\src\spi_test_logic_1v3_top.vhdl
+  strategy: balanced
+  timestamp: '2026-12-03 17:38:19'
+  use_gatemate: true
